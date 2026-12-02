@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Twisted Fate/Wild Cards",
+  "title": "Template:Data Twisted Fate/Wild Cards",
+  "revid": 3950864,
+  "timestamp": "2025-08-31T01:31:17Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Wild Cards|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Twisted Fate\n|skill        = Q\n|icon         = Wild Cards.png\n|blurb        = {{sbc|Active:}} {{ci|Twisted Fate}} throws a fan of three cards in the target direction that each deal {{as|magic damage}} to enemies hit.\n|description  = {{sbc|Active:}} '''Twisted Fate''' throws a fan of three cards in a cone in the target direction that each deal {{as|magic damage}} to enemies hit.\n|description2 = ''Enemies can be damaged only once per pass.''\n|leveling     = {{st|Magic Damage|{{ap|60 to 240}} {{as|(+ 50% '''bonus''' AD)}} {{as|(+ 85% AP)}}}}\n|target range = {{tip|cr|icononly = true}} 1450\n|width        = {{tip|er|icononly = true}} 80\n|speed        = 1000\n|angle        = {{tt|56{{degree}}|cards are fired at -28{{degree}}, 0{{degree}}, and 28{{degree}} from the cast direction}}\n|cast time    = {{fd|0.25}}\n|cooldown     = {{ap|6 to 5}}\n|cost         = {{ap|60|70|80|90|100}}\n|costtype     = Mana\n|targeting    = Direction\n|affects      = Enemies\n|damagetype   = Magic\n|spellshield  = True\n|spelleffects = Area of effect\n|projectile   = True\n|grounded     = \n|knockdown    = \n|notes        = \n{{Effect at cast time end}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Twisted+Fate%2FWild+Cards&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

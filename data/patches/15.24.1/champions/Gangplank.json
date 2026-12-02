@@ -1,0 +1,267 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Gangplank",
+  "display_name": "Gangplank",
+  "title": "the Saltwater Scourge",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630,
+      "growth": 114,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280,
+      "growth": 60,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 31,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 3.2
+  },
+  "passive": {
+    "name": "Trial by Fire",
+    "description": "Innate: Periodically, Gangplank empowers his next basic attack to set the target on fire, dealing them[ 50 : 250 (based on level) (+ 100% bonus AD) (+ 2 per 1% critical strike chance) bonus true damage over 2.5 seconds. ][ 5 : 25 (based on level) (+ 10% bonus AD) (+ 0.2 per 1% critical strike chance) bonus true damage every 0.25 seconds over 2.5 seconds. ] Turrets are dealt 50% damage. If Gangplank successfully hits a target with Trial by Fire, he gains 15% : 30% (based on level) bonus movement speed for 2 seconds. Every time a Powder Keg explodes, the cooldown for Trial by Fire resets and Gangplank gains its bonus movement speed. Trial by Fire cannot be applied with Parrrley nor Powder Keg.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GangplankQWrapper",
+      "name": "Parrrley",
+      "description": "Shoots target, plundering Gold for each enemy unit killed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        4500,
+        4500,
+        4500,
+        4500,
+        4500
+      ],
+      "cost": [
+        50.0,
+        45.0,
+        40.0,
+        35.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 10.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GangplankW",
+      "name": "Remove Scurvy",
+      "description": "Eats citrus to cure crowd control effects and restore Health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        20000,
+        18000,
+        16000,
+        14000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": 45.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.9
+            },
+            {
+              "stat": "missing_health",
+              "ratio": 0.13
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GangplankE",
+      "name": "Powder Keg",
+      "description": "Gangplank uncovers a powder keg at target location. If he attacks it, it explodes, spreading the attack's damage to enemies in the area, slowing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GangplankR",
+      "name": "Cannon Barrage",
+      "description": "Gangplank signals his ship to bombard an area, slowing and damaging enemies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        160000,
+        140000,
+        120000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q damage from Meraki attribute 'Physical Damage'",
+      "E is treated as a gap closer (auto-detected)"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

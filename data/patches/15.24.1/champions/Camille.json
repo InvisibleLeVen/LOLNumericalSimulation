@@ -1,0 +1,266 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Camille",
+  "display_name": "Camille",
+  "title": "the Steel Shadow",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650,
+      "growth": 99,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 339,
+      "growth": 52,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68,
+      "growth": 3.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.15,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.644,
+    "attack_speed_growth_pct": 2.5
+  },
+  "passive": {
+    "name": "Adaptive Defenses",
+    "description": "Innate: Periodically, Camille's next basic attack on-hit against an enemy champion grants her a shield equal to 20% of her maximum health, lasting for 2 seconds and absorbing damage from either exclusively physical damage or magic damage, based on which type the target has previously dealt most of against champions as well as on Camille's current armor and magic resistance.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "CamilleQ",
+      "name": "Precision Protocol",
+      "description": "Camille's next attack deals bonus damage and grants bonus Move Speed. This spell can be recast for a short period of time, doing significantly increased bonus damage if Camille delays a period of time between the two attacks.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.2
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "CamilleW",
+      "name": "Tactical Sweep",
+      "description": "Camille blasts in a cone after a delay, dealing damage. Enemies in the outer half are slowed and take extra damage, while also healing Camille.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        15000,
+        14000,
+        13000,
+        12000,
+        11000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 50.0,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "CamilleE",
+      "name": "Hookshot",
+      "description": "Camille pulls herself to a wall, leaping off and knocking up enemy champions upon landing.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        15000,
+        14000,
+        13000,
+        12000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "CamilleR",
+      "name": "The Hextech Ultimatum",
+      "description": "Camille dashes to target champion, anchoring them to the area. She also deals bonus magic damage to the target with her basic attacks.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        140000,
+        115000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q modelled as an empowered next attack",
+      "Q damage from Meraki attribute 'Bonus Physical Damage'",
+      "W damage from Meraki attribute 'Physical Damage'",
+      "E is treated as a gap closer (auto-detected)"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

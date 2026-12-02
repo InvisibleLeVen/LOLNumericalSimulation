@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Nocturne/Shroud of Darkness",
+  "title": "Template:Data Nocturne/Shroud of Darkness",
+  "revid": 3948584,
+  "timestamp": "2025-08-19T17:40:10Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Shroud of Darkness|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Nocturne\n|skill        = W\n|icon         = false\n|blurb        = {{sbc|Passive:}} {{ci|Nocturne}} gains {{sti|{{as|'''bonus''' attack speed}}}}.\n|blurb2      = {{sbc|Active:}} '''Nocturne''' gains a brief {{tip|spell shield}}. If it blocks an ability, the {{as|'''bonus''' attack speed}} is doubled for a few seconds.\n|description  = {{sbc|Passive:}} '''Nocturne''' gains {{sti|{{as|'''bonus''' attack speed}}}}.\n|leveling     = {{st|Bonus Attack Speed|{{ap|30 to 50}}%}}\n|icon2        = Shroud of Darkness.png\n|description2 = {{sbc|Active:}} '''Nocturne''' gains a {{tip|spell shield}} for {{fd|1.5}} seconds. Upon successfully blocking a hostile effect, ''Shroud of Darkness' ''{{as|'''bonus''' attack speed}} is doubled for 5 seconds.\n|leveling2    = {{st|Enhanced Bonus Attack Speed|{{ap|30*2 to 50*2}}%}}\n|cooldown     = {{ap|20 to 12}}\n|cast time = none\n|cost         = 50\n|costtype     = Mana\n|targeting    = Auto\n|affects      = Self\n|spelleffects = \n|notes        = \n* If ''Shroud of Darkness'' is active when '''Nocturne''' re-casts ''{{ai|Paranoia|Nocturne}}'' to dash to a target, its duration is refreshed every {{fd|0.25 seconds}} during the dash.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Nocturne%2FShroud+of+Darkness&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

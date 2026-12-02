@@ -1,0 +1,288 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Sion",
+  "display_name": "Sion",
+  "title": "The Undead Juggernaut",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 655,
+      "growth": 87,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 400,
+      "growth": 52,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68,
+      "growth": 4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.679,
+    "attack_speed_growth_pct": 1.3
+  },
+  "passive": {
+    "name": "Glory in Death",
+    "description": "Innate: Upon taking fatal damage, Sion enters stasis for 1.5 seconds to reanimate into a frenzy, restoring 100% of his maximum health but losing 2.3 : 24.4 (based on level) health every 0.264 seconds, increasing by[ 70% of the base value ][ 1.61 : 17.08 (based on level) ]per subsequent tick. Sion's health regeneration and any healing (except life steal) he receives during this time is 0% effective. Sion can only move and use his basic attacks and item actives, and empowers himself with the following effects:\n 1.75 attack speed minimum and maximum\n 100% life steal\nDeals bonus physical damage on-hit equal to 10% of the target's maximum health, capped at 75 against non-champions\n Ghosting\nOne cast of Death Surge, which replaces all of his abilities Sion's damage to structures is reduced to 40% under the effects of Glory in Death.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SionQ",
+      "name": "Decimating Smash",
+      "description": "Sion charges a powerful swing in an area in front of himself that will deal damage to enemies when released. If he charges for enough time, enemies hit by the swing will also be knocked up and stunned.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 40.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.4
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SionW",
+      "name": "Soul Furnace",
+      "description": "Sion shields himself and can reactivate after 3 seconds to deal Magic Damage to enemies nearby. When Sion kills enemies, he passively gains maximum Health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        15000,
+        14000,
+        13000,
+        12000,
+        11000
+      ],
+      "cost": [
+        65.0,
+        70.0,
+        75.0,
+        80.0,
+        85.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": 60.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.4
+            },
+            {
+              "stat": "max_health",
+              "ratio": 0.08
+            }
+          ],
+          "duration_ms": 3000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SionE",
+      "name": "Roar of the Slayer",
+      "description": "Sion fires a short range shockwave that damages and slows and reduces the Armor of the first enemy hit. If the shockwave hits a minion or monster, it will be knocked back, damaging, slowing, and reducing the Armor of all enemies that it passes through.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 65.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SionR",
+      "name": "Unstoppable Onslaught",
+      "description": "Sion charges in a direction, ramping up speed over time. He can steer his charge slightly with the mouse cursor location. When he collides with an enemy he deals damage and knocks them up based on the distance he has charged.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        140000,
+        100000,
+        60000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q damage from Meraki attribute 'Minimum Physical Damage'",
+      "Q is treated as a gap closer (auto-detected)",
+      "E damage from Meraki attribute 'Magic Damage'",
+      "slow not modelled in standstill"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

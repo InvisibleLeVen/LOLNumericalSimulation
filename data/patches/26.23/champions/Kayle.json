@@ -1,0 +1,358 @@
+{
+  "patch": "26.23",
+  "champion_id": "Kayle",
+  "display_name": "Kayle",
+  "title": "The Righteous",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 670.0,
+      "growth": 92.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 330.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 26.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 22.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 50.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.5,
+    "attack_speed_ratio": 0.666999995708465
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Kayle ascends through four forms that each grant additional bonuses. She ascends upon spending a skill point at {{stil|experience|levels}} 1, 6, 11, and 16. Level 1 - Zealous: Kayle's basic attacks on-attack generate a stack of Zeal for 5 seconds, refreshing on subsequent attacks and stacking up to 5 times. For each stack, she gains {{sti|attack speed|6%|attack speed bonus attack speed}}, up to a maximum of {{sti|attack speed|30%|attack speed}}. At max stacks, she becomes Exalted, gaining {{sti|ms|10% bonus movement speed}}. Level 6 - Arisen: Kayle becomes ranged and gains {{sti|range|350 bonus attack range}} for a total of {{sti|range|525}}. Level 11 - Aflame: Kayle gains 10% bonus size. While Kayle is Exalted, her basic attacks on-attack also launch a wave of fire forward that deals {{pplevel|20+3*(x-1)|11+x-1|formula=20 + 3 for every level starting from level 11|color=magic damage}} (+ 10% bonus AD) (+ 25% AP) magic damage to all enemies it passes through. The wave is affected by critical strike modifiers. Innate: {{ci|Kayle}} ascends through four forms that each grant additional bonuses: * Level 1 - Zealous: Kayle's basic attacks on-attack grant her stacking {{sti|as|attack speed}}, and at maximum stacks she also gains {{sti|ms|move speed}}. * Level 6 - Arisen: Kayle gains {{sti|range|range}} and becomes a ranged champion. * Level 11 - Aflame: While at maximum stacks, Kayle's basic attacks launches a fire wave that deals magic damage. * Level 16 - Transcendent: Kayle is permanently at maximum stacks, in addition to gaining even more {{sti|range|range}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "KayleQ",
+      "name": "Radiant Blast",
+      "description": "Active: Kayle conjures a portal in front of her that faces the target direction, from which, after 0.25 seconds, a celestial sword launches forward. The sword expands upon hitting an enemy, with targets struck in the area dealt magic damage, slowed for 2 seconds, and inflicted with 15% reduced {{sti|armor|armor}} and {{sti|magic resistance|magic resistance}} for 4 seconds. Active: {{ci|Kayle}} summons a celestial sword that travels forward and expands upon hitting a target, dealing magic damage, slowing, and reducing the {{sti|armor|armor}} and {{sti|magic resistance|magic resist}} of all targets struck.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "KayleW",
+      "name": "Celestial Blessing",
+      "description": "Active: Kayle and the target allied champion are healed and gain {{sti|bonus movement speed}} for 2 seconds from the start of the cast time. If cast without a valid target, or self-cast, Celestial Blessing will automatically target the closest allied champion in range, prioritizing the one with the lowest {{sti|health}}. Kayle can move during Celestial Blessing's cast time. Active: {{ci|Kayle}} {{sti|heals}} herself and an allied champion. Additionally, both of them gains {{sti|move speed}} for a brief time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        15000,
+        15000,
+        15000,
+        15000,
+        15000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            55.0,
+            80.0,
+            105.0,
+            130.0,
+            155.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.25
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "KayleE",
+      "name": "Starfire Spellblade",
+      "description": "Passive: Kayle deals bonus magic damage on-hit. Active: Kayle kindles her blade, empowering her next basic attack within 6 seconds to have an uncancellable windup and deal additional bonus magic damage on-hit that is capped at 400 against monsters. If Kayle is not yet Kayle|Arisen, this attack becomes ranged with {{sti|range|525 range}}. Kayle|Aflame Bonus: The attack explodes upon the target, dealing its damage to surrounding enemies and applying on-hit effects. This is affected by critical strike modifiers. Passive: {{ci|Kayle}} deals bonus magic damage on-hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 6000,
+          "damage_type": "magic",
+          "amount": [
+            15.0,
+            20.0,
+            25.0,
+            30.0,
+            35.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.1
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.2
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "KayleR",
+      "name": "Divine Judgment",
+      "description": "Active: Kayle grants herself or a target allied champion invulnerability for 2.5 seconds from the start of the cast time, and conjures flaming swords around herself. After 2.5 seconds, she rains the swords down around the target, dealing magic damage to nearby enemies. Kayle can move during Divine Judgment's cast time. Active: {{ci|Kayle}} grants herself or an allied champion invulnerability for the next few seconds, and conjures flaming swords around herself.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        140000,
+        125000,
+        110000
+      ],
+      "cost": [
+        100.0,
+        75.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "E modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Kayle/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Kayle/Radiant Blast",
+          "revid": 4092078,
+          "timestamp": "2026-11-03T21:28:46Z"
+        },
+        "W": {
+          "title": "Template:Data Kayle/Celestial Blessing",
+          "revid": 3997873,
+          "timestamp": "2026-03-09T15:04:29Z"
+        },
+        "E": {
+          "title": "Template:Data Kayle/Starfire Spellblade",
+          "revid": 3982990,
+          "timestamp": "2026-01-10T09:53:22Z"
+        },
+        "R": {
+          "title": "Template:Data Kayle/Divine Judgment",
+          "revid": 4092077,
+          "timestamp": "2026-11-03T21:28:43Z"
+        },
+        "P": {
+          "title": "Template:Data Kayle/Divine Ascent",
+          "revid": 4051190,
+          "timestamp": "2026-08-12T00:12:54Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

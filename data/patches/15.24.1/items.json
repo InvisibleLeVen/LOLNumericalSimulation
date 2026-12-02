@@ -1,0 +1,6 @@
+{
+  "patch": "15.24.1",
+  "schema_version": 1,
+  "items": [],
+  "note": "Reserved for a future items/runes rules module. Version 1 excludes items entirely; the simulator must not read this file as a battle modifier."
+}

@@ -1,0 +1,353 @@
+{
+  "patch": "26.23",
+  "champion_id": "Yone",
+  "display_name": "Yone",
+  "title": "The Unforgotten",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 105.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 500.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 4.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62.0,
+      "growth": 2.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 7.5,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Way of the Hunter",
+    "description": "Innate - Intent: Yone's {{sti|total critical strike chance}} is doubled from all other sources. Additionally,{{ft|every 1% critical strike chance in excess of 100%|critical strike chance is converted into {{sti|0.5 bonus attack damage}}.|every 50% critical strike chance in excess of 100%|critical strike chance is converted into {{sti|25 bonus attack damage}}.}} Yone's critical strikes deal only{{ft|{{critical damage|{{ccd|Yone|crit_base|100|mod={{ccd|Yone|crit_mod}}}} AD}} physical damage.|{{#expr:{{ccd|Yone|crit_mod*100}}}}% of the {{sti|critical damage}} champions usually have.}} Innate - Steel and Spirit: Yone's basic attacks alternate between his Steel Sword|Steel and Azakana Sword|azakana on-attack. Yone begins attacking with Steel Sword|Steel, and basic attacks with Azakana Sword|azakana deal 50% AD physical damage and 50% AD magic damage. Innate - Intent: {{ci|Yone}} gains increased {{sti|critical strike chance}}. He also gains {{sti|attack damage}} from excess {{sti|critical strike chance}}. However, his critical strikes deal reduced damage. Innate - Steel and Spirit: Yone's basic attacks alternate between his Steel Sword|Steel and Azakana Sword|azakana. His Azakana Sword|azakana deals equal parts physical|pdamage and magic|mdamage damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "YoneQ",
+      "name": "Mortal Steel",
+      "description": "Active: Yone thrusts his Steel Sword in a line in the target direction that deals physical damage to enemies hit and applies on-hit and on-attack effects to the first enemy hit. Mortal Steel's damage based on its AD ratio can critically strike. If this hits at least one enemy, Yone generates a stack of Gathering Storm for 6 seconds, stacking up to 2 times and refreshing on subsequent hits. At 2 stacks, the next Mortal Steel cast consumes them all to become empowered with a new effect. Gathering Storm Bonus: Yone dashes a fixed distance in the target direction and unleashes a whirlwind in the same direction, both applying and triggering the same effects and additionally knocking up enemies hit in their path for 0.75 seconds, but being unable to affect the same target twice. Active: {{ci|Yone}} thrusts his Steel Sword in a line in the target direction that deals physical damage to enemies hit and applies on-hit and on-attack effects to the first enemy hit. This can critically strike.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            25.0,
+            50.0,
+            75.0,
+            100.0,
+            125.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.05
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "YoneW",
+      "name": "Spirit Cleave",
+      "description": "Active: Yone cleaves with his Azakana Sword|azakana in a cone in the target direction, dealing equal parts physical|physical damage and magic|magic damage damage to enemies hit. The total mixed damage has a minimum threshold of {{pp|30+10*x for 8;then + 20*x for 5;then + 40*x for 7|formula=30 + 10 per level until lvl 8, then + 20 per level until lvl 13, then + 40 per level}} against minions and a maximum threshold of {{pp|140+10*x for 20|formula=140 + 10 per level}} against monsters. If this hits an enemy, Yone grants himself a shield for {{pp|40 + (90-40)/17*(x-1) for 20}} (+ 65% bonus AD) for 1.5 seconds, increased by 100% if it hits a champion and by 50% for each subsequent champion hit. Active: {{ci|Yone}} cleaves his Azakana Sword|azakana in a cone in the target direction, dealing equal parts physical|pdamage and magic|mdamage damage to enemies hit based on their maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0
+          ],
+          "scaling": [
+            {
+              "stat": "target_max_health",
+              "ratio": 0.08
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "YoneE",
+      "name": "Soul Unbound",
+      "description": "Active: Yone dashes a fixed distance in the target direction, including through terrain, discarding his body and entering Spirit Form for 5 seconds. Yone's body is untargetable and is sent the same distance behind the cast location, though not through terrain, and is reclaimed when Soul Unbound ends. Spirit Form: Yone becomes ghosted and gains {{sti|ms|{{pp|10 to 30 for 11|0 to 3|key=%|type=seconds active|label1=seconds since the start of the initial dash|label=bonus movement speed bonus movement speed}}}}. His damaging basic attacks and abilities against enemy champions apply a mark that stores a portion of the post-mitigation physical damage and magic damage dealt to the target by his attacks and abilities. Activation resets {{ais|Way of the Hunter|Yone}} current sword state. Soul Unbound can be recast after 0.5 seconds, and automatically does so after the duration. Active: {{ci|Yone}} dashes in the target direction, leaving his body behind and entering Spirit Form for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        19000,
+        16000,
+        13000,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "true",
+          "amount": [
+            25.0,
+            27.5,
+            30.0,
+            32.5,
+            35.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "true",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "YoneR",
+      "name": "Fate Sealed",
+      "description": "Active: Yone prepares a strike over the cast time, then marks all enemies within an area in the target direction, knocking them down and stunning them for 1 second. He blinks 200 units beyond the center of the last enemy champion struck, or else to maximum range instead. After {{fd seconds|From the end of the cast time}}, a gust rushes along the same area that deals equal parts physical|pdamage and magic|mdamage damage to marked enemies within and pulls them towards the location Yone blinked to, then knocks them up for 0.75 seconds. The stun ends prematurely upon the pull. Active: {{ci|Yone}} prepares a strike over an area in the target direction, knocking down and briefly stunning enemies within. He then blinks behind the furthest target, else to max range.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 750,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            200.0,
+            300.0,
+            400.0,
+            500.0,
+            600.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q cooldown missing/zero in Wiki template; fallback 5s",
+      "W cooldown missing/zero in Wiki template; fallback 5s"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Yone/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Yone/Mortal Steel",
+          "revid": 4093864,
+          "timestamp": "2026-11-13T22:38:17Z"
+        },
+        "W": {
+          "title": "Template:Data Yone/Spirit Cleave",
+          "revid": 4066502,
+          "timestamp": "2026-09-25T04:22:24Z"
+        },
+        "E": {
+          "title": "Template:Data Yone/Soul Unbound",
+          "revid": 4093305,
+          "timestamp": "2026-11-10T15:52:48Z"
+        },
+        "R": {
+          "title": "Template:Data Yone/Fate Sealed",
+          "revid": 4009198,
+          "timestamp": "2026-04-16T00:22:53Z"
+        },
+        "P": {
+          "title": "Template:Data Yone/Way of the Hunter",
+          "revid": 4088438,
+          "timestamp": "2026-10-21T01:21:08Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

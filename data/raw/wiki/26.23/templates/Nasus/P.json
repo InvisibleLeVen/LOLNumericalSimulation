@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Nasus/Soul Eater",
+  "title": "Template:Data Nasus/Soul Eater",
+  "revid": 4057470,
+  "timestamp": "2026-08-27T09:10:39Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Soul Eater|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Nasus\n|skill        = I\n|icon         = Soul Eater.png\n|blurb        = {{sbc|Innate:}} {{ci|Nasus}} gains {{as|{{sti|life steal}}}} based on level.\n|description  = {{sbc|Innate:}} '''Nasus''' gains {{as|{{sti|life steal|{{pp|key=%|10 to 20 for 3|1 to 13}} life steal}}}}.\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* No additional details.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Nasus%2FSoul+Eater&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

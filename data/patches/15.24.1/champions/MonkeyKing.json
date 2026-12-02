@@ -1,0 +1,277 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "MonkeyKing",
+  "display_name": "Wukong",
+  "title": "the Monkey King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 610,
+      "growth": 99,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 330,
+      "growth": 65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 31,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 3.5,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.69,
+    "attack_speed_growth_pct": 3.0
+  },
+  "passive": {
+    "name": "Stone Skin",
+    "description": "Innate: Wukong gains 6 : 10 (based on level) bonus armor and regenerates an additional[ 0.35% of his maximum health every 5 seconds. ][ 0.035% of his maximum health every 0.5 seconds. ]Whenever Wukong or his clone damage an enemy champion or monster, he generates a stack of Strength of Stone for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. Stacks expire by one every second when the duration ends. Strength of Stone: For each stack,[ Stone Skin's effects are increased by 100%, ][ Wukong gains 6 : 10 (based on level) additional bonus armor and further regenerates an additional 0.35% of his maximum health every 5 seconds, ]up to a maximum of 36 : 60 (based on level) bonus armor and total additional regeneration of[ 2.1% maximum health every 5 seconds. ][ 0.21% maximum health every 0.5 seconds. ]",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "MonkeyKingDoubleAttack",
+      "name": "Crushing Blow",
+      "description": "Wukong's next attack gains attack range, deals bonus damage, and reduces the target's armor for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 5000,
+          "damage_type": "physical",
+          "amount": 20.0,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.55
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "armor_shred_pct",
+          "duration_ms": 5000,
+          "params": {
+            "pct": 10.0
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "MonkeyKingDecoy",
+      "name": "Warrior Trickster",
+      "description": "Wukong becomes <font color='#91d7ee'>Invisible</font> and dashes in a direction, leaving behind a clone that will attack nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        21000,
+        20000,
+        19000,
+        18000
+      ],
+      "cost": [
+        60.0,
+        55.0,
+        50.0,
+        45.0,
+        40.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "MonkeyKingNimbus",
+      "name": "Nimbus Strike",
+      "description": "Wukong dashes to a targeted enemy and sends out images to attack enemies near his target, dealing damage to each enemy struck.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9250,
+        8500,
+        7750,
+        7000
+      ],
+      "cost": [
+        30.0,
+        35.0,
+        40.0,
+        45.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 80.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "MonkeyKingSpinToWin",
+      "name": "Cyclone",
+      "description": "Wukong's extends his staff and spins it around repeatedly, gaining Move Speed.<br><br>Enemies struck take damage and are knocked up.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        130000,
+        110000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W",
+      "E"
+    ],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q modelled as an empowered next attack",
+      "Q damage from Meraki attribute 'Bonus Physical Damage'",
+      "W is treated as a gap closer (auto-detected)",
+      "E damage from Meraki attribute 'Magic Damage'",
+      "E is treated as a gap closer (auto-detected)"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "patch": "26.23",
+  "champion_id": "Rengar",
+  "display_name": "Rengar",
+  "title": "The Pridestalker",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 590.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 4.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.667,
+    "attack_speed_growth_pct": 3.0,
+    "attack_speed_ratio": 0.666999995708465
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Upon casting a basic ability or using {{ais|Savagery|Rengar}} first attack, Rengar generates a stack of Ferocity|buzzword3 for 1 second, stacking up 4 times but not refreshing on subsequent triggers {{bug|2}}. Generated Ferocity|buzzword3 is prevented from expiring for 10 seconds after dealing damage, excluding periodic or proc damage, or upon taking any damage. At maximum stacks, his next basic ability consumes them all to become empowered with an additional effect and grant him an additional cast along with {{sti|ms|{{pp|key=%|30 to 50 for 3|1 to 13|color=ms}} bonus movement speed}} for 1.5 seconds. Innate: While in brush, Rengar gains Unseen Predator, which lingers for 0.35 seconds upon exiting brush. Unseen Predator is lost immediately if Rengar exits the brush using {{si|Flash}} or {{si|Hexflash}}. Unseen Predator: Rengar's next basic attack on-attack generates 1 Ferocity|buzzword3 if none of his {{as was generated this way|The next use of Unseen Predator after consuming all Ferocity from an empowered ability will count for this effect}}. The attack also has massively increased range and causes him to leap to the target's location if they are beyond his normal basic attack range, attacking the target upon arrival and landing 50 units in front of them. Rengar can cast any of his abilities during the dash. The start of the leap is the end of Rengar's attack windup, putting the attack timer on cooldown, triggering on-attack effects and additionally refreshing the Ferocity|buzzword3 duration. {{Anchor|Bonetooth Necklace}}Innate - Bonetooth Necklace: Scoring a takedown against an enemy champion within 3 seconds of damaging them grants Rengar a Trophy, once per unique champion and up to 5. An additional Trophy is made available through the event The Hunt is On! with the 20px|border|link= Head of Kha'Zix. Trophies grant {{sti|bonus attack damage}} equal to {{pp|type=20px|border|adjustsize|link= Trophies|key=%|x^2 for 6|x;Head of Kha'Zix|formula=(Number of Trop",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RengarQ",
+      "name": "Savagery",
+      "description": "Active: Rengar gains {{sti|40% bonus attack speed}} on his next two basic attacks on-attack within 3 seconds. His first attack on-hit is empowered to stab the target, having an uncancellable windup, gaining {{sti|range|25 bonus range}}, and dealing additional physical damage|physical damage. Ferocity Bonus: Savagery's damage is modified to deal {{pp|35 to 140 for 8; 150 + (240-150)/9*(x-1) for 12|formula = 20 + 15 per level until level 8, then + 10 per level|color=physical damage}} (+ 20% AD) bonus physical damage. In addition to gaining another instance of the base attack speed on-cast, consuming the attack also grants {{pp|key=%|50 + (101-50)/17*(x-1) for 20 bonus attack speed}} for 5 seconds. Active: {{ci|Rengar}} gains {{sti|bonus attack speed}} for his next two basic attacks. His next basic attack deals bonus physical damage and will critically strike, dealing increased damage based on his {{sti|critical strike chance}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        5500,
+        5000,
+        4500,
+        4000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 3000,
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            55.0,
+            90.0,
+            125.0,
+            160.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.05
+            }
+          ],
+          "charges": 2
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RengarW",
+      "name": "Battle Roar",
+      "description": "Passive: Rengar stores 50% of the post-mitigation damage he has taken in the last 1.5 seconds as grey health on his health bar, increased to 100% of damage taken from monsters. Active: Rengar roars, dealing magic damage to nearby enemies and {{pp|65 + (130-65)/17*(x-1) for 20 bonus magic damage}} to monsters, and consuming his grey health to heal for the consumed amount. Ferocity Bonus: Battle Roar's damage is modified to deal {{pp|50 + (220-50)/17*(x-1) for 20|color=magic damage}} (+ 80% AP) magic damage. Rengar cleanses himself from all crowd control. Passive: {{ci|Rengar}} stores grey health equal to a portion of damage taken within a brief moment.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            80.0,
+            110.0,
+            140.0,
+            170.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RengarE",
+      "name": "Bola Strike",
+      "description": "Active: Rengar throws a bola in the target direction that deals physical damage to the first enemy hit and slows them for 1.75 seconds, as well as revealing them for 2 seconds and granting sight of a 150-unit radius around them for the same duration. Ferocity Bonus: Bola Strike's damage is modified to deal {{pp|50 + (305-50)/17*(x-1) for 20|color=physical damage}} (+ 80% bonus AD) physical damage. The target is rooted instead of slowed. Active: {{ci|Rengar}} throws a bola in the target direction that deals physical damage and briefly slows the first enemy hit, revealing them for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            55.0,
+            100.0,
+            145.0,
+            190.0,
+            235.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RengarR",
+      "name": "Thrill of the Hunt",
+      "description": "Passive: Rengar also gains Rengar while camouflaged from any source. Active: Rengar prowls for a duration, gaining {{sti|ms|bonus movement speed}}. After a 2-second delay, he also becomes camouflaged and gains Rengar. During this time, Rengar will detect the nearest enemy champion in range, revealing and gaining sight of a 100-unit radius around them. Enemies detected are revealed for the remaining full duration. Passive: {{ci|Rengar}} also gains Rengar while camouflaged.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        100000,
+        95000,
+        90000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Rengar/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Rengar/Savagery",
+          "revid": 4052789,
+          "timestamp": "2026-08-20T02:56:07Z"
+        },
+        "W": {
+          "title": "Template:Data Rengar/Battle Roar",
+          "revid": 4093217,
+          "timestamp": "2026-11-09T11:53:15Z"
+        },
+        "E": {
+          "title": "Template:Data Rengar/Bola Strike",
+          "revid": 4009137,
+          "timestamp": "2026-04-15T21:28:51Z"
+        },
+        "R": {
+          "title": "Template:Data Rengar/Thrill of the Hunt",
+          "revid": 4092808,
+          "timestamp": "2026-11-05T06:30:16Z"
+        },
+        "P": {
+          "title": "Template:Data Rengar/Unseen Predator",
+          "revid": 4097997,
+          "timestamp": "2026-11-28T01:03:36Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

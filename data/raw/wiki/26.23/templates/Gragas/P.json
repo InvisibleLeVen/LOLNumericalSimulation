@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Gragas/Happy Hour",
+  "title": "Template:Data Gragas/Happy Hour",
+  "revid": 3985369,
+  "timestamp": "2026-01-19T21:44:51Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Happy Hour|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Gragas\n|skill        = I\n|icon         = Happy Hour.png\n|blurb        = {{sbc|Innate:}} Every few seconds, {{ci|Gragas}} will {{tip|heal}} a portion of {{as|his '''maximum''' health}} upon casting an {{tip|ability}}.\n|description  = {{sbc|Innate:}} Periodically, after casting an {{tip|ability}}, '''Gragas''' {{tip|heals}} himself for {{as|{{sti|health|{{fd|5.5}}% of his '''maximum''' health}}}}.\n|static       = {{pp|12 to 6|1;6;11;16}}\n|targeting    = Passive\n|affects      = Self\n|damagetype   = \n|spellshield  = \n|spelleffects = \n|projectile   = \n|grounded     = \n|knockdown    = \n|notes        = \n* No additional details.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Gragas%2FHappy+Hour&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

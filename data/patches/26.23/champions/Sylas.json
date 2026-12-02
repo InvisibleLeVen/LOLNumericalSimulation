@@ -1,0 +1,309 @@
+{
+  "patch": "26.23",
+  "champion_id": "Sylas",
+  "display_name": "Sylas",
+  "title": "The Unshackled",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 600.0,
+      "growth": 122.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 400.0,
+      "growth": 70.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 29.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 61.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.645,
+    "attack_speed_growth_pct": 3.5,
+    "attack_speed_ratio": 0.644999980926513
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever Sylas casts an ability, he generates a stack of Unshackled for 4 seconds, refreshing on subsequent casts and stacking up to 3 times. Unshackled: Sylas' next basic attack gains {{sti|125% bonus attack speed}} and is empowered to have an uncancellable windup and consume a stack to whirl his chains around him, dealing 130% AD (+ 30% AP) magic damage to the primary target and 40% AD (+ 20% AP) magic damage to nearby enemies. Unshackled deals 115% damage to monsters, and executes minions that are secondary targets and would be left below {{sti|25 health}}. Petricite Burst can critically strike for {{critical damage|175|100|critical damage}} damage only against the primary target. Innate: {{cis|Sylas}} ability casts generate stacks of Unshackled that stack up to a cap. While he has stacks, he gains tremendous {{sti|bonus attack speed}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SylasQ",
+      "name": "Chain Lash",
+      "description": "Active: Sylas lashes out two chains that converge to the target location and extend beyond it up to a maximum range, dealing magic damage to enemies hit and slowing them for 1.5 seconds. After a 0.6-second delay, the chains' intersection explodes to deal magic damage to enemies within, reduced to 40% against minions. Active: {{ci|Sylas}} lashes out two chains that converge at the target location, dealing magic damage to enemies hit and slowing them for a brief moment.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 400,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        55.0,
+        55.0,
+        55.0,
+        55.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.4
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SylasW",
+      "name": "Kingslayer",
+      "description": "Active: Sylas dashes to the front of the target enemy's location then strikes them to deal magic damage. If this damages a champion, Sylas is also healed, increased by {{pp|type=his missing health|key=%|0 to 100 for 11|key1=%|0 to 60|formula=1% per 0.6% of Sylas' missing health|health}}. Active: {{ci|Sylas}} dashes to the target enemy and strikes them to deal magic damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        10500,
+        9000,
+        7500,
+        6000
+      ],
+      "cost": [
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            110.0,
+            145.0,
+            180.0,
+            215.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SylasE",
+      "name": "Abscond",
+      "description": "Active: Sylas dashes to the target location. Within 3.5 seconds, he can cast Sylas after a {{fd-second delay|Starts on-cast, not after completing the dash}} from casting Abscond. Sylas can be cast during the dash. Active: {{ci|Sylas}} dashes to the target location. He can then cast Sylas within a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12000,
+        11000,
+        10000,
+        9000
+      ],
+      "cost": [
+        65.0,
+        65.0,
+        65.0,
+        65.0,
+        65.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SylasR",
+      "name": "Hijack",
+      "description": "Active: Sylas launches his chains at the target enemy champion, gaining a copy of their ultimate ability and revealing them for {{fd seconds|Estimated, from start of cast time}}. Sylas cannot select the same champion again for a set duration, and can hold the hijacked ultimate for up to 90 seconds, during which he can recast Hijack. Recast: Sylas casts his hijacked ultimate ability at no cost, scaling based on Hijack's rank and his own statistics. Hijacked ultimates and abilities that do not scale with {{sti|ability power}} have their {{sti|attack damage}} ratios converted to ability power ratios, scaling with 0.6% AP per 1% total AD, and 0.4% AP per 1% bonus AD respectively. Active: {{ci|Sylas}} launches his chains at the target enemy champion, gaining a copy of their ultimate ability and briefly revealing them. He cannot steal from the same champion again for a while, and can hold the hijacked ability for some time, during which he can recast Hijack.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        80000,
+        67500,
+        55000
+      ],
+      "cost": [
+        75.0,
+        75.0,
+        75.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Sylas/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Sylas/Chain Lash",
+          "revid": 4046589,
+          "timestamp": "2026-07-28T20:03:55Z"
+        },
+        "W": {
+          "title": "Template:Data Sylas/Kingslayer",
+          "revid": 4026459,
+          "timestamp": "2026-06-09T21:58:35Z"
+        },
+        "E": {
+          "title": "Template:Data Sylas/Abscond",
+          "revid": 4007757,
+          "timestamp": "2026-04-12T14:11:31Z"
+        },
+        "R": {
+          "title": "Template:Data Sylas/Hijack",
+          "revid": 4093074,
+          "timestamp": "2026-11-07T14:09:14Z"
+        },
+        "P": {
+          "title": "Template:Data Sylas/Petricite Burst",
+          "revid": 4061737,
+          "timestamp": "2026-09-12T06:15:21Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

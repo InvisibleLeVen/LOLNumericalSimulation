@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Olaf/Berserker Rage",
+  "title": "Template:Data Olaf/Berserker Rage",
+  "revid": 4046494,
+  "timestamp": "2026-07-28T13:28:38Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Berserker Rage|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Olaf\n|skill        = I\n|icon         = Berserker Rage.png\n|blurb        = {{sbc|Innate:}} {{ci|Olaf}} gains {{sti|{{as|'''bonus''' attack speed}}}} and {{as|{{sti|life steal}}}} based on {{as|his '''missing''' health}}.\n|description =  {{sbc|Innate:}} '''Olaf''' gains {{pp|0 to 100 by 5|0 to 70|formula= 1% per 0.7% '''missing''' health. ''This is capped at 70% '''missing''' health.''|label1='''missing''' health|label=Percent of level-scaling value|key=%|key1=%|color=hp}} of {{sti|{{as|{{pp|50+(50/17)*(x-1)*(0.7025+0.0175*(x-1)) for 20|key=%}} '''bonus''' attack speed}}}} and {{sti|{{as|{{pp|8+(17/17)*(x-1)*(0.7025+0.0175*(x-1)) for 20|key=%}} life steal}}}}.\n|targeting = Passive\n|affects   = Self\n|notes     =\n* No additional details. \n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Olaf%2FBerserker+Rage&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

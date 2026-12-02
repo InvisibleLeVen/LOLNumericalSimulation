@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Jayce/Lightning Field",
+  "title": "Template:Data Jayce/Lightning Field",
+  "revid": 3948933,
+  "timestamp": "2025-08-20T14:28:04Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Lightning Field|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Jayce\n|skill        = W\n|icon         = false\n|blurbicon    = Lightning Field.png\n|blurb        = {{sbc|Passive:}} {{cis|Jayce}} {{tip|basic attacks}} restore {{sti|{{as|mana}}}} {{tip|on-hit}}.\n|blurb2       = {{sbc|Active:}} '''Jayce''' surrounds himself with an electric field for a few seconds, continually dealing {{as|magic damage}} to nearby enemies.\n|description  = {{sbc|Passive:}} '''Jayce's''' {{tip|basic attacks}} restore {{sti|{{as|mana}}}} {{tip|on-hit}}.\n|leveling     = {{st|Mana Restored|{{as|{{ap|15 to 25 6}}|Mana}}}}\n|icon2        = Lightning Field.png\n|description2 = {{sbc|Active:}} '''Jayce''' surrounds himself with an electric field for 4 seconds that deals {{as|magic damage}} every second to nearby enemies.\n|leveling2    = {{st|Magic Damage Per Tick|{{ap|35 to 110 6}} {{as|(+ 25% AP)}}|Total Magic Damage|{{ap|35*4 to 110*4 6}} {{as|(+ 100% AP)}}}}\n|effect radius= {{tip|cr|icononly = true}} 350\n|cooldown     = 10\n|cdstart      = on-cast\n|cost         = 40\n|costtype     = Mana\n|cast time = none\n|targeting    = Auto\n|affects      = Self, Enemies\n|damagetype   = magic\n|spelleffects = aoedot\n|onhiteffects = \n|spellshield  = \n|notes        = \n* The {{as|{{sti|mana}}}} restore triggers on {{tip|structures}}.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Jayce%2FLightning+Field&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

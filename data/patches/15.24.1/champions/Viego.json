@@ -1,0 +1,259 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Viego",
+  "display_name": "Viego",
+  "title": "The Ruined King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630,
+      "growth": 109,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 10000,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34,
+      "growth": 4.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 57,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 7,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 200,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.25
+  },
+  "passive": {
+    "name": "Sovereign's Domination",
+    "description": "Innate: Whenever Viego scores an enemy champion takedown while alive and within 3 seconds of damaging them, a Mist Wraith spawns from that champion's corpse for 8 seconds. Viego can basic attack a Mist Wraith to consume it: causing him to blink to its location after winding up for 1 second, during which he is untargetable (except to turrets) and unable to act. He then gains Possession and heals himself for 2% (+ 2.5% per 100 bonus AD) (+ 2% per 100 AP) (+ 5% per 100% bonus attack speed) of the target's maximum health. Possession: For 10 seconds, Viego assumes the enemy champion's form and gains their basic attacks, basic abilities, items, and base stats (based on Viego's level). He also gains a free cast of Heartbreaker, which is initially placed on a 1.5-second cooldown, and 10% bonus movement speed while facing enemy champions within 2500 units. Viego cannot use item actives, consumable items, nor the shop during Possession. Casting Heartbreaker or attacking a Mist Wraith ends Posses",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "ViegoQ",
+      "name": "Blade of the Ruined King",
+      "description": "Viego's spectral blade passively deals bonus percent current Health damage <OnHit>On-Hit</OnHit> and strikes twice vs. enemies he recently hit with an Ability, stealing Health.<br><br>Viego can activate this Ability to thrust his zweihander forward, impaling enemies in front of him.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        4500,
+        4000,
+        3500,
+        3000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 15.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "ViegoW",
+      "name": "Spectral Maw",
+      "description": "Viego charges up before dashing forward, releasing a ball of concentrated Black Mist that stuns the first enemy hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "ViegoE",
+      "name": "Harrowed Path",
+      "description": "Viego commands the Black Mist to haunt and surround a piece of terrain. Viego can hide in the Mist as a wraith, gaining camouflage, Move Speed, and Attack Speed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        14000,
+        12000,
+        10000,
+        8000,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "ViegoR",
+      "name": "Heartbreaker",
+      "description": "Viego teleports to a nearby location and executes an enemy champion on arrival, piercing their heart and causing a destructive shockwave around them that knocks away their allies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        120000,
+        100000,
+        80000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W"
+    ],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q damage from Meraki attribute 'Minimum Physical Damage'",
+      "slow not modelled in standstill",
+      "W is treated as a gap closer (auto-detected)"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

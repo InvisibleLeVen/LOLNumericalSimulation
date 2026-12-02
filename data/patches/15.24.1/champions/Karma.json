@@ -1,0 +1,278 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Karma",
+  "display_name": "Karma",
+  "title": "the Enlightened One",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630,
+      "growth": 109,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 374,
+      "growth": 40,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 28,
+      "growth": 5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 51,
+      "growth": 3.3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 13,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 525,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.3
+  },
+  "passive": {
+    "name": "Gathering Fire",
+    "description": "Innate: Mantra's current cooldown is reduced by 4 seconds for each enemy champion hit by Karma's damaging abilities.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "KarmaQ",
+      "name": "Inner Flame",
+      "description": "Karma sends forth a ball of spirit energy that explodes and deals damage upon hitting an enemy unit.<br><br>Mantra Bonus: In addition to the explosion, Mantra increases the destructive power of her Inner Flame, creating a cataclysm which deals damage after a short delay.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 60.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "KarmaSpiritBind",
+      "name": "Focused Resolve",
+      "description": "Karma creates a tether between herself and a targeted enemy, dealing damage and revealing them. If the tether is not broken, the enemy will be rooted and damaged again.<br><br>Mantra Bonus: Karma strengthens the link, healing herself and extending the root duration.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 40.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.45
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "KarmaSolKimShield",
+      "name": "Inspire",
+      "description": "Karma summons a protective shield that absorbs incoming damage and increases the Move Speed of the protected ally.<br><br>Mantra Bonus: Energy radiates out from her target, strengthening the initial shield and applying Inspire to nearby allied champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": 80.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ],
+          "duration_ms": 2500
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "KarmaMantra",
+      "name": "Mantra",
+      "description": "Karma empowers her next ability to do an additional effect. Mantra is available at level 1 and does not require a skill point.",
+      "max_rank": 4,
+      "unlock_levels": [
+        6,
+        11,
+        16,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        40000,
+        38000,
+        36000,
+        34000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+      "passive needs manual review",
+      "Q damage from Meraki attribute 'Magic Damage'",
+      "slow not modelled in standstill",
+      "W damage from Meraki attribute 'Magic Damage'"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

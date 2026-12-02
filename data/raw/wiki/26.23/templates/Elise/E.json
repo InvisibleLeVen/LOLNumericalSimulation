@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Elise/Cocoon",
+  "title": "Template:Data Elise/Cocoon",
+  "revid": 3906643,
+  "timestamp": "2025-06-06T04:36:51Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Cocoon|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Elise\n|skill        = E\n|icon         = Cocoon.png\n|blurb        = {{sbc|Active:}} {{ci|Elise}} fires a web in the target direction that {{tip|stun|stuns}} the first enemy hit.\n|description  = {{sbc|Active:}} '''Elise''' fires a web in the target direction, {{tip|stun|stunning}} the first enemy hit for a few seconds, during which they are also {{tip|true sight|revealed}}.\n|leveling     = {{st|Stun Duration|{{ap|1.6 to 2.4}} seconds}}\n|cooldown     = {{ap|12 to 10}}\n|cost         = 50\n|costtype     = Mana\n|target range = {{tip|cr|icononly = true}} 1100\n|cast time    = {{fd|0.25}}\n|width        = {{tip|er|icononly = true}} 110\n|speed        = 1600\n|targeting    = Direction\n|affects      = Enemies\n|damagetype   = \n|projectile   = true\n|spelleffects = \n|onhiteffects = \n|spellshield  = True\n|notes        = \n{{Effect at cast time end}}\n* ''Cocoon'' deals no damage and thus does '''not''' trigger {{tip|turret}} aggro, or effects such as {{ii|Elixir of Sorcery}} and {{ris|Sudden Impact}} activation.\n* ''Cocoon'' will activate [[combat status]] despite not dealing any damage.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Elise%2FCocoon&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

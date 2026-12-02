@@ -1,0 +1,303 @@
+{
+  "patch": "26.23",
+  "champion_id": "Nasus",
+  "display_name": "Nasus",
+  "title": "The Curator of the Sands",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 326.0,
+      "growth": 62.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 67.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.45,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 3.48,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Nasus gains {{sti|life steal|{{pp|key=%|10 to 20 for 3|1 to 13 life steal}}}}. Innate: {{ci|Nasus}} gains {{sti|life steal}} based on level.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "NasusQ",
+      "name": "Siphoning Strike",
+      "description": "Active: Nasus empowers his next basic attack within 10 seconds to have an uncancellable windup, gain {{sti|range|50 bonus range}}, and deal bonus physical damage. Siphoning Strike's flat bonus damage is affected by critical strike modifiers. If Siphoning Strike kills the target, Nasus permanently gains 4 stacks|buzzword, increased to 10|buzzword if the target is a champion, large minion, or large monster. Siphoning Strike resets Nasus' basic attack timer. Active: {{cis|Nasus}} next basic attack within a period will gain {{sti|range|bonus range}} and deal bonus physical damage based on the amount of Siphoning Strike|buzzword stacks.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        7500,
+        6500,
+        5500,
+        4500,
+        3500
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 10000,
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            50.0,
+            70.0,
+            90.0,
+            110.0
+          ],
+          "scaling": [],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "NasusW",
+      "name": "Wither",
+      "description": "Active: Nasus ages the target enemy champion for 5 seconds, slowing them by 35% and crippling them by{{ft|75% of that amount,|{{ap|35*0.75}}%,}}both increasing every second over the duration. Active: {{ci|Nasus}} ages the target enemy champion for a few seconds, gradually slowing and crippling them over the duration.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        15000,
+        14000,
+        13000,
+        12000,
+        11000
+      ],
+      "cost": [
+        80.0,
+        80.0,
+        80.0,
+        80.0,
+        80.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "NasusE",
+      "name": "Spirit Fire",
+      "description": "Active: Nasus unleashes a spirit fire at the target location, granting sight of the area for {{fd seconds|Estimated}} and, after a {{rutngt|0.25}} delay, dealing magic damage to enemies within. The fire then remains for 5 seconds, dealing magic damage each second to enemies within and inflicting them with {{sti|armor penetration|armor reduction}}, lingering for 1 second. Active: {{ci|Nasus}} unleashes a spirit fire at the target location that deals magic damage to enemies within.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            80.0,
+            110.0,
+            140.0,
+            170.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "NasusR",
+      "name": "Fury of the Sands",
+      "description": "Active: Nasus empowers himself for 15 seconds, gaining {{sti|health|bonus health}}, {{sti|armor|bonus armor}}, {{sti|mr|bonus magic resistance}}, increased size, and {{sti|range|50 bonus attack range}} for the duration. While Nasus is empowered, he deals magic damage every 0.5 seconds to nearby enemies, capped at 240 per second, and {{ais|Siphoning Strike|Nasus}} {{sti|cooldown}} is halved. Active: {{ci|Nasus}} empowers himself for some time, gaining bonus size, {{sti|health|health}}, {{sti|armor|armor}}, {{sti|mr|magic resist}}, and {{sti|range|attack range}}.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 200,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Nasus/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Nasus/Siphoning Strike",
+          "revid": 4091418,
+          "timestamp": "2026-10-30T16:04:30Z"
+        },
+        "W": {
+          "title": "Template:Data Nasus/Wither",
+          "revid": 4064193,
+          "timestamp": "2026-09-19T15:53:27Z"
+        },
+        "E": {
+          "title": "Template:Data Nasus/Spirit Fire",
+          "revid": 4035787,
+          "timestamp": "2026-06-26T00:36:47Z"
+        },
+        "R": {
+          "title": "Template:Data Nasus/Fury of the Sands",
+          "revid": 4007699,
+          "timestamp": "2026-04-12T12:12:24Z"
+        },
+        "P": {
+          "title": "Template:Data Nasus/Soul Eater",
+          "revid": 4057470,
+          "timestamp": "2026-08-27T09:10:39Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Trundle",
+  "display_name": "Trundle",
+  "title": "the Troll King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650,
+      "growth": 110,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 340,
+      "growth": 45,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 37,
+      "growth": 3.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68,
+      "growth": 4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.67,
+    "attack_speed_growth_pct": 2.9
+  },
+  "passive": {
+    "name": "King's Tribute",
+    "description": "Heals on nearby enemy death (no minions).",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TrundleTrollSmash",
+      "name": "Chomp",
+      "description": "Trundle bites his opponent, dealing damage, briefly slowing and sapping some of their Attack Damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        3500,
+        3500,
+        3500,
+        3500,
+        3500
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 7000,
+          "charges": 1,
+          "damage_type": "physical",
+          "amount": 10,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.15
+            }
+          ],
+          "on_hit_effects": [
+            {
+              "type": "stat_buff",
+              "target": "self",
+              "duration_ms": 5000,
+              "mods": [
+                {
+                  "stat": "attack_damage",
+                  "flat": 20
+                }
+              ]
+            },
+            {
+              "type": "stat_buff",
+              "target": "enemy",
+              "duration_ms": 5000,
+              "mods": [
+                {
+                  "stat": "attack_damage",
+                  "flat": -10
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "trundledesecrate",
+      "name": "Frozen Domain",
+      "description": "Trundle turns target location into his domain, gaining Attack Speed, Move Speed, and increased healing from all sources while on it.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        18000,
+        17000,
+        16000,
+        15000,
+        14000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "self",
+          "status": "attack_speed_pct",
+          "duration_ms": 8000,
+          "params": {
+            "pct": 30
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "buff"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TrundleCircle",
+      "name": "Pillar of Ice",
+      "description": "Trundle creates an ice pillar at target location, becoming impassable terrain and slowing all nearby enemy units.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        21000,
+        19500,
+        18000,
+        16500,
+        15000
+      ],
+      "cost": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "utility"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TrundlePain",
+      "name": "Subjugate",
+      "description": "Trundle immediately steals a percent of his target's Health, Armor and Magic Resistance. Over the next 4 seconds the amount of Health, Armor, and Magic Resistance stolen is doubled.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        120000,
+        100000,
+        80000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "partial",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Hand-reviewed level-1 Q/W/E values.",
+      "Chomp grants Trundle 20 AD and reduces the target's AD by 10 for 5s after the empowered attack.",
+      "Pillar slow has no combat effect in the standstill model; passive heal on minion death is irrelevant."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

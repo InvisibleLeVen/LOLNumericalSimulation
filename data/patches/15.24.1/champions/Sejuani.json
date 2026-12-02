@@ -1,0 +1,337 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Sejuani",
+  "display_name": "Sejuani",
+  "title": "Fury of the North",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630,
+      "growth": 114,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 400,
+      "growth": 40,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34,
+      "growth": 5.45,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66,
+      "growth": 4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 150,
+    "base_attack_speed": 0.688,
+    "attack_speed_growth_pct": 3.5
+  },
+  "passive": {
+    "name": "Fury of the North",
+    "description": "Frost Armor approximated as bonus resistances at battle start; attacks apply Frost when E is learned.",
+    "effects": [
+      {
+        "trigger": "on_battle_start",
+        "type": "stat_buff",
+        "target": "self",
+        "duration_ms": 60000,
+        "mods": [
+          {
+            "stat": "armor",
+            "flat": 10
+          },
+          {
+            "stat": "magic_resist",
+            "flat": 10
+          }
+        ]
+      },
+      {
+        "trigger": "on_hit",
+        "rank_source": "E",
+        "type": "status",
+        "target": "enemy",
+        "status": "frost",
+        "duration_ms": 5000,
+        "max_stacks": 4,
+        "stacking": "add_refresh"
+      }
+    ]
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SejuaniQ",
+      "name": "Arctic Assault",
+      "description": "Sejuani charges forward, knocking enemies into the air. The charge stops after hitting an enemy champion.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        18000,
+        16500,
+        15000,
+        13500,
+        12000
+      ],
+      "cost": [
+        60.0,
+        65.0,
+        70.0,
+        75.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 90,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 500,
+          "params": {}
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "knockup",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SejuaniW",
+      "name": "Winter's Wrath",
+      "description": "Sejuani swings her mace twice, dealing damage, slowing enemies and applying Frost stacks.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 10,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            },
+            {
+              "stat": "max_health",
+              "ratio": 0.12
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "frost",
+          "duration_ms": 5000,
+          "max_stacks": 4,
+          "stacking": "add_refresh"
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "frost"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SejuaniE",
+      "name": "Permafrost",
+      "description": "Sejuani freezes and stuns an enemy champion that has maximum Frost stacks.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 55,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000,
+          "params": {}
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": "frost",
+      "requires_target_stacks": 4,
+      "consumes_target_stacks": true,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SejuaniR",
+      "name": "Glacial Prison",
+      "description": "Sejuani throws her bola that freezes and stuns the first champion hit and creates an ice storm that slows other enemies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        120000,
+        105000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "partial",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Hand-reviewed level-1 Q/W/E values.",
+      "Permafrost (E) requires four Frost stacks on the target; attacks and Winter's Wrath apply them.",
+      "Icebreaker's frozen-mark damage is not modelled; Frost Armor is approximated as a start-of-battle resistance buff."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "patch": "26.23",
+  "champion_id": "Garen",
+  "display_name": "Garen",
+  "title": "The Might of Demacia",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 690.0,
+      "growth": 98.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 38.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 1.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 69.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.65,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Garen {{sti|health regeneration|link=true|regenerates}} an additional{{ft|{{pplevel|key=%|1.5+0.2*(x-1) for 6;then + 0.8*x for 7; then + 0.4*x|formula=1.3%+0.2% per level up to level 6, then+0.8% up to level 13, then+0.4% of his {{sti|maximum health}}}} every 5 seconds.|{{pplevel|key=%|(1.5+0.2*(x-1))/10 for 6;then + 0.8/10*x for 7; then + 0.4/10*x|formula=0.13%+0.02% per level up to level 6, then+0.08% up to level 13, then+0.04% of his {{sti|maximum health}}}} every 0.5 seconds.}} Perseverance is lost for 8 seconds if Garen takes damage from champions, epic monsters, or turrets, or if he is hit by an enemy ability or affected by an enemy summoner spell, refreshing on subsequent damage and hits taken from them. Innate: {{ci|Garen}} continually {{sti|health regeneration|regenerates}} a portion of his {{sti|health|maximum health}}. This ability is temporarily disabled if he is attacked by epic monsters, enemy turrets, or enemy champions.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GarenQ",
+      "name": "Decisive Strike",
+      "description": "Active: Garen cleanses himself of all slows and gains {{sti|ms|35% bonus movement speed}} for a duration. Additionally, Garen empowers his next basic attack within 4.5 seconds to have an uncancellable windup, lunge at the target, deal bonus physical damage, and silence them for 1.5 seconds. Decisive Strike resets Garen's basic attack timer. Active: {{ci|Garen}} gains {{sti|ms|bonus movement speed}} and cleanses from slows.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4500,
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            60.0,
+            90.0,
+            120.0,
+            150.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.5
+            }
+          ],
+          "charges": 1
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "silence",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GarenW",
+      "name": "Courage",
+      "description": "Passive: Whenever Garen kills an enemy, he generates a stack of Courage, stacking up to 150 times. Courage: For each stack, Garen gains {{sti|armor|0.2 bonus armor}} and {{sti|mr|0.2 bonus magic resistance}}, up to a maximum of 30 bonus resistances each. Active: Garen reduces incoming damage for 4 seconds. For the first 0.75 seconds, Garen additionally grants himself a shield and 60% tenacity. Passive: {{ci|Garen}} permanently gains bonus {{sti|armor}} and {{sti|magic resistance|magic resist}} by killing enemies, up to a cap. Upon reaching the cap, he gains another permanent boost to these defenses.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        22000,
+        19500,
+        17000,
+        14500,
+        12000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            25.0,
+            29.0,
+            33.0,
+            37.0,
+            41.0
+          ],
+          "scaling": []
+        },
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            65.0,
+            85.0,
+            105.0,
+            125.0,
+            145.0
+          ],
+          "scaling": [],
+          "duration_ms": 4000
+        },
+        {
+          "type": "status",
+          "target": "self",
+          "status": "damage_reduction_pct",
+          "duration_ms": 4000,
+          "params": {
+            "pct": [
+              25.0,
+              29.0,
+              33.0,
+              37.0,
+              41.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GarenE",
+      "name": "Judgment",
+      "description": "Active: Garen rapidly spins his sword around himself 7 (+ 1 per Only bonus attack speed from item stats and growth (per level) are counted.) times over 3 seconds while ghosted and unable to declare basic attacks. Each spin deals physical damage to nearby enemies. Judgment can be recast after 1 second into the duration. Enemy champions hit 6 times by Judgment are inflicted with {{sti|armor penetration|25% armor reduction}} for 6 seconds, with the duration refreshing upon the 7th hit and every 6th hit thereafter. Judgment deals {{ap|(1.25-1)*100}}% increased damage against the nearest enemy hit. Active: {{ci|Garen}} rapidly spins his sword around himself for a short time while ghosted, continually dealing physical damage to nearby enemies with each spin. He spins more based on his {{sti|as|bonus attack speed}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        9000,
+        8250,
+        7500,
+        6750,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.4
+            },
+            {
+              "stat": "attack_damage",
+              "ratio": 0.52
+            },
+            {
+              "stat": "attack_damage",
+              "ratio": 0.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GarenR",
+      "name": "Demacian Justice",
+      "description": "Active: Garen calls upon the might of Demacia onto the target enemy champion, dealing them {{sti|true damage}} as well as revealing them for 1 second at the start of the cast time. Active: {{ci|Garen}} strikes a lethal blow to an enemy champion that deals true damage based on the target's missing health.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 435,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "true",
+          "amount": [
+            125.0,
+            162.5,
+            200.0,
+            237.5,
+            275.0
+          ],
+          "scaling": [
+            {
+              "stat": "target_missing_health",
+              "ratio": 0.25
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "true"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Garen/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Garen/Decisive Strike",
+          "revid": 4085605,
+          "timestamp": "2026-10-15T18:34:40Z"
+        },
+        "W": {
+          "title": "Template:Data Garen/Courage",
+          "revid": 4064595,
+          "timestamp": "2026-09-22T03:33:20Z"
+        },
+        "E": {
+          "title": "Template:Data Garen/Judgment",
+          "revid": 4097376,
+          "timestamp": "2026-11-27T01:54:42Z"
+        },
+        "R": {
+          "title": "Template:Data Garen/Demacian Justice",
+          "revid": 4042864,
+          "timestamp": "2026-07-14T19:35:45Z"
+        },
+        "P": {
+          "title": "Template:Data Garen/Perseverance",
+          "revid": 4038338,
+          "timestamp": "2026-06-30T08:55:54Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

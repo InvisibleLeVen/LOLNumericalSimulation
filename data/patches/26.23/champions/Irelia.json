@@ -1,0 +1,368 @@
+{
+  "patch": "26.23",
+  "champion_id": "Irelia",
+  "display_name": "Irelia",
+  "title": "The Blade Dancer",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630.0,
+      "growth": 115.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 350.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 65.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 3.5,
+      "growth": 0.85,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 200,
+    "base_attack_speed": 0.656,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.656000018119812
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Irelia generates a stack of Ionian Fervor for each enemy champion hit by her abilities, or if she hits at least one non-champion, lasting for 6 seconds, refreshing on basic attacks and ability hits against enemy champions, large monsters, and structures, and stacking up to 4 times. Ionian Fervor: For each stack, Irelia gains {{sti|{{pplevel|10 to 25|key=% bonus attack speed}}}}, up to a maximum of {{pplevel|10*4 to 25*4|key=%|attack speed}}. At maximum stacks, Irelia's basic attacks are empowered to deal {{pplevel|10 to 61|magic damage}} (+ 20% bonus AD) bonus magic damage on-hit, reduced to{{ft|50%|{{pplevel|10*0.5 to 61*0.5|magic damage}} (+ {{ap|20*0.5% bonus AD)}}}}against structures. Innate - Unsteady: Enemy champions and large monsters hit by Irelia or {{ais|Vanguard's Edge|Irelia}} initial barrage are marked|buzzword as Unsteady for 5 seconds. The mark can be consumed by Irelia. Innate: {{cis|Irelia}} abilities generate a stack of Ionian Fervor for each enemy champion hit, as well as one stack if she hits at least one non-champion. Basic attacks against enemy champions and large monsters will also refresh the duration. Innate - Unsteady: Enemy champions and large monsters hit by Irelia or {{ais|Vanguard's Edge|Irelia}} initial barrage are 20px marked. The mark can be consumed by Irelia.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "IreliaQ",
+      "name": "Bladesurge",
+      "description": "Active: Irelia dashes 100 units through the target enemy's location, and upon collision or dash completion, she deals physical damage, applies on-hit effects, and heals herself. Bladesurge deals {{pplevel|50 to 237 bonus physical damage}} to minions. Bladesurge's {{sti|current cooldown}} is reduced to 0.2 seconds upon collision of targets marked|buzzword as {{cci|Bladesurge 2.png|Irelia/LoL#Ionian Fervor|Unsteady}}, and is reset if the target dies to or during Bladesurge's dash. Irelia can be cast during the dash. Active: {{ci|Irelia}} dashes through the target enemy, dealing physical damage, applying on-hit effects, and healing herself.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            5.0,
+            25.0,
+            45.0,
+            65.0,
+            85.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "IreliaW",
+      "name": "Defiant Dance",
+      "description": "Active: Irelia assumes a defensive stance with her blades to charge for up to 1.5 seconds, during which she reduces incoming physical damage by {{pp|40 to 70|key=%}} (+ 8% per 100 AP) and incoming magic damage by {{pp|40*0.5 to 70*0.5|key=%}} (+ {{ap|8*0.5% per 100 AP)}}. Additionally, Defiant Dance's damage increases over the first 0.75 seconds of the channel. Defiant Dance can be recast within the duration, and does so automatically afterwards. Defiant Dance's charge cannot be interrupted by crowd control. Recast: Irelia swipes her blades in the target direction, dealing physical damage to enemies around her and within a line, increased by {{pp|key=%|type=channel time|0 to 200 for 11|0 to 0.75|formula=20% per 0.075 seconds. This is capped at 0.75 seconds.}}. She also retains the damage reduction for 0.5 seconds. Active: {{ci|Irelia}} charges up for a brief moment, during which she gains damage reduction and increases Defiant Dance's damage. Defiant Dance can be recast within the duration, and does so automatically afterwards. The charge cannot be interrupted.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        20000,
+        18000,
+        16000,
+        14000,
+        12000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.4
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "IreliaE",
+      "name": "Flawless Duet",
+      "description": "Active: Irelia sends a blade to the target location for 3.5 seconds. Flawless Duet can be recast after 0.15 seconds while the blade is active, and does so automatically at the end of its duration. Recast: Irelia sends a second blade to the target location, or to her current position if Flawless Duet was recast automatically. Once both blades have been placed, they fly toward each other regardless of distance and converge over 0.25 seconds, afterwards dealing magic damage to all enemies within a line between them and stunning them for 0.75 seconds, during which they are revealed. Active: {{ci|Irelia}} sends a blade to the target location for a short time. Flawless Duet can be recast within the duration, and does so automatically after the duration. The recast cannot be interrupted.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70.0,
+            110.0,
+            150.0,
+            190.0,
+            230.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 750
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "IreliaR",
+      "name": "Vanguard's Edge",
+      "description": "Active: Irelia launches a barrage of blades in the target direction, expanding outward upon hitting an enemy champion, dealing magic damage to all enemies hit and revealing them for 1 second. After expanding, the blades drop on the ground, knocking all enemy units away from them, though not rendering them airborne, and forming a spade-shaped perimeter around the enemy champion hit for 2.5 seconds that grants sight of its surroundings. Enemies that pass through the blades for the first time are dealt the same magic damage and are slowed by 90% for 1.5 seconds. The perimeter will point at the same angle Irelia cast it from, but based on the target's center. Active: {{ci|Irelia}} launches a barrage of blades in the target direction that expand outward upon hitting an enemy champion, dealing magic damage to enemies hit.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 400,
+      "cooldown_ms": [
+        125000,
+        115000,
+        105000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            125.0,
+            162.5,
+            200.0,
+            237.5,
+            275.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 2500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Irelia/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Irelia/Bladesurge",
+          "revid": 4057466,
+          "timestamp": "2026-08-27T09:09:37Z"
+        },
+        "W": {
+          "title": "Template:Data Irelia/Defiant Dance",
+          "revid": 4057467,
+          "timestamp": "2026-08-27T09:09:47Z"
+        },
+        "E": {
+          "title": "Template:Data Irelia/Flawless Duet",
+          "revid": 4021834,
+          "timestamp": "2026-05-21T16:27:19Z"
+        },
+        "R": {
+          "title": "Template:Data Irelia/Vanguard's Edge",
+          "revid": 4057346,
+          "timestamp": "2026-08-26T20:00:35Z"
+        },
+        "P": {
+          "title": "Template:Data Irelia/Ionian Fervor",
+          "revid": 4045313,
+          "timestamp": "2026-07-22T21:54:56Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

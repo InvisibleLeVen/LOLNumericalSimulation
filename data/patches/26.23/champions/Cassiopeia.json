@@ -1,0 +1,352 @@
+{
+  "patch": "26.23",
+  "champion_id": "Cassiopeia",
+  "display_name": "Cassiopeia",
+  "title": "The Serpent's Embrace",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 610.0,
+      "growth": 98.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 450.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 18.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 53.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.647,
+    "attack_speed_growth_pct": 1.5,
+    "attack_speed_ratio": 0.647000014781951
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Cassiopeia increases the effectiveness of all movement speed bonuses by {{pplevel|5 to 36|key=%}}. Innate: {{ci|Cassiopeia}} increases the effectiveness of all {{sti|ms|Movement Speed}} bonuses by a percentage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "CassiopeiaQ",
+      "name": "Noxious Blast",
+      "description": "Active: Cassiopeia creates a blast at the target location that explodes after a 0.4-second delay. Enemies within the blast are poisoned for 3 seconds, taking magic damage every {{ap|3/7|round=3}} seconds over the duration. If Noxious Blast hits an enemy champion, Cassiopeia gains {{sti|ms|bonus movement speed}} that decays over 3 seconds. Active: {{ci|Cassiopeia}} blasts an area with Poison after a brief delay, dealing magic damage over time to enemies hit. She gains {{sti|ms|bonus movement speed}} if she hits an enemy champion.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        3500,
+        3500,
+        3500,
+        3500,
+        3500
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            65.0,
+            100.0,
+            135.0,
+            170.0,
+            205.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "CassiopeiaW",
+      "name": "Miasma",
+      "description": "Active: Cassiopeia spews forth 7 bolts of venom in an arc at the target location, creating toxic clouds at the area for 5 seconds. Enemies within the clouds are poisoned to take magic damage every {{ap|5/19|round=3}} seconds and become grounded and slowed by an amount that decays over the area's duration. Active: {{ci|Cassiopeia}} spews several clouds of Poison that linger, continually dealing magic damage to enemies within. They are also slowed and grounded.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        24000,
+        22000,
+        20000,
+        18000,
+        16000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            20.0,
+            25.0,
+            30.0,
+            35.0,
+            40.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.1
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "CassiopeiaE",
+      "name": "Twin Fang",
+      "description": "Active: Cassiopeia launches her fangs at the target enemy that deal {{pplevel|50 to 120|color=magic damage}} (+ 20% AP) magic damage. If this kills the target, Twin Fang's {{sti|mana|mana cost}} is refunded. Against a poisoned target, Twin Fang deals bonus magic damage and heals Cassiopeia. The heal is reduced by 75% against minions and small and medium monsters. Active: {{ci|Cassiopeia}} launches an attack at the target enemy that deals magic damage. If this attack kills the target, the {{sti|mana cost}} is refunded.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 125,
+      "cooldown_ms": [
+        750,
+        750,
+        750,
+        750,
+        750
+      ],
+      "cost": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            20.0,
+            45.0,
+            70.0,
+            95.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.45
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "CassiopeiaR",
+      "name": "Petrifying Gaze",
+      "description": "Active: Cassiopeia blasts enemies in a cone in the target direction, dealing magic damage to enemies struck within and slowing them by 40% for 2 seconds. Enemies with their facing direction towards her are instead stunned for the same duration. Active: {{ci|Cassiopeia}} blasts in a cone, dealing magic damage to enemies hit and stunning any that are facing her, while slowing any others with their back turned.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            125.0,
+            175.0,
+            225.0,
+            275.0,
+            325.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Cassiopeia/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Cassiopeia/Noxious Blast",
+          "revid": 4060358,
+          "timestamp": "2026-09-09T19:54:48Z"
+        },
+        "W": {
+          "title": "Template:Data Cassiopeia/Miasma",
+          "revid": 3936292,
+          "timestamp": "2025-07-24T12:30:58Z"
+        },
+        "E": {
+          "title": "Template:Data Cassiopeia/Twin Fang",
+          "revid": 4064399,
+          "timestamp": "2026-09-21T15:19:40Z"
+        },
+        "R": {
+          "title": "Template:Data Cassiopeia/Petrifying Gaze",
+          "revid": 4060360,
+          "timestamp": "2026-09-09T19:55:47Z"
+        },
+        "P": {
+          "title": "Template:Data Cassiopeia/Serpentine Grace",
+          "revid": 4060357,
+          "timestamp": "2026-09-09T19:54:03Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

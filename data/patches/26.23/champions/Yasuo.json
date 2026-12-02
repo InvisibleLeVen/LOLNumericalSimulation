@@ -1,0 +1,338 @@
+{
+  "patch": "26.23",
+  "champion_id": "Yasuo",
+  "display_name": "Yasuo",
+  "title": "The Unforgiven",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 590.0,
+      "growth": 110.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 32.0,
+      "growth": 4.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 6.5,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.697,
+    "attack_speed_growth_pct": 3.5,
+    "attack_speed_ratio": 0.6700000166893
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Intent: Yasuo's {{sti|total critical strike chance}} is doubled from all other sources. Additionally,{{ft|every 1% critical strike chance in excess of 100%|critical strike chance is converted into {{sti|0.5 bonus attack damage}}.|every 50% critical strike chance in excess of 100%|critical strike chance is converted into {{sti|25 bonus attack damage}}.}} Yasuo's critical strikes deal only{{ft|{{critical damage|{{ccd|Yasuo|crit_base|100|mod={{ccd|Yasuo|crit_mod}}}} AD}} physical damage.|{{#expr:{{ccd|Yasuo|crit_mod*100}}}}% of the {{sti|critical damage}} champions usually have.}} Innate - Resolve: Yasuo generates a stack of Flow for every {{pp|59 to 46 for 3|1 to 13}} units he travels by any means. At{{ft|100 stacks|{{pp|59*100 to 46*100 for 3|1 to 13}} units traveled}}and upon taking damage from an enemy champion or monster, Yasuo consumes all Flow to grant himself a shield for {{pp|125+((600-125)/17*(x-1)*(0.7025+0.0175*(x-1))) for 20}} that lasts for 1 second. Innate - Intent: {{ci|Yasuo}} gains increased {{sti|critical strike chance}}. He also gains {{sti|attack damage}} from excess {{sti|critical strike chance}}. However, his critical strikes deal reduced damage. Innate - Resolve: Yasuo's movement generates the Flow resource. He gains a brief shield when taking damage from a champion or monster at maximum Flow, consuming all of it.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "YasuoQ",
+      "name": "Steel Tempest",
+      "description": "Active: Yasuo thrusts his sword in a line in the target direction that deals physical damage to enemies hit and applies on-hit and on-attack effects to the first enemy hit. Steel Tempest's damage based on its AD ratio can critically strike. Steel Wind Rising: If this hits at least one enemy, Yasuo generates a stack of Gathering Storm for 6 seconds, stacking up to 2 times and refreshing on subsequent hits. At 2 stacks, the next Steel Tempest cast consumes them all to become empowered with a new effect. Gathering Storm Bonus: Yasuo unleashes a whirlwind in the target direction that applies and triggers the same effects and additionally knocks up enemies hit for 0.9 seconds. Active: {{ci|Yasuo}} thrusts his sword in a line in the target direction that deals physical damage to enemies hit and applies on-hit and on-attack effects to the first enemy hit. This can critically strike.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            45.0,
+            70.0,
+            95.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 900
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "YasuoW",
+      "name": "Wind Wall",
+      "description": "Active: Yasuo raises a wall of wind in the target direction for 4 seconds that destroys all hostile non-turret projectiles that collide with it and grants sight of its surroundings. The wall travels in the targeted direction over the first {{fd seconds|Estimated}}, then drifts forward another 50 units over the remaining duration. Active: {{ci|Yasuo}} raises a wind wall that drifts in the target direction for a few seconds, blocking all enemy projectiles that hit it.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 13,
+      "cooldown_ms": [
+        25000,
+        23000,
+        21000,
+        19000,
+        17000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "YasuoE",
+      "name": "Sweeping Blade",
+      "description": "Active: Yasuo dashes a fixed distance in the direction of the target enemy and becomes ghosted for 2 seconds, refreshing on subsequent casts. Upon impact, he deals magic damage to the target and generates a stack of Ride the Wind for 5 seconds, which refreshes on subsequent hits and stacks up to 4 times. Ride the Wind: Sweeping Blade's damage is increased by 25% per stack, up to {{ap|25*4}}% at maximum stacks. Sweeping Blade can be cast on the same target only once every few seconds. Active: {{ci|Yasuo}} dashes in the target enemy's direction, dealing magic damage, briefly becoming ghosted, and generating a stack of Ride the Wind for a few seconds, stacking up to a cap.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        500,
+        400,
+        300,
+        200,
+        100
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70.0,
+            85.0,
+            100.0,
+            115.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.2
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "YasuoR",
+      "name": "Last Breath",
+      "description": "Active: Yasuo blinks to the opposite side of a visible airborne enemy champion nearest to the cursor, instantly generating maximum Flow while resetting Yasuo|Gathering Storm stacks. Upon arrival, he knocks up all nearby airborne enemy champions for 1 second, revealing them, becoming unable to act himself, and slashing them with his sword over the duration to deal physical damage thereafter. Surrounding enemy champions that become airborne during this time will also be affected by Last Breath through the remaining duration. For the next 15 seconds, the damage dealt by Yasuo's critical strikes ignores {{sti|lethality|60% of the target's bonus armor}}. Active: {{ci|Yasuo}} blinks to the target airborne enemy champion and instantly generates max Flow. He then briefly knocks up, reveals, and deals physical damage to all nearby airborne enemies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        70000,
+        60000,
+        50000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 200.0,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.5
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q cooldown missing/zero in Wiki template; fallback 5s"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Yasuo/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Yasuo/Steel Tempest",
+          "revid": 4093865,
+          "timestamp": "2026-11-13T22:38:18Z"
+        },
+        "W": {
+          "title": "Template:Data Yasuo/Wind Wall",
+          "revid": 4008635,
+          "timestamp": "2026-04-15T00:36:22Z"
+        },
+        "E": {
+          "title": "Template:Data Yasuo/Sweeping Blade",
+          "revid": 4008638,
+          "timestamp": "2026-04-15T00:36:53Z"
+        },
+        "R": {
+          "title": "Template:Data Yasuo/Last Breath",
+          "revid": 4027670,
+          "timestamp": "2026-06-12T17:55:41Z"
+        },
+        "P": {
+          "title": "Template:Data Yasuo/Way of the Wanderer",
+          "revid": 4051866,
+          "timestamp": "2026-08-14T12:16:09Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "patch": "15.24.1",
+  "schema_version": 1,
+  "source": "data/roster/top_roster_source.json",
+  "tiers": {
+    "regular": [
+      {
+        "id": "Aatrox",
+        "display_name": "Aatrox",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Aatrox.png"
+      },
+      {
+        "id": "Ambessa",
+        "display_name": "Ambessa",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Ambessa.png"
+      },
+      {
+        "id": "Camille",
+        "display_name": "Camille",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Camille.png"
+      },
+      {
+        "id": "Chogath",
+        "display_name": "Cho'Gath",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Chogath.png"
+      },
+      {
+        "id": "Darius",
+        "display_name": "Darius",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Darius.png"
+      },
+      {
+        "id": "DrMundo",
+        "display_name": "Dr. Mundo",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "DrMundo.png"
+      },
+      {
+        "id": "Fiora",
+        "display_name": "Fiora",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Fiora.png"
+      },
+      {
+        "id": "Gangplank",
+        "display_name": "Gangplank",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Gangplank.png"
+      },
+      {
+        "id": "Garen",
+        "display_name": "Garen",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Garen.png"
+      },
+      {
+        "id": "Gnar",
+        "display_name": "Gnar",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Gnar.png"
+      },
+      {
+        "id": "Gragas",
+        "display_name": "Gragas",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Gragas.png"
+      },
+      {
+        "id": "Gwen",
+        "display_name": "Gwen",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Gwen.png"
+      },
+      {
+        "id": "Illaoi",
+        "display_name": "Illaoi",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Illaoi.png"
+      },
+      {
+        "id": "Irelia",
+        "display_name": "Irelia",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Irelia.png"
+      },
+      {
+        "id": "Jax",
+        "display_name": "Jax",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Jax.png"
+      },
+      {
+        "id": "Jayce",
+        "display_name": "Jayce",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Jayce.png"
+      },
+      {
+        "id": "KSante",
+        "display_name": "K'Sante",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "KSante.png"
+      },
+      {
+        "id": "Kayle",
+        "display_name": "Kayle",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Kayle.png"
+      },
+      {
+        "id": "Kennen",
+        "display_name": "Kennen",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Kennen.png"
+      },
+      {
+        "id": "Kled",
+        "display_name": "Kled",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Kled.png"
+      },
+      {
+        "id": "Malphite",
+        "display_name": "Malphite",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Malphite.png"
+      },
+      {
+        "id": "Mordekaiser",
+        "display_name": "Mordekaiser",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Mordekaiser.png"
+      },
+      {
+        "id": "Nasus",
+        "display_name": "Nasus",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Nasus.png"
+      },
+      {
+        "id": "Ornn",
+        "display_name": "Ornn",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Ornn.png"
+      },
+      {
+        "id": "Pantheon",
+        "display_name": "Pantheon",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Pantheon.png"
+      },
+      {
+        "id": "Poppy",
+        "display_name": "Poppy",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Poppy.png"
+      },
+      {
+        "id": "Renekton",
+        "display_name": "Renekton",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Renekton.png"
+      },
+      {
+        "id": "Riven",
+        "display_name": "Riven",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Riven.png"
+      },
+      {
+        "id": "Rumble",
+        "display_name": "Rumble",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Rumble.png"
+      },
+      {
+        "id": "Sett",
+        "display_name": "Sett",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Sett.png"
+      },
+      {
+        "id": "Shen",
+        "display_name": "Shen",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Shen.png"
+      },
+      {
+        "id": "Singed",
+        "display_name": "Singed",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Singed.png"
+      },
+      {
+        "id": "Sion",
+        "display_name": "Sion",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Sion.png"
+      },
+      {
+        "id": "TahmKench",
+        "display_name": "Tahm Kench",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "TahmKench.png"
+      },
+      {
+        "id": "Teemo",
+        "display_name": "Teemo",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": true,
+        "image": "Teemo.png"
+      },
+      {
+        "id": "Trundle",
+        "display_name": "Trundle",
+        "tier": "regular",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Trundle.png"
+      },
+      {
+        "id": "Tryndamere",
+        "display_name": "Tryndamere",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Tryndamere.png"
+      },
+      {
+        "id": "Urgot",
+        "display_name": "Urgot",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Urgot.png"
+      },
+      {
+        "id": "Vladimir",
+        "display_name": "Vladimir",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Vladimir.png"
+      },
+      {
+        "id": "Volibear",
+        "display_name": "Volibear",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Volibear.png"
+      },
+      {
+        "id": "MonkeyKing",
+        "display_name": "Wukong",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "MonkeyKing.png"
+      },
+      {
+        "id": "Yone",
+        "display_name": "Yone",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Yone.png"
+      },
+      {
+        "id": "Yorick",
+        "display_name": "Yorick",
+        "tier": "regular",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Yorick.png"
+      }
+    ],
+    "occasional": [
+      {
+        "id": "Akali",
+        "display_name": "Akali",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Akali.png"
+      },
+      {
+        "id": "Aurora",
+        "display_name": "Aurora",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Aurora.png"
+      },
+      {
+        "id": "Cassiopeia",
+        "display_name": "Cassiopeia",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Cassiopeia.png"
+      },
+      {
+        "id": "Corki",
+        "display_name": "Corki",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Corki.png"
+      },
+      {
+        "id": "Diana",
+        "display_name": "Diana",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Diana.png"
+      },
+      {
+        "id": "Elise",
+        "display_name": "Elise",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Elise.png"
+      },
+      {
+        "id": "Fizz",
+        "display_name": "Fizz",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Fizz.png"
+      },
+      {
+        "id": "Hecarim",
+        "display_name": "Hecarim",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Hecarim.png"
+      },
+      {
+        "id": "Heimerdinger",
+        "display_name": "Heimerdinger",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Heimerdinger.png"
+      },
+      {
+        "id": "Karma",
+        "display_name": "Karma",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Karma.png"
+      },
+      {
+        "id": "LeeSin",
+        "display_name": "Lee Sin",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "LeeSin.png"
+      },
+      {
+        "id": "Lillia",
+        "display_name": "Lillia",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Lillia.png"
+      },
+      {
+        "id": "Lissandra",
+        "display_name": "Lissandra",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Lissandra.png"
+      },
+      {
+        "id": "Lucian",
+        "display_name": "Lucian",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Lucian.png"
+      },
+      {
+        "id": "Neeko",
+        "display_name": "Neeko",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Neeko.png"
+      },
+      {
+        "id": "Nocturne",
+        "display_name": "Nocturne",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Nocturne.png"
+      },
+      {
+        "id": "Olaf",
+        "display_name": "Olaf",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Olaf.png"
+      },
+      {
+        "id": "Quinn",
+        "display_name": "Quinn",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Quinn.png"
+      },
+      {
+        "id": "Rengar",
+        "display_name": "Rengar",
+        "tier": "occasional",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Rengar.png"
+      },
+      {
+        "id": "Ryze",
+        "display_name": "Ryze",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Ryze.png"
+      },
+      {
+        "id": "Sejuani",
+        "display_name": "Sejuani",
+        "tier": "occasional",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Sejuani.png"
+      },
+      {
+        "id": "Smolder",
+        "display_name": "Smolder",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Smolder.png"
+      },
+      {
+        "id": "Sylas",
+        "display_name": "Sylas",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Sylas.png"
+      },
+      {
+        "id": "Swain",
+        "display_name": "Swain",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Swain.png"
+      },
+      {
+        "id": "TwistedFate",
+        "display_name": "Twisted Fate",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "TwistedFate.png"
+      },
+      {
+        "id": "Udyr",
+        "display_name": "Udyr",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Udyr.png"
+      },
+      {
+        "id": "Vayne",
+        "display_name": "Vayne",
+        "tier": "occasional",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Vayne.png"
+      },
+      {
+        "id": "Viego",
+        "display_name": "Viego",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Viego.png"
+      },
+      {
+        "id": "Warwick",
+        "display_name": "Warwick",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Warwick.png"
+      },
+      {
+        "id": "XinZhao",
+        "display_name": "Xin Zhao",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "XinZhao.png"
+      },
+      {
+        "id": "Yasuo",
+        "display_name": "Yasuo",
+        "tier": "occasional",
+        "coverage": "partial",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Yasuo.png"
+      },
+      {
+        "id": "Zac",
+        "display_name": "Zac",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Zac.png"
+      },
+      {
+        "id": "Zed",
+        "display_name": "Zed",
+        "tier": "occasional",
+        "coverage": "approximate",
+        "implemented": true,
+        "level1_complete": false,
+        "image": "Zed.png"
+      }
+    ]
+  },
+  "counts": {
+    "regular": 43,
+    "occasional": 33,
+    "implemented": 76,
+    "level1_complete": 7,
+    "coverage": {
+      "approximate": 63,
+      "partial": 13
+    }
+  },
+  "warnings": [],
+  "notes": [
+    "stats_only champions have base stats and ability metadata but no combat effects; they are excluded from official rankings.",
+    "Coverage is per champion and must be displayed with every result."
+  ]
+}

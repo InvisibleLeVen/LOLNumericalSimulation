@@ -1,0 +1,377 @@
+{
+  "patch": "26.23",
+  "champion_id": "TahmKench",
+  "display_name": "Tahm Kench",
+  "title": "The River King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 640.0,
+      "growth": 103.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 325.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 39.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 56.0,
+      "growth": 3.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 1.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.657999992370605
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Tahm Kench's basic attacks on-hit and Tahm Kench are empowered to deal {{pp|5 to 60 for 12|magic damage}} (+ 1.25% AP per 100 bonus health) (+ 4% of his bonus health) bonus magic damage and apply a stack of An Acquired Taste against enemy champions for 5 seconds, refreshing on subsequent hits and stacking up to 3 times. Stacks expire one by one every 0.67 seconds when the duration ends. Tahm Kench and Tahm Kench gain additional effects against enemies with 3 stacks, consuming them all. Innate: {{cis|Tahm Kench}} basic attacks and Tahm Kench deal bonus magic damage based on his bonus health, and apply a stack of An Acquired Taste against champions that stacks up to a cap. Tahm Kench and Tahm Kench gain additional effects against enemies with max stacks, consuming them all.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TahmKenchQ",
+      "name": "Tongue Lash",
+      "description": "Active: Tahm Kench lashes his tongue in the target direction that deals magic damage to the first enemy hit and slows them by 50% for 2 seconds. If this hits an enemy champion, Tahm Kench also heals himself. Tahm Kench Bonus: The target is stunned for 1.5 seconds. Tahm Kench can be cast during Tongue Lash at no cost to pull the target to Tahm Kench before swallowing them. Active: {{ci|Tahm Kench}} lashes his tongue in the target direction that deals magic damage to the first enemy hit and shortly slows them. If this hits an enemy champion, Tahm Kench also heals based on his missing health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        7000,
+        6500,
+        6000,
+        5500,
+        5000
+      ],
+      "cost": [
+        50.0,
+        46.0,
+        42.0,
+        38.0,
+        34.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            120.0,
+            165.0,
+            210.0,
+            255.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.0125
+            }
+          ]
+        },
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0
+          ],
+          "scaling": [
+            {
+              "stat": "missing_health",
+              "ratio": 0.05
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "TahmKenchW",
+      "name": "Abyssal Dive",
+      "description": "Active: Tahm Kench channels for 1.35 seconds as he dives into the waters to emerge at the target location, granting sight of the area during the channel. Upon completion of the channel, Tahm Kench blinks to the target location after a 0.15-second delay, dealing magic damage to nearby enemies and knocking them up and stunning them for 1 second. If at least one enemy champion is hit, 40% of Abyssal Dive's {{sti|mana}} cost as well as a percentage of its {{sti|cooldown}} are refunded. Enemies can see the indicator for Tahm Kench's destination after he has channeled for 0.75 seconds, if they have sight of the area. Tahm Kench remains unable to act for 0.65 seconds after the blink. Active: {{ci|Tahm Kench}} briefly channels, then dives into the waters to blink to the target location. He emerges to deal magic damage to nearby enemies, as well as briefly knock up and stun them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        21000,
+        20000,
+        19000,
+        18000,
+        17000
+      ],
+      "cost": [
+        60.0,
+        75.0,
+        90.0,
+        105.0,
+        120.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            100.0,
+            135.0,
+            170.0,
+            205.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.5
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TahmKenchE",
+      "name": "Thick Skin",
+      "description": "Passive: Tahm Kench stores a portion of the post-mitigation damage he takes as grey health on his health bar, increased while there are at least 2 nearby visible enemy champions either dead or alive. He can store up to 300% of his maximum health. While Thick Skin is not on cooldown, and after 4 seconds without taking damage, Tahm Kench rapidly consumes his grey health to restore {{pp|key=%|60 to 100}} of the amount, healing for 10% of his maximum health every {{rutngt|0.25}}. Active: Tahm Kench converts his current grey health into a shield that lasts for 2.5 seconds. Passive: {{ci|Tahm Kench}} stores grey health equal to a portion of damage taken, increased while he is near at least 2 enemy champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        3000,
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            15.0,
+            23.0,
+            31.0,
+            39.0,
+            47.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TahmKenchR",
+      "name": "Devour",
+      "description": "Active: Tahm Kench abducts the target champion, pulling them to him over the cast time and then swallowing them to carry them in his belly for up to 3 seconds. While inside, the target is attached to Tahm Kench and is rendered untargetable and displacement immune. Devour can only be cast on enemies with 3 stacks of Tahm Kench. If the target is an ally, they become unable to act and are granted a shield, which decays in strength by 50 every 0.25 seconds after they are Tahm Kench|Regurgitated. Tahm Kench will also gain {{sti|60% bonus movement speed}} for 3 seconds and is unable to cast movement spells besides Tahm Kench while an ally is inside of his belly. After 1 second, Tahm Kench can cast Tahm Kench while a target is inside of his belly, and automatically does so after the duration. The swallowed ally can also input a movement command to force Tahm Kench to cast Tahm Kench in a target direction of their choice, unless they are immobilized. Active: {{ci|Tahm Kench}} swallows the target champion for a short time, vanishing them. Devour can only be cast on enemies with 3 stacks of Tahm Kench.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            650.0,
+            725.0,
+            800.0,
+            875.0,
+            950.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ],
+          "duration_ms": 3000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Tahm Kench/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Tahm Kench/Tongue Lash",
+          "revid": 4078270,
+          "timestamp": "2026-10-06T20:51:17Z"
+        },
+        "W": {
+          "title": "Template:Data Tahm Kench/Abyssal Dive",
+          "revid": 4020963,
+          "timestamp": "2026-05-20T18:53:23Z"
+        },
+        "E": {
+          "title": "Template:Data Tahm Kench/Thick Skin",
+          "revid": 4021898,
+          "timestamp": "2026-05-21T19:49:09Z"
+        },
+        "R": {
+          "title": "Template:Data Tahm Kench/Devour",
+          "revid": 4063964,
+          "timestamp": "2026-09-18T17:09:08Z"
+        },
+        "P": {
+          "title": "Template:Data Tahm Kench/An Acquired Taste",
+          "revid": 4008458,
+          "timestamp": "2026-04-14T19:19:10Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

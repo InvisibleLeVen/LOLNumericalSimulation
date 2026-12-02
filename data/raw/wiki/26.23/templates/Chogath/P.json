@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Cho'Gath/Carnivore",
+  "title": "Template:Data Cho'Gath/Carnivore",
+  "revid": 4038297,
+  "timestamp": "2026-06-30T08:37:13Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Carnivore|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Cho'Gath\n|skill        = I\n|icon         = Carnivore.png\n|blurb        = {{sbc|Innate:}} Whenever {{ci|Cho'Gath}} kills an enemy, it {{tip|heal|heals}} and restores {{sti|{{as|mana}}}}.\n|description  = {{sbc|Innate:}} Whenever '''Cho'Gath''' kills an enemy, it {{tip|heals}} for {{pplevel|18 to 52|color=heal}} and restores {{as|{{sti|mana|{{pplevel|4.72 to 9.48}} mana}}}}.\n|targeting    = Passive\n|affects      = Self\n|damagetype   = \n|spelleffects = \n|spellshield  = \n|projectile   = \n|knockdown    = \n|grounded     = \n|notes        =\n* ''Carnivore'' will also trigger when '''Cho'Gath''' destroys a {{tip|turret}}, but not from other structures.\n* ''Carnivore'' does not trigger upon destroying {{tip|wards}} and possibly other similar units.\n** It does trigger upon killing one of {{cai|Prophet of an Elder God|Illaoi|Tentacles}}. [https://www.youtube.com/watch?t=161&v=_65aFxwtPfw]\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Cho%27Gath%2FCarnivore&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

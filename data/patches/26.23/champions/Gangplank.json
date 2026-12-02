@@ -1,0 +1,342 @@
+{
+  "patch": "26.23",
+  "champion_id": "Gangplank",
+  "display_name": "Gangplank",
+  "title": "The Saltwater Scourge",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630.0,
+      "growth": 114.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280.0,
+      "growth": 60.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 31.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 3.2,
+    "attack_speed_ratio": 0.69
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Periodically, Gangplank empowers his next basic attack to set the target on fire, dealing them{{ft|{{pplevel|50 to 250|color=true damage}} (+ 100% bonus AD) {{sti|bonus true damage}} over 2.5 seconds.|{{pplevel|50/10 to 250/10|color=true damage}} (+ 10% bonus AD) {{sti|bonus true damage}} every 0.25 seconds over 2.5 seconds.}}Turrets are dealt 50% damage. If Gangplank successfully hits a target with Trial by Fire, he gains {{sti|ms|{{pplevel|15 to 30|key=% bonus movement speed}}}} for 2 seconds. Every time a Gangplank explodes, the {{sti|cooldown}} for Trial by Fire resets and Gangplank gains its bonus movement speed. Trial by Fire cannot be applied with Gangplank nor Gangplank. Innate: Every few seconds, {{cis|Gangplank}} next basic attack will burn the target, continually dealing bonus true damage and granting him {{sti|ms|bonus movement speed}}. Whenever a Gangplank explodes, Trial by Fire's cooldown will {{sti|ah|reset}} and Gangplank will gain the movement speed.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GangplankQ",
+      "name": "Parrrley",
+      "description": "Active: Gangplank fires a shot at the target enemy that deals physical damage, applies on-hit effects as a ranged attack, and triggers on-attack effects. This damage is affected by critical strike modifiers. If Parrrley kills the target, Gangplank plunders {{g|gold}} and 20px|link= Silver Serpents. Each enemy killed by a Gangplank explosion that was originally set off by Parrrley also counts for the plunder. 20px|link= Silver Serpents can be spent while at the shop to upgrade Gangplank. Active: {{ci|Gangplank}} shoots the target enemy with his pistol, dealing physical damage and applying on-hit and on-attack effects.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        4500,
+        4500,
+        4500,
+        4500,
+        4500
+      ],
+      "cost": [
+        50.0,
+        45.0,
+        40.0,
+        35.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            40.0,
+            70.0,
+            100.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GangplankW",
+      "name": "Remove Scurvy",
+      "description": "Active: Gangplank consumes a large quantity of citrus fruit, cleansing himself from all crowd control and healing himself. Active: {{ci|Gangplank}} eats citrus to cleanse crowd control effects and heal based on his missing health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        20000,
+        18000,
+        16000,
+        14000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            45.0,
+            70.0,
+            95.0,
+            120.0,
+            145.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GangplankE",
+      "name": "Powder Keg",
+      "description": "Active: Gangplank consumes a charge to place a powder keg at the target location that lasts for 25 seconds and will connect to other kegs with overlapping connection radius through a trail of black powder. The keg starts with 3 health and loses 1|health every {{pp|2;1;0.5|1;7;13}} seconds until it is left with 1 health. Gangplank periodically stocks a Powder Keg charge, up to a maximum. Kegs can be attacked by enemies or Gangplank (including his Gangplank), dealing 1 damage to it. When an enemy destroys it, it is safely defused. When Gangplank destroys it, it explodes and also triggers a chain reaction that explodes other nearby connected kegs with a {{rutngt|0.3}}-delay between explosions. The explosions also grant sight of their radiuses for 2 seconds. Active: {{ci|Gangplank}} places a Powder Keg at the target location, which can be attacked or Gangplank|shot to damage it. If an enemy destroys a Powder Keg, it is safely dismantled.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            75.0,
+            95.0,
+            115.0,
+            135.0,
+            155.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 2,
+      "charge_recharge_ms": 17000
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GangplankR",
+      "name": "Cannon Barrage",
+      "description": "Active: Gangplank shoots a flare into the air, signaling his ship off-shore to fire upon the target location, calling down 12 waves of cannonballs in clusters of 3 every 2 seconds, each wave in a cluster hitting 0.25 seconds after the other, and granting sight of the area for the duration. Each wave deals magic damage to all enemies within the area and slows them by 30% for 0.5 seconds. While within the shop area, Gangplank can purchase upgrades for his ship at the cost of 500 Gangplank each, which improve Cannon Barrage with new effects: {{ii|Death's Daughter:}} A large cannonball lands in the center of the barrage after the first cluster of waves occur, dealing a cluster's worth of true damage to enemies within the impact and slowing them by 75% for 1 second. Active: {{ci|Gangplank}} orders a cannon bombardment to the target location, each blast deals magic damage and slows enemies within.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        160000,
+        150000,
+        140000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            55.0,
+            70.0,
+            85.0,
+            100.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.1
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "E cooldown missing/zero in Wiki template; fallback 5s"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Gangplank/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Gangplank/Parrrley",
+          "revid": 4063653,
+          "timestamp": "2026-09-17T13:58:15Z"
+        },
+        "W": {
+          "title": "Template:Data Gangplank/Remove Scurvy",
+          "revid": 4085490,
+          "timestamp": "2026-10-15T08:23:24Z"
+        },
+        "E": {
+          "title": "Template:Data Gangplank/Powder Keg",
+          "revid": 4091400,
+          "timestamp": "2026-10-30T14:21:16Z"
+        },
+        "R": {
+          "title": "Template:Data Gangplank/Cannon Barrage",
+          "revid": 4048098,
+          "timestamp": "2026-08-01T10:21:27Z"
+        },
+        "P": {
+          "title": "Template:Data Gangplank/Trial by Fire",
+          "revid": 4038337,
+          "timestamp": "2026-06-30T08:54:57Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

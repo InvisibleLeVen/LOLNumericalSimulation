@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Fizz/Nimble Fighter",
+  "title": "Template:Data Fizz/Nimble Fighter",
+  "revid": 4042251,
+  "timestamp": "2026-07-13T11:47:29Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Nimble Fighter|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Fizz\n|skill        = I\n|icon         = Nimble Fighter.png\n|blurb        = {{sbc|Innate:}} {{ci|Fizz}} becomes permanently {{tip|ghosted}} and takes slightly reduced damage from all hits.\n|description  = {{sbc|Innate:}} '''Fizz''' is permanently {{tip|ghosted}} and reduces every instance of {{tt|pre-mitigation|Damage calculated before modifiers}} damage taken by 4 {{as|(+ 1% AP)}}, up to a maximum of 50% reduction. The damage reduction is increased to 14 {{as|(+ 1% AP)}} against {{tip|monsters}}.\n|targeting    = Passive\n|affects      = Self\n|damagetype   = \n|spellshield  = \n|spelleffects = \n|projectile   = \n|grounded     = \n|knockdown    = \n|notes        = \n* No additional notes.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Fizz%2FNimble+Fighter&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Riven/Valor",
+  "title": "Template:Data Riven/Valor",
+  "revid": 3959341,
+  "timestamp": "2025-10-13T20:20:07Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Valor|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Riven\n|skill        = E\n|icon         = Valor.png\n|blurb        = {{sbc|Active:}} {{ci|Riven}} {{tip|dash|dashes}} in the target direction and gains a brief {{tip|shield}}.\n|description  = {{sbc|Active:}} '''Riven''' {{tip|dash|dashes}} in the target direction, though not through terrain, while granting herself a {{tip|shield}} for {{fd|1.5}} seconds.\n|leveling     = {{st|Shield Strength|{{ap|70 to 170}} {{as|(+ 110% '''bonus''' AD)}}}}\n|description2 = '''''Riven''' can cast any of her abilities during the dash. Valor will cast at max range if cast beyond that.''\n|cooldown     = {{ap|10 to 6}}\n|range        = 250\n|targeting    = Direction\n|affects      = Self\n|damagetype   = \n|cast time = none\n|grounded     = true\n|spelleffects =\n|onhiteffects = \n|spellshield  = \n|knockdown = true\n|notes        = \n{{always quickcast}}\n* {{ai|Q|Riven}} may be cast during {{ai|W|Riven}} or {{ai|R|Riven}} cast times if they're used at the end or briefly after the dash.{{bug|1}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Riven%2FValor&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

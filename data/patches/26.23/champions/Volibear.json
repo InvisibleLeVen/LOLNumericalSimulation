@@ -1,0 +1,361 @@
+{
+  "patch": "26.23",
+  "champion_id": "Volibear",
+  "display_name": "Volibear",
+  "title": "The Relentless Storm",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 350.0,
+      "growth": 70.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 65.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.25,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 150,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.0,
+    "attack_speed_ratio": 0.7
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever Volibear damages at least one enemy with a basic attack or ability, he generates a stack of The Relentless Storm for 6 seconds, refreshing on subsequent damage and stacking up to 5 times. At 5 stacks, Volibear gains Lightning Claws. The Relentless Storm: For each stack, Volibear gains {{sti|attack speed|5%|attack speed (+ 4% per 100 AP) bonus attack speed}}, up to 25%|attack speed (+ 20% per 100 AP). Lightning Claws: Volibear's claws ignite with lightning, empowering his basic attacks on-hit to deal {{pp|10+1*x for 3; then + 2*x for 3; then + 3*x for 7; then + 4*x for 7|formula=10+1 per level until lvl 3, then+2 until lvl 6, then+3 per level until lvl 13, then+4 per level (+ 20% bonus AD) (+ 45% AP) bonus magic damage|magic damage}} to the target and the nearest visible enemy within 450 units of the target, chaining up to 4 subsequent targets. Innate: {{cis|Volibear}} basic attacks and ability hits generate a stack of The Relentless Storm, which stacks up to 5 times. At 5 stacks, he gains Lightning Claws.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "VolibearQ",
+      "name": "Thundering Smash",
+      "description": "Active: Volibear drops on all fours, becoming ghosted and gaining {{sti|bonus movement speed}} for 4 seconds, doubled while facing a nearby visible enemy champion. During this time, Volibear's next basic attack has a modified windup time and is empowered to have an uncancellable windup, gain {{sti|25 bonus range}}, and pounce on the target, dealing bonus physical damage and stunning them for 1 second. This damage applies {{sti|life steal}}. If Volibear becomes immobilized or polymorphed by an enemy during Thundering Smash, the effect ends prematurely and the {{sti|cooldown}} is reset. Active: {{ci|Volibear}} becomes ghosted and gains {{sti|bonus movement speed}} for a few seconds, increased while facing an enemy champion.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11500,
+        11000,
+        10500,
+        10000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.6
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "VolibearW",
+      "name": "Frenzied Maul",
+      "description": "Active: Volibear slashes the target enemy with his claws to deal physical damage, apply on-hit effects, trigger on-attack effects, and mark the target Wounded for 8 seconds. Wounded Bonus: If the target is already Wounded, Volibear takes a bite out of them instead, dealing {{ccs|50% (+ 25% per 100 bonus AD) increased damage|physical}} and healing himself. The heal is halved against minions. Frenzied Maul applies {{sti|life steal}}. Active: {{ci|Volibear}} strikes the target enemy to deal physical damage based on his bonus health, apply on-hit and on-attack effects, and mark them Wounded for a period.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        20.0,
+        25.0,
+        30.0,
+        35.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            5.0,
+            30.0,
+            55.0,
+            80.0,
+            105.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.1
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "VolibearE",
+      "name": "Sky Splitter",
+      "description": "Active: Volibear summons a lightning bolt to strike at the target location after a 2-second delay, granting sight of the area for 1 second after the first second of the delay. If Volibear is within the strike, he gains a shield equal to 14% of his maximum health (+ 75% AP) for 3 seconds. The bolt deals magic damage to enemies hit, capped against non-champions, and slows them by 40% for 2 seconds. Active: {{ci|Volibear}} conjures a lightning bolt to strike the target location, dealing magic damage to enemies hit based on their maximum health and slowing them for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        16000,
+        16000,
+        16000,
+        16000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            110.0,
+            140.0,
+            170.0,
+            200.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            },
+            {
+              "stat": "target_max_health",
+              "ratio": 0.11
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "VolibearR",
+      "name": "Stormbringer",
+      "description": "Active: Volibear gains Stormbringer for 12 seconds and leaps to the target location with displacement immunity over 1 second, granting sight of the area in a 500 radius during the travel. Stormbringer: Volibear gains ghosting, {{sti|bonus health}}, {{sti|50 bonus attack range}}, 25 increased range on Volibear, and 35% increased size. Volibear impacts after 1 second, slowing nearby enemies by 50% decaying over 1 second. Enemies within the epicenter are also dealt {{ccs|physical damage|physical}}. Active: {{ci|Volibear}} gains Stormbringer and leaps with Cc-immunity to the target location. The impact deals physical damage to enemies hit in the epicenter, and briefly slows nearby enemies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        160000,
+        147500,
+        135000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            300.0,
+            400.0,
+            500.0,
+            600.0,
+            700.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 2.5
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.25
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Volibear/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Volibear/Thundering Smash",
+          "revid": 4046590,
+          "timestamp": "2026-07-28T20:04:26Z"
+        },
+        "W": {
+          "title": "Template:Data Volibear/Frenzied Maul",
+          "revid": 4008612,
+          "timestamp": "2026-04-15T00:24:14Z"
+        },
+        "E": {
+          "title": "Template:Data Volibear/Sky Splitter",
+          "revid": 4008614,
+          "timestamp": "2026-04-15T00:24:38Z"
+        },
+        "R": {
+          "title": "Template:Data Volibear/Stormbringer",
+          "revid": 4007765,
+          "timestamp": "2026-04-12T14:23:38Z"
+        },
+        "P": {
+          "title": "Template:Data Volibear/The Relentless Storm",
+          "revid": 4064866,
+          "timestamp": "2026-09-22T19:12:59Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "patch": "26.23",
+  "champion_id": "Darius",
+  "display_name": "Darius",
+  "title": "The Hand of Noxus",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 652.0,
+      "growth": 114.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 263.0,
+      "growth": 58.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 37.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 10.0,
+      "growth": 0.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.6,
+      "growth": 0.35,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.0,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Darius' damaging basic attacks and abilities apply a stack of Hemorrhage to enemies for 5 seconds, refreshing on subsequent applications and stacking up to 5 times. Hemorrhage: For each stack, the target is dealt{{ft|{{pplevel|13 to 30|physical damage}} (+ 30% bonus AD) total physical damage over the duration,|{{pplevel|3.25 to 7.5|physical damage}} (+ 7.5% bonus AD) physical damage every 1.25 seconds over the duration,}}up to a maximum of{{ft|{{pplevel|13*5 to 30*5|physical damage}} (+ 150% bonus AD) total physical damage over the duration.|{{pplevel|3.25*5 to 7.5*5|physical damage}} (+ 37.5% bonus AD) physical damage with each tick.}}Hemorrhage deals 250% damage against monsters. When Darius kills a champion with Darius, or applies 5 stacks on an enemy champion, he becomes empowered with Noxian Might for 5 seconds. Noxian Might: Darius gains {{pplevel|30; then +5*x for 9; then +10*x for 3; then +25*x|formula=30 + 5 per level until level 10, then + 10 per level until level 13, then + 25 per level|color=AD}} {{sti|bonus attack damage}} and instantly applies 5 Hemorrhage stacks through his usual means. Innate: {{cis|Darius}} basic attacks and damaging abilities apply a stack of Hemorrhage, stacking up to a cap. Darius becomes empowered with Darius|Noxian Might for a few seconds whenever he kills an enemy with Darius or applies maximum stacks to an enemy champion.",
+    "effects": [
+      {
+        "trigger": "on_hit",
+        "type": "status",
+        "target": "enemy",
+        "status": "bleed",
+        "duration_ms": 5000,
+        "max_stacks": 5,
+        "stacking": "add_refresh",
+        "dot": {
+          "damage_type": "physical",
+          "amount": 13.0,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.3
+            }
+          ],
+          "tick_interval_ms": 1000,
+          "ticks": 5
+        }
+      }
+    ]
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "DariusQ",
+      "name": "Decimate",
+      "description": "Active: Darius becomes ghosted for 1 second and hefts his axe for 0.75 seconds, afterward swinging it around himself to deal physical damage to nearby enemies. Enemies within the inner radius take 35% damage. Against champions and large monsters hit, Darius heals for {{sti|health|{{pp|changedisplay=true|type=number of targets hit by the outer radius|key=%|17 to 51 for 3|1;2;3+|formula=17% * number of targets hit. This is capped at 3 enemies. of his missing health}}}}. Enemies hit by the inner radius do not refresh the duration of or gain a stack of Darius. Darius can move during Decimate, but is unable to declare basic attacks or cast Darius or Darius. Active: {{ci|Darius}} briefly winds up to spin his axe in a circle while ghosted, dealing physical damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        9000,
+        7750,
+        6500,
+        5250,
+        4000
+      ],
+      "cost": [
+        25.0,
+        30.0,
+        35.0,
+        40.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50.0,
+            80.0,
+            110.0,
+            140.0,
+            170.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "DariusW",
+      "name": "Crippling Strike",
+      "description": "Active: Darius empowers his next basic attack within 4 seconds to have an uncancellable windup, gain {{sti|range|25 bonus range}}, deal bonus physical damage and slow the target by 90% for 1 second. This damage is affected by critical strike modifiers. If this attack kills the target, half of Crippling Strike's {{sti|cooldown}} is reduced and its {{sti|mana cost}} is refunded. Crippling Strike resets Darius' basic attack timer. Active: {{cis|Darius}} next basic attack within a few seconds deals increased physical damage and slows the target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.4
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "DariusE",
+      "name": "Apprehend",
+      "description": "Passive: Darius gains {{sti|armor penetration|armor penetration}}. Active: Darius sweeps his axe in a cone in the target direction, granting sight of the area for 1 second while pulling enemies hit towards him. Upon arrival, they rebound 150 units off of him, remaining airborne and becoming slowed by 40% for 1 second. Darius is unable to move or cast Darius or Darius for 0.4 seconds after Apprehend's cast time. Passive: {{ci|Darius}} gains {{sti|armor penetration}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        26000,
+        23500,
+        21000,
+        18500,
+        16000
+      ],
+      "cost": [
+        70.0,
+        60.0,
+        50.0,
+        40.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "DariusR",
+      "name": "Noxian Guillotine",
+      "description": "Active: Darius attempts to execute the target enemy champion, leaping towards them to deal {{sti|true damage}}, increased by {{pp|type=target's 20px Hemorrhage stacks|key=%|0 to 100 by 20|0 to 5|formula=20% for every Hemorrhage stack the target has, capped at 100% at 5 stacks}}, and granting sight of the area around them for 2.5 seconds from the start of the cast time. If the target dies within 0.15 seconds after being hit by Noxian Guillotine, Darius fears nearby minions and monsters for 3 seconds, during which they are gradually slowed by up to 99% over the duration. He can also recast the ability within 20 seconds at no cost, which refreshes on further successful executions. At rank 3, Noxian Guillotine has no {{sti|mana cost}} and recast timer. Active: {{ci|Darius}} leaps to an enemy champion and strikes a lethal blow, dealing true damage based on the target's current Darius stacks.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 367,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "true",
+          "amount": [
+            125.0,
+            187.5,
+            250.0,
+            312.5,
+            375.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "true",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Darius/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Darius/Decimate",
+          "revid": 4088338,
+          "timestamp": "2026-10-20T23:27:51Z"
+        },
+        "W": {
+          "title": "Template:Data Darius/Crippling Strike",
+          "revid": 4013692,
+          "timestamp": "2026-04-29T23:15:35Z"
+        },
+        "E": {
+          "title": "Template:Data Darius/Apprehend",
+          "revid": 3906616,
+          "timestamp": "2025-06-06T04:36:34Z"
+        },
+        "R": {
+          "title": "Template:Data Darius/Noxian Guillotine",
+          "revid": 4004898,
+          "timestamp": "2026-04-02T16:54:28Z"
+        },
+        "P": {
+          "title": "Template:Data Darius/Hemorrhage",
+          "revid": 4063939,
+          "timestamp": "2026-09-18T06:49:12Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Rengar",
+  "display_name": "Rengar",
+  "title": "the Pridestalker",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 590,
+      "growth": 104,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 4,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68,
+      "growth": 3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 6,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.667,
+    "attack_speed_growth_pct": 3.0
+  },
+  "passive": {
+    "name": "Unseen Predator / Ferocity",
+    "description": "Ferocity empowerment not modelled at level 1.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RengarQ",
+      "name": "Savagery",
+      "description": "Rengar's next Attack brutally stabs his target for bonus damage.<br><br>Ferocity effect: deals increased damage and grants Attack Speed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        5500,
+        5000,
+        4500,
+        4000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 3000,
+          "charges": 2,
+          "damage_type": "physical",
+          "amount": 30,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "self",
+          "status": "attack_speed_pct",
+          "duration_ms": 3000,
+          "params": {
+            "pct": 40
+          }
+        }
+      ],
+      "ai": {
+        "priority": 3
+      },
+      "tags": [
+        "empower"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RengarW",
+      "name": "Battle Roar",
+      "description": "Rengar lets out a battle roar, damaging enemies and healing for some of the recent damage he has taken.<br><br>Ferocity effect: additionally breaks crowd control effects.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 50,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "heal"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RengarE",
+      "name": "Bola Strike",
+      "description": "Rengar throws a bola, slowing the first target hit for a short duration.<br><br>Ferocity effect: roots the target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 55,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "slow",
+          "duration_ms": 1750,
+          "params": {
+            "pct": 30
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "slow"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RengarR",
+      "name": "Thrill of the Hunt",
+      "description": "Rengar's predatory instincts take over, <font color='#cd90ee'>Camouflaging</font> him and revealing the nearest enemy champion in a large radius around him. During Thrill of the Hunt, Rengar gains Move Speed and he can leap to the tracked enemy without being in brush, reducing their armor.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 0,
+      "cooldown_ms": [
+        100000,
+        90000,
+        80000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "partial",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Hand-reviewed level-1 Q/W/E values from Meraki/Wiki (rank 1).",
+      "Ferocity empowerment is not modelled; at level 1 the fight is too short to reach four stacks in most cases.",
+      "W grey-health healing is not modelled; it starts at zero and requires damage taken."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

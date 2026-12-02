@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Jax/Empower",
+  "title": "Template:Data Jax/Empower",
+  "revid": 3973571,
+  "timestamp": "2025-12-11T05:34:58Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Empower|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Jax\n|skill        = W\n|icon         = Empower.png\n|blurbicon    = Empower.png\n|blurb        = {{sbc|Active:}} {{ci|Jax}} empowers his next basic attack or ''{{ai|Leap Strike|Jax}}'' against an enemy to deal {{as|'''additional''' magic damage|magic damage}}.\n|description  = {{sbc|Active:}} '''Jax''' empowers his next {{tip|basic attack}} or ''{{ai|Leap Strike|Jax}}'' against an enemy within 10 seconds to deal {{as|'''additional''' magic damage|magic damage}}, reduced to 50% against {{tip|structures}}. If ''Empower'' is used on a basic attack, it will gain {{sti|range|50 '''bonus''' range}} and have an {{tip|uncancellable windup}}.\n|leveling     = {{st|Additional Magic Damage|{{ap|50 to 190}} {{as|(+ 60% AP)}}}}\n|description2 = ''Empower {{tip|basic attack reset|resets}} '''Jax's''' basic attack timer.''\n|cooldown     = {{ap|7 to 3}}\n|cdstart      = post-effect\n|cost         = 30\n|costtype     = Mana\n|targeting    = Auto\n|affects      = Self, Enemies\n|cast time = none\n|damagetype   = magic\n|spelleffects = spell\n|parry        = true\n|spellshield  = true\n|notes        = \n* ''Empower'' is applied in a separate damage instance from '''Jax's''' basic attacks.\n** This causes effects like {{ri|Bone Plating}} to be applied twice.{{bug|2}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Jax%2FEmpower&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

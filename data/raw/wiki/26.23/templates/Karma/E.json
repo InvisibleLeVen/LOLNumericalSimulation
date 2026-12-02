@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Karma/Inspire",
+  "title": "Template:Data Karma/Inspire",
+  "revid": 4008449,
+  "timestamp": "2026-04-14T19:14:51Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Inspire|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Karma\n|skill        = E\n|icon         = Inspire.png\n|blurb = {{sbc|Active:}} {{ci|Karma}} applies a {{tip|shield}} on herself or the target allied champion for a short time, which briefly grants {{sti|ms|{{as|'''bonus''' movement speed}}}}.\n|post-blurb = Karma/Defiance\n|description  = {{sbc|Active:}} '''Karma''' grants a {{tip|shield}} to herself or the target allied champion for {{fd|2.5}} seconds as well as {{sti|ms|{{as|40% '''bonus''' movement speed}}}} for 2 seconds.\n|leveling    = {{st|Shield Strength|{{ap|80 to 280}} {{as|(+ 60% AP)}}}}\n|target range = {{tip|cr|icononly = true}} 800\n|cooldown     = {{ap|10 to 8}}\n|cost         = {{ap|60 to 80}}\n|cast time = none\n|costtype     = Mana\n|targeting    = Unit\n|affects      = Allies\n|spelleffects = \n|notes        = \n* ''Inspire'' has a {{tip|forgiveness radius}} of 175 units.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Karma%2FInspire&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

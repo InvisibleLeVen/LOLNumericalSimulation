@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Jayce/Hextech Capacitor",
+  "title": "Template:Data Jayce/Hextech Capacitor",
+  "revid": 4042868,
+  "timestamp": "2026-07-14T19:36:28Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Hextech Capacitor|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Jayce\n|skill        = I\n|icon         = Hextech Capacitor.png\n|blurbicon    = Hextech Capacitor.png\n|blurb        = {{sbc|Innate:}} Whenever {{ci|Jayce}} switches between {{sbc|{{ai|Transform Mercury Hammer|Jayce|Hammer Stance}}}} and {{sbc|{{ai|Transform Mercury Cannon|Jayce|Cannon Stance}}}}, he briefly gains {{sti|{{as|'''bonus''' movement speed}}}} and {{tip|ghosting|ignores}} unit collision.\n|description  = {{sbc|Innate:}} Whenever '''Jayce''' switches between either {{sbc|{{ai|Transform Mercury Hammer|Jayce|Hammer Stance}}}} or {{sbc|{{ai|Transform Mercury Cannon|Jayce|Cannon Stance}}}}, he gains {{tip|ghosting}} and {{sti|ms|{{as|30 '''bonus''' movement speed}}}} for {{fd|0.75}} seconds.\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* No additional details.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Jayce%2FHextech+Capacitor&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,310 @@
+{
+  "patch": "26.23",
+  "champion_id": "Fiora",
+  "display_name": "Fiora",
+  "title": "The Grand Duelist",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 105.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 300.0,
+      "growth": 60.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66.0,
+      "growth": 3.3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 150,
+    "base_attack_speed": 0.69,
+    "attack_speed_growth_pct": 3.2,
+    "attack_speed_ratio": 0.689999997615814
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Fiora identifies the Vitals|buzzword of nearby enemy champions, marked as an arc around them in North-, East-, South- or Westward direction. Vitals|buzzword take 1.75 seconds to become targetable and linger for 13.25 seconds afterwards while Fiora remains near the target, otherwise the Vital|buzzword will disappear. After a Vital|buzzword expires, Fiora identifies a new one on her target. Dealing damage in the direction of a Vital|buzzword will trigger it to deal {{sti|bonus true damage}} equal to 3% {{as|(+ 4% per 100 bonus AD) of target's maximum health}}, heal Fiora for {{pplevel|35 to 100|color=heal}}, and grant her {{pp|type=20px|link= Grand Challenge's Rank|key=%|20 to 50 for 4|0 to 3|formula=20%+(10%*Grand Challenge's Rank)|color=ms}} {{sti|ms|bonus movement speed}} that decays over 1.85 seconds. Innate: {{ci|Fiora}} challenges nearby enemy champions, calling out a direction from which she will try to strike their Vitals|buzzword. A new Vital|buzzword is called out after some time or if one is struck. Striking a vital deals bonus true damage based on the target's maximum health, heals Fiora and grants her a burst of {{sti|movement speed}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "FioraQ",
+      "name": "Lunge",
+      "description": "Active: Fiora dashes in the target direction, then stabs a nearby enemy based on a priority. Lunge can hit structures and wards. Stabbing a target reduces Lunge's {{sti|cooldown}} by 50%. The stab deals physical damage and applies on-hit effects. Fiora can cast any of her abilities during the dash. The target does not have to be visible to be hit by this ability, unless it is a ward. Active: {{ci|Fiora}} dashes in the target direction and then stabs a nearby enemy, dealing physical damage and applying on-hit effects.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        11250,
+        9500,
+        7750,
+        6000
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            70.0,
+            80.0,
+            90.0,
+            100.0,
+            110.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "FioraW",
+      "name": "Riposte",
+      "description": "Active: Fiora enters a defensive stance for 0.75 seconds, during which she is unable to act, prevents all incoming non-turret damage, and gains debuff immunity. Additionally, over the first 0.5 seconds of the duration, Fiora poises to strike, after which she sends a shock with her sword in a line in the target direction, dealing magic damage to all enemies hit until colliding with an enemy champion. The enemy champion struck is also slowed and crippled by 25% for 2 seconds. If Riposte negates at least one hostile immobilizing effect, Fiora stuns the target for the same duration instead. Active: {{ci|Fiora}} briefly parries all incoming damage and debuffs, then stabs in a direction, dealing magic damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        24000,
+        22000,
+        20000,
+        18000,
+        16000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            110.0,
+            150.0,
+            190.0,
+            230.0,
+            270.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "FioraE",
+      "name": "Bladework",
+      "description": "Active: Fiora empowers her next two basic attacks on-attack within 4 seconds to gain {{sti|range|25 bonus range}} and {{sti|bonus attack speed}}. The first attack slows the target by 30% for 1 second but cannot critically strike. The second attack will critically strike for {{sti|critical damage modifiers|modified critical damage}}, including to structures. Bladework resets Fiora's basic attack timer. Active: {{ci|Fiora}} gains {{sti|range|bonus range}} and {{sti|bonus attack speed}} for the next two attacks.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        11000,
+        10000,
+        9000,
+        8000,
+        7000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "FioraR",
+      "name": "Grand Challenge",
+      "description": "Passive: {{ais|Duelist's Dance|Fiora}} {{sti|ms|bonus movement speed}} is increased. Active: Fiora challenges the target enemy champion for 8 seconds, highlighting all four of their Vitals|buzzword after a 0.5-second delay. While in effect, Fiora does not identify new Vitals|buzzword on Grand Challenge's target, and unlike Fiora, Grand Challenge's Vitals|buzzword will linger regardless of range. While near the target, Fiora gains {{ais|Duelist's Dance|Fiora}} {{sti|ms|bonus movement speed}}. Passive: {{ais|Duelist's Dance|Fiora}} {{sti|ms|bonus movement speed}} is increased.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        110000,
+        100000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Fiora/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Fiora/Lunge",
+          "revid": 4007770,
+          "timestamp": "2026-04-12T14:37:46Z"
+        },
+        "W": {
+          "title": "Template:Data Fiora/Riposte",
+          "revid": 4007365,
+          "timestamp": "2026-04-11T14:32:57Z"
+        },
+        "E": {
+          "title": "Template:Data Fiora/Bladework",
+          "revid": 3906658,
+          "timestamp": "2025-06-06T04:37:00Z"
+        },
+        "R": {
+          "title": "Template:Data Fiora/Grand Challenge",
+          "revid": 4064848,
+          "timestamp": "2026-09-22T19:07:07Z"
+        },
+        "P": {
+          "title": "Template:Data Fiora/Duelist's Dance",
+          "revid": 4038335,
+          "timestamp": "2026-06-30T08:52:51Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

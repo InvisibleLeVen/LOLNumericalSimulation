@@ -1,0 +1,336 @@
+{
+  "patch": "26.23",
+  "champion_id": "Quinn",
+  "display_name": "Quinn",
+  "title": "Demacia's Wings",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 565.0,
+      "growth": 107.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 269.0,
+      "growth": 35.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 28.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 33.0,
+      "growth": 1.1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 59.0,
+      "growth": 3.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.0,
+      "growth": 0.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 525,
+    "base_attack_speed": 0.668,
+    "attack_speed_growth_pct": 3.1,
+    "attack_speed_ratio": 0.667999982833862
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Quinn's Quinn against the primary target, Quinn, and Quinn mark enemies hit with Harrier for 4 seconds, during which they are revealed. {{ci|Valor}} will periodically mark a nearby visible enemy if no Harrier targets exist for 1 second. Quinn's basic attacks on-hit against Harrier targets are empowered to consume the mark to deal {{pp|15 + (120-15)/17*(x-1) for 20|color=physical damage}} (+ 40% bonus AD) bonus physical damage. Harrier deals 75 bonus physical damage against monsters. While Quinn is active, Harrier is disabled and all Harrier marks are removed. Innate: {{cis|Quinn}} damaging abilities mark enemies with Harrier and reveal them for a few seconds. Periodically, {{ui|Valor}} marks a nearby enemy with Harrier. Quinn's next basic attack against a Harrier target consumes the mark to deal bonus physical damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "QuinnQ",
+      "name": "Blinding Assault",
+      "description": "Active: Quinn sends {{ci|Valor}} in the target direction who stops upon hitting an enemy, marking them with Quinn and dealing physical damage to all nearby enemies, increased to 200% against monsters. The primary target is nearsighted for 1.75 seconds if they are a champion, reducing their sight radius to 350 units. Otherwise, they are disarmed for the same duration. Active: {{ci|Quinn}} sends {{ci|Valor}} in the target direction who stops upon hitting an enemy, dealing physical damage to all nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        11000,
+        10500,
+        10000,
+        9500,
+        9000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            65.0,
+            100.0,
+            135.0,
+            170.0,
+            205.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "QuinnW",
+      "name": "Heightened Senses",
+      "description": "Passive: Whenever Quinn uses a basic attack on-attack against a target marked by Quinn or consumes their mark, she gains {{sti|bonus attack speed}} and {{sti|ms|bonus movement speed}} for 2 seconds. Active: {{ci|Valor}} grants sight of the surrounding area for 2 seconds and reveals enemy champions within for the same duration. Passive: Attacking a Quinn|Vulnerable target or consuming a mark grants {{ci|Quinn}} {{sti|bonus attack speed}} and {{sti|ms|bonus movement speed}} for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        50000,
+        45000,
+        40000,
+        35000,
+        30000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "self",
+          "status": "attack_speed_pct",
+          "duration_ms": 2000,
+          "params": {
+            "pct": [
+              28.0,
+              41.0,
+              54.0,
+              67.0,
+              80.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "QuinnE",
+      "name": "Vault",
+      "description": "Active: Quinn dashes to the target enemy, marking them with Quinn, dealing physical damage, knocking them back a very short distance over 0.5 seconds, and slowing them by 50% decaying over 1.5 seconds. She then leaps back 525 units away from them. Vault resets Quinn's basic attack timer shortly after the initial dash. Quinn can be cast during either of the dashes. Active: {{ci|Quinn}} dashes to the target enemy, dealing physical damage, knocking them back, marking them with Quinn, and briefly slowing them. She then leaps backward.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            65.0,
+            90.0,
+            115.0,
+            140.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.2
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "QuinnR",
+      "name": "Behind Enemy Lines",
+      "description": "Active: Quinn channels for 2 seconds, signaling {{ci|Valor}} to pair up. Upon completion, he picks her up and they unite, increasing her {{sti|ms|total movement speed}}, granting her ghosting, and allowing her to cast Quinn. Behind Enemy Lines can be recast after 0.5 seconds during the channel. Taking damage from non-minions while Behind Enemy Lines is active or while Quinn is channeling the ability causes her to lose the bonus total movement speed for 3 seconds. Becoming immobilized, grounded, or silenced ends Behind Enemy Lines immediately and puts it on {{sti|cooldown}} without performing Quinn. Once Behind Enemy Lines has been learned, respawning or entering any summoning platform will spawn {{ci|Valor}} instantly. Active: {{ci|Quinn}} channels for a short time to pair up with {{ci|Valor}}. They then become united, increasing her {{sti|movement speed}} and becoming ghosted.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        3000,
+        3000,
+        3000
+      ],
+      "cost": [
+        50.0,
+        37.5,
+        25.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "silence",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Quinn/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Quinn/Blinding Assault",
+          "revid": 4056272,
+          "timestamp": "2026-08-24T23:08:19Z"
+        },
+        "W": {
+          "title": "Template:Data Quinn/Heightened Senses",
+          "revid": 4096909,
+          "timestamp": "2026-11-24T15:45:41Z"
+        },
+        "E": {
+          "title": "Template:Data Quinn/Vault",
+          "revid": 4024768,
+          "timestamp": "2026-06-03T00:51:11Z"
+        },
+        "R": {
+          "title": "Template:Data Quinn/Behind Enemy Lines",
+          "revid": 4021953,
+          "timestamp": "2026-05-22T15:43:49Z"
+        },
+        "P": {
+          "title": "Template:Data Quinn/Harrier",
+          "revid": 4024765,
+          "timestamp": "2026-06-03T00:49:03Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

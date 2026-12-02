@@ -1,0 +1,352 @@
+{
+  "patch": "26.23",
+  "champion_id": "Lissandra",
+  "display_name": "Lissandra",
+  "title": "The Ice Witch",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 110.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 475.0,
+      "growth": 30.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 22.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 55.0,
+      "growth": 2.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.656,
+    "attack_speed_growth_pct": 1.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever a nearby enemy champion dies, Lissandra spawns a Frozen Thrall from their corpse. Frozen Thralls are ice spirits that have {{pp|325*.103;325*.242;325*.361;325*.461;325*.547;325*.619;325*.681;325*.733;325*.778;325*.812;325*.848;325*.876;325*.899;325*.919;325*.935;325*.95;325|0 to 4|type=seconds alive movement speed}} and slow nearby enemies by 25%. They will chase nearby visible enemies for 4 seconds, prioritizing champions, after which they shatter to deal {{pplevel|120; then +20*x for 11; then +30*x|formula=100 + 20 per level until level 12, then +30 per level|magic damage}} (+ 50% AP) magic damage to nearby enemies. Innate: Whenever an enemy champion dies while {{ci|Lissandra}} is nearby, she spawns a Frozen Thrall from their corpse. Frozen Thralls are invulnerable and untargetable ice spirits that slow nearby enemies and gain increasing {{sti|ms|movement speed}} over their lifespan. They will chase nearby enemies for a few seconds before exploding, dealing magic damage in an area.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "LissandraQ",
+      "name": "Ice Shard",
+      "description": "Active: Lissandra launches a shard of ice in the target direction that deals magic damage and slows enemies hit for 1.5 seconds. If Ice Shard hits an enemy, it will shatter, increasing its width and maximum range. Active: {{ci|Lissandra}} throws a spear of ice in the target direction that slows the first target hit and deals magic damage to all enemies it passes through.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        7000,
+        6000,
+        5000,
+        4000,
+        3000
+      ],
+      "cost": [
+        55.0,
+        60.0,
+        65.0,
+        70.0,
+        75.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            115.0,
+            150.0,
+            185.0,
+            220.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "LissandraW",
+      "name": "Ring of Frost",
+      "description": "Active: Lissandra freezes nearby enemies, dealing magic damage and rooting them for a duration. Active: {{ci|Lissandra}} freezes nearby enemies, dealing magic damage and briefly rooting them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70.0,
+            105.0,
+            140.0,
+            175.0,
+            210.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "LissandraE",
+      "name": "Glacial Path",
+      "description": "Active: Lissandra sends a claw of ice in the target direction that deals magic damage to enemies it passes through, decelerating over 1.25 seconds. Glacial Path can be recast after 0.5 seconds while the claw is active. Recast: Lissandra blinks to the claw's current location, ending its trajectory. Active: {{ci|Lissandra}} sends a claw of ice in the target direction that deals magic damage to enemies it passes through. Glacial Path can be recast while the claw is active.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        24000,
+        21000,
+        18000,
+        15000,
+        12000
+      ],
+      "cost": [
+        80.0,
+        85.0,
+        90.0,
+        95.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70.0,
+            105.0,
+            140.0,
+            175.0,
+            210.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "LissandraR",
+      "name": "Frozen Tomb",
+      "description": "Active: Lissandra can cast Frozen Tomb on herself or an enemy champion. Enemy Cast: Lissandra freezes the target enemy champion, knocking them down and stunning them for 1.5 seconds. Self Cast: Lissandra instantly entombs herself in ice, entering stasis for 2.5 seconds and healing herself every 0.25 seconds over the duration. The healing is increased by {{pp|type=missing health at the time of cast|key=%|0 to 100 for 11|key1=%|0 to 100|formula=1% per 1% of missing health}}. Active: {{ci|Lissandra}} can cast Frozen Tomb on herself or an enemy champion.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 375,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            150.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Lissandra/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Lissandra/Ice Shard",
+          "revid": 4007664,
+          "timestamp": "2026-04-12T10:26:56Z"
+        },
+        "W": {
+          "title": "Template:Data Lissandra/Ring of Frost",
+          "revid": 3936419,
+          "timestamp": "2025-07-24T17:33:52Z"
+        },
+        "E": {
+          "title": "Template:Data Lissandra/Glacial Path",
+          "revid": 4050877,
+          "timestamp": "2026-08-09T21:20:36Z"
+        },
+        "R": {
+          "title": "Template:Data Lissandra/Frozen Tomb",
+          "revid": 4017996,
+          "timestamp": "2026-05-14T13:55:57Z"
+        },
+        "P": {
+          "title": "Template:Data Lissandra/Iceborn Subjugation",
+          "revid": 4038403,
+          "timestamp": "2026-06-30T09:42:38Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

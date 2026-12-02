@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Twisted Fate/Loaded Dice",
+  "title": "Template:Data Twisted Fate/Loaded Dice",
+  "revid": 4005221,
+  "timestamp": "2026-04-04T06:08:39Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Loaded Dice|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Twisted Fate\n|skill        = I\n|icon         = Loaded Dice.png\n|blurb        = {{sbc|Innate:}} Whenever {{ci|Twisted Fate}} kills an enemy, he generates a small amount of {{g|'''bonus''' gold}} based on chance.\n|blurb4      = <small>''Since his dice are loaded, '''Twisted Fate''' has an increased chance of gaining {{g|'''maximum''' gold}}.''</small>\n|description  = {{sbc|Innate:}} Whenever '''Twisted Fate''' kills an enemy, he generates {{g|icononly=true}}{{pp|type=chance|1 to 6 for 6|key1=%|100*2/3/5 to 100*2/3/5;100/3|color=gold}}. He also has a chance equal to his {{as|critical strike chance}} to generate an additional {{g|{{pp|type=chance|1 to 6 for 6|key1=%|100/3;100*2/3/5 to 100*2/3/5|color=gold}}}}.\n|targeting    = Passive\n|affects      = Self\n|damagetype   = \n|spellshield  = \n|spelleffects = \n|projectile   = \n|grounded     = \n|knockdown    = \n|notes        = \n* The expected bonus gold gained per unit killed is {{g|4}}.\n** The expected additional gold due to critical strike chance is {{g|3}}.\n\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Twisted+Fate%2FLoaded+Dice&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,339 @@
+{
+  "patch": "26.23",
+  "champion_id": "Pantheon",
+  "display_name": "Pantheon",
+  "title": "The Unbreakable Spear",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 109.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 317.0,
+      "growth": 31.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 40.0,
+      "growth": 4.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64.0,
+      "growth": 3.3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.35,
+      "growth": 0.45,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.95,
+    "attack_speed_ratio": 0.658
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Pantheon generates a stack of Mortal Will whenever he lands a basic attack on-hit or casts an ability, stacking up to 5 times. At 5 stacks, Pantheon's next basic ability consumes the stacks to become empowered with an additional effect. Pantheon gains maximum stacks of Mortal Will upon starting the game, completing a {{si|Recall}} channel, and respawning. Innate: {{ci|Pantheon}} generates stacks of Mortal Will whenever he lands a basic attack on-hit or casts an ability. At max stacks, his next basic ability consumes them to become empowered with an additional effect.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "PantheonQ",
+      "name": "Comet Spear",
+      "description": "Active: Pantheon charges while being slowed by 10% for up to 4 seconds to increase Comet Spear's {{sti|range}} after 0.35 seconds of channeling. Comet Spear can be recast within the duration. Recast: Pantheon hurls his spear in the target direction that deals physical damage to enemies hit, {{ccs|increased|physical}} against enemies below 20% of their maximum health but reduced by 50% against enemies beyond the first. Releasing the ability within 0.35 seconds causes Pantheon to instead thrust his spear in the target direction, dealing physical damage to enemies hit, {{ccs|increased|physical}} against enemies below 20% of their maximum health, and refunding 60% of Comet Spear's {{sti|cooldown}}. The thrust's damage is not reduced against enemies beyond the first. Active: {{ci|Pantheon}} charges up to a few seconds, increasing the {{sti|range}} of his spear. After a brief period, it becomes empowered with a new effect.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 200,
+      "cooldown_ms": [
+        11000,
+        10250,
+        9500,
+        8750,
+        8000
+      ],
+      "cost": [
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            70.0,
+            100.0,
+            130.0,
+            160.0,
+            190.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.15
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "PantheonW",
+      "name": "Shield Vault",
+      "description": "Active: Pantheon leaps to the front of the target enemy's location. If the target is within 800 units upon arrival, he deals physical damage and stuns them for 1 second. Against minions and monsters, Shield Vault has a minimum damage of 60 and is capped at 150. Pantheon: Pantheon empowers his next basic attack within 4 seconds to have a 0.375-second cast time and strike the target 3 times over a brief period, dealing {{pp|120/3 to 165/3|key=% AD}} physical damage per hit, up to {{pp|120 + (165-120)/17*(x-1) for 20|key=% AD}}. Each hit is affected by critical strike modifiers and applies on-hit effects. Empowered Shield Vault resets Pantheon's basic attack timer. Active: {{ci|Pantheon}} leaps to the target enemy, dealing physical damage and briefly stunning them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12000,
+        11000,
+        10000,
+        9000
+      ],
+      "cost": [
+        55.0,
+        55.0,
+        55.0,
+        55.0,
+        55.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "PantheonE",
+      "name": "Aegis Assault",
+      "description": "Active: Pantheon braces his shield in the target direction and channels for 1.5 seconds, during which he becomes invulnerable to non-turret damage dealt by enemies from the target direction. He also continually performs strikes in a cone in front of him, dealing 8.{{recurring|3% AD}} physical damage every 0.125 seconds to enemies hit, reduced by 50% against minions and up to 100% AD total physical damage. Aegis Assault can be recast after 0.3 seconds, and does so automatically after the duration. Aegis Assault's channel cannot be interrupted by crowd control. Recast: Pantheon slams with his shield in a cone in front of him, dealing physical damage to enemies hit. Active: {{ci|Pantheon}} braces his shield in the target direction and channels for a brief period, during which he becomes invulnerable against non-turret damage from enemies in that direction. He will also strike in a cone that continually deals physical damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        21000,
+        20000,
+        19000,
+        18000
+      ],
+      "cost": [
+        80.0,
+        80.0,
+        80.0,
+        80.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            55.0,
+            105.0,
+            155.0,
+            205.0,
+            255.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "PantheonR",
+      "name": "Grand Starfall",
+      "description": "Passive: Pantheon gains {{sti|armor penetration}}. Active: Pantheon channels for 2 seconds before leaping into the sky, causing him to vanish and become immune to crowd control. He continues channeling for 2.25 seconds and grants sight around the target location 0.5 seconds into the channel. After Estimated seconds into the channel, Pantheon hurls his spear to the target location over Estimated seconds that deals {{pp|type=20px|border Comet Spear's rank|40 to 190 for 6|0 to 5|formula=40 + 30 per rank of Comet Spear (+ 115% bonus AD) (+ 50% AP) physical damage|physical damage}} to enemies near the impact and slows them by 50% for 2 seconds. Passive: {{ci|Pantheon}} gains {{sti|armor penetration}}.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 100,
+      "cooldown_ms": [
+        180000,
+        172500,
+        165000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            300.0,
+            400.0,
+            500.0,
+            600.0,
+            700.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W damage values could not be parsed (variables/multi-part); manual review",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Pantheon/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Pantheon/Comet Spear",
+          "revid": 4016044,
+          "timestamp": "2026-05-09T02:04:16Z"
+        },
+        "W": {
+          "title": "Template:Data Pantheon/Shield Vault",
+          "revid": 4093080,
+          "timestamp": "2026-11-07T14:27:16Z"
+        },
+        "E": {
+          "title": "Template:Data Pantheon/Aegis Assault",
+          "revid": 4049965,
+          "timestamp": "2026-08-04T04:04:50Z"
+        },
+        "R": {
+          "title": "Template:Data Pantheon/Grand Starfall",
+          "revid": 4046502,
+          "timestamp": "2026-07-28T14:20:40Z"
+        },
+        "P": {
+          "title": "Template:Data Pantheon/Mortal Will",
+          "revid": 3963570,
+          "timestamp": "2025-11-05T11:52:49Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

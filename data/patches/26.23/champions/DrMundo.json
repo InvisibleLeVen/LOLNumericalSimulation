@@ -1,0 +1,316 @@
+{
+  "patch": "26.23",
+  "champion_id": "DrMundo",
+  "display_name": "Dr. Mundo",
+  "title": "The Madman of Zaun",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 640.0,
+      "growth": 103.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 32.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 29.0,
+      "growth": 2.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 61.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "health",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.67,
+    "attack_speed_growth_pct": 3.3,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Dr. Mundo {{sti|health regeneration|regenerates}} an additional{{ft|{{pplevel|0.4; then +0.05*x for 5; then +0.1*x for 6; then +0.15*x for 3; then +0.2*x|formula=0.4% + 0.05% per level at level 1, then + 0.1% per level starting at level 7, then + 0.15% per level starting at level 13, then + 0.2% per level starting at level 16|key=% of his {{sti|maximum health}}}} every 5 seconds.|{{pp|0.4/10 to 0.65/10 for 6;0.75/10 to 1.25/10 for 6;1.4/10;1.55/10;1.7/10;1.9/10;2.1/10;2.3/10|key=% of his {{sti|maximum health}}}} every 0.5 seconds.}} Passive: Periodically, Dr. Mundo gains immunity to the next hostile immobilizing effect to affect him. Upon resisting one, Dr. Mundo pays a health cost equal to 4% of his current health and propels a canister that lands 525 units in the general direction of the immobilization source, remaining on the ground for 7 seconds. Dr. Mundo can move near the canister to consume it, healing himself for 4% of his maximum health and reducing the {{sti|cooldown}} of Goes Where He Pleases by 15 seconds. Enemy champions can move near it to destroy it. Goes Where He Pleases' cooldown resets upon respawning. Innate: {{ci|Dr. Mundo}} {{sti|health regeneration|regenerates}} an additional portion of his maximum health. Passive: Periodically, Dr. Mundo gains immunity to the next hostile immobilizing effect to affect him, and upon resisting one, he loses a portion of his current health and drops a canister nearby.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "DrMundoQ",
+      "name": "Infected Bonesaw",
+      "description": "Active: Dr. Mundo throws an infected bonesaw in the target direction that deals magic damage to the first enemy hit and slows them by 40% for 2 seconds. Infected Bonesaw has a minimum damage threshold, and is capped against monsters. If the bonesaw hits an enemy, Dr. Mundo heals for 50% of the health cost, increased to 100% against champions or monsters. Active: {{ci|Dr. Mundo}} throws an infected bonesaw in the target direction that deals magic damage and slows the first enemy hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            130.0,
+            180.0,
+            230.0,
+            280.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "DrMundoW",
+      "name": "Heart Zapper",
+      "description": "Active: Dr. Mundo charges up a defibrillator for up to 3 seconds, dealing magic damage every 0.25 seconds to nearby enemies and storing {{pplevel|80 to 95|key=%}} of post-mitigation damage he takes as grey health on his health bar, reduced to 25% after the first 0.75 seconds. Heart Zapper can be recast after 0.5 seconds within the duration, and does so automatically after the duration. Recast: Dr. Mundo detonates the defibrillator, dealing magic damage to nearby enemies and healing for 50% of grey health, increased to 100% if at least one enemy champion or large monster is hit. Active: {{ci|Dr. Mundo}} charges up a defibrillator for a few seconds, continually dealing magic damage to nearby enemies and storing a portion of the post-mitigation damage he takes.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        17000,
+        16500,
+        16000,
+        15500,
+        15000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            5.0,
+            8.75,
+            12.5,
+            16.25,
+            20.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "DrMundoE",
+      "name": "Blunt Force Trauma",
+      "description": "Passive: Dr. Mundo gains {{sti|bonus attack damage}}. Active: Dr. Mundo empowers his next basic attack within 4 seconds to have an uncancellable windup, gain {{sti|50 bonus range}}, and deal bonus physical damage, increased by {{pp|key=%|key1=%|type=Dr. Mundo's missing health|0 to 40.0 for 11|0 to 70|formula=0.57% per missing health %, up to a cap of 70%.|color=health}}. If the target dies or is a small monster, they are sent flying away in a line, though not through terrain, causing all enemies they pass through to take 100% AD physical damage plus Blunt Force Trauma's minimum bonus damage. Blunt Force Trauma as well as the triggering attack's damage is increased to 140.0% against minions and 140.0% against monsters. Passive: {{ci|Dr. Mundo}} gains {{sti|bonus attack damage}} based on his maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        9000,
+        8250,
+        7500,
+        6750,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": [
+            5.0,
+            15.0,
+            25.0,
+            35.0,
+            45.0
+          ],
+          "scaling": [],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "DrMundoR",
+      "name": "Maximum Dosage",
+      "description": "Active: Dr. Mundo injects himself with chemicals to become enhanced for 10 seconds, gaining increased {{sti|health|base health}}, {{sti|ms|bonus movement speed}}, and {{sti|bonus health regeneration}}. At rank 3, Maximum Dosage's increased base health and bonus health regeneration are both increased by 5% for each enemy champion within 1200 units at the time of cast. Active: {{ci|Dr. Mundo}} injects himself with chemicals, gaining {{sti|increased base health}} and {{sti|ms|bonus movement speed}}, in addition to {{sti|health regeneration|regenerating}} health over the duration.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        120000,
+        120000,
+        120000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "E modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Dr. Mundo/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Dr. Mundo/Infected Bonesaw",
+          "revid": 4008441,
+          "timestamp": "2026-04-14T19:08:23Z"
+        },
+        "W": {
+          "title": "Template:Data Dr. Mundo/Heart Zapper",
+          "revid": 4038332,
+          "timestamp": "2026-06-30T08:46:43Z"
+        },
+        "E": {
+          "title": "Template:Data Dr. Mundo/Blunt Force Trauma",
+          "revid": 4059881,
+          "timestamp": "2026-09-08T15:34:57Z"
+        },
+        "R": {
+          "title": "Template:Data Dr. Mundo/Maximum Dosage",
+          "revid": 4037515,
+          "timestamp": "2026-06-29T05:25:11Z"
+        },
+        "P": {
+          "title": "Template:Data Dr. Mundo/Goes Where He Pleases",
+          "revid": 4038331,
+          "timestamp": "2026-06-30T08:46:21Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

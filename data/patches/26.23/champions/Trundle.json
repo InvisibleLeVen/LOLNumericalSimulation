@@ -1,0 +1,309 @@
+{
+  "patch": "26.23",
+  "champion_id": "Trundle",
+  "display_name": "Trundle",
+  "title": "The Troll King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 110.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 340.0,
+      "growth": 45.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 37.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.67,
+    "attack_speed_growth_pct": 2.9,
+    "attack_speed_ratio": 0.6700000166893
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever a nearby enemy dies, Trundle heals himself for {{pp|key=%|1.8 + (5.5-1.8)/17*(x-1) for 20 of their maximum health}}. Innate: Enemies that die near {{ci|Trundle}} cause him to heal based on their maximum health.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TrundleQ",
+      "name": "Chomp",
+      "description": "Active: Trundle empowers his next basic attack within 7 seconds to have an uncancellable windup, gain {{sti|25 bonus range}}, deal bonus physical damage and slow the target by 75% for 0.1 seconds. After using the empowered attack, Trundle gains {{sti|bonus attack damage}} for 5 seconds and reduces the target's bonus attack damage by half that amount for the same duration. Chomp resets Trundle's basic attack timer. Active: {{cis|Trundle}} next basic attack within a few seconds will deal bonus physical damage and briefly slow the target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        3500,
+        3500,
+        3500,
+        3500,
+        3500
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 7000,
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            30.0,
+            50.0,
+            70.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.15
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "TrundleW",
+      "name": "Frozen Domain",
+      "description": "Active: Trundle coats the target location in ice for 8 seconds. While he is within the area, he gains {{sti|bonus attack speed}}, {{sti|ms|bonus movement speed}}, and 25% increased healing from all sources. Active: {{ci|Trundle}} coats the target location in ice for a period. While he is within the area, he gains {{sti|bonus attack speed}}, {{sti|ms|bonus movement speed}}, and increased healing from all sources.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        18000,
+        17000,
+        16000,
+        15000,
+        14000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "self",
+          "status": "attack_speed_pct",
+          "duration_ms": 8000,
+          "params": {
+            "pct": [
+              30.0,
+              50.0,
+              70.0,
+              90.0,
+              110.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TrundleE",
+      "name": "Pillar of Ice",
+      "description": "Active: Trundle erects a pillar of ice at the target location for 6 seconds, which knocks back units hit up to 225 units from its center. The pillar acts as terrain and slows nearby enemies. Active: {{ci|Trundle}} erects an ice pillar at the target location that remains for a few seconds, which knocks back units hit. The pillar acts as terrain and slows nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        21000,
+        19500,
+        18000,
+        16500,
+        15000
+      ],
+      "cost": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        75.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "stun"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TrundleR",
+      "name": "Subjugate",
+      "description": "Active: Trundle drains the life force out of the target enemy champion, dealing magic damage and healing himself for the same amount. He also reduces 40% of their current {{sti|armor penetration|armor}} and {{sti|magic penetration|magic resistance}}, while gaining the same amount reduced as {{sti|bonus armor}} and {{sti|bonus magic resistance}}, respectively, for himself. Additionally, he increases in size by 18% while reducing the target's size by 9.9%. Half of the drain's total damage, healing, and resistances reduction is applied on-cast, while the other half is applied every second over the next 4 seconds. The size modifiers last for 8 seconds and are applied over the first 2.25 seconds of the duration, both increasing Trundle's size by 2% and reducing the target's size by 1.1% every 0.25 seconds. The resistances reduction on the target will linger for 4 seconds after the drain has ended. Active: {{ci|Trundle}} drains the life force of the target enemy champion, dealing magic damage based on their maximum health and healing for the same amount. He also steals a portion of their {{sti|armor penetration|armor}} and {{sti|magic penetration|magic resist}}, and increases in size while reducing their size.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "R damage values could not be parsed (variables/multi-part); manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Trundle/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Trundle/Chomp",
+          "revid": 3949665,
+          "timestamp": "2025-08-25T00:26:48Z"
+        },
+        "W": {
+          "title": "Template:Data Trundle/Frozen Domain",
+          "revid": 4057475,
+          "timestamp": "2026-08-27T09:14:13Z"
+        },
+        "E": {
+          "title": "Template:Data Trundle/Pillar of Ice",
+          "revid": 4008207,
+          "timestamp": "2026-04-14T05:38:14Z"
+        },
+        "R": {
+          "title": "Template:Data Trundle/Subjugate",
+          "revid": 4015247,
+          "timestamp": "2026-05-03T21:19:54Z"
+        },
+        "P": {
+          "title": "Template:Data Trundle/King's Tribute",
+          "revid": 3986655,
+          "timestamp": "2026-01-22T20:24:02Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

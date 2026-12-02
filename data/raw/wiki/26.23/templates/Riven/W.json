@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Riven/Ki Burst",
+  "title": "Template:Data Riven/Ki Burst",
+  "revid": 4024218,
+  "timestamp": "2026-05-30T15:30:49Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Ki Burst|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Riven\n|skill        = W\n|icon         = Ki Burst.png\n|blurb        = {{sbc|Active:}} {{ci|Riven}} emits a flash of runic energy, dealing {{as|physical damage}} and briefly {{tip|stun|stunning}} nearby enemies.\n|description  = {{sbc|Active:}} '''Riven''' emits a flash of runic energy, dealing {{as|physical damage}} to nearby enemies and {{tip|stun|stunning}} them for {{fd|0.75}} seconds.\n|leveling     = {{st|Physical Damage|{{ap|65 to 185}} {{as|(+ 100% '''bonus''' AD)}}}}\n|effect radius= {{dv|{{tip|cr|icononly = true}} {{tt|300|Standard radius}}|{{tt|360|Enhanced radius during Blade of the Exile}}}}\n|cooldown     = {{ap|11 to 7}}\n|targeting    = Auto\n|cast time    = {{tt|{{fd|0.25}}|see notes}}\n|affects      = Enemies\n|damagetype   = physical\n|spelleffects = spellaoe\n|onhiteffects = \n|spellshield  = True\n|notes        = \n* ''Ki Burst's'' effects are applied before the cast time.\n* '''Riven''' is briefly unable to basic attack after the cast time.\n* {{ai|Q|Riven}} may be cast while {{tip|basic attack|basic attacking}} briefly after casting ''Ki Burst''.{{bug|1}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Riven%2FKi+Burst&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

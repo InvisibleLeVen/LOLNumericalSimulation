@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Cho'Gath/Feral Scream",
+  "title": "Template:Data Cho'Gath/Feral Scream",
+  "revid": 4052916,
+  "timestamp": "2026-08-21T15:42:12Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Feral Scream|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Cho'Gath\n|skill        = W\n|icon         = Feral Scream.png\n|blurb        = {{sbc|Active:}} {{ci|Cho'Gath}} roars in a cone, dealing {{as|magic damage}} and {{tip|silence|silencing}} enemies hit.\n|description  = {{sbc|Active:}} '''Cho'Gath''' roars in a cone in the target direction, dealing {{as|magic damage}} to enemies hit.\n|leveling     = {{st|Magic damage|{{ap|80 to 280}} {{as|(+ 70% AP)}}}}\n|description2 = Enemy {{tip|champions}} and {{ui|Rift Scuttler|Rift Scuttlers}} hit are also {{tip|silence|silenced}} for a duration.\n|leveling2    = {{st|Silence Duration|{{ap|1.6 to 2}} seconds}}\n|target range = {{tip|er|icononly = true}} {{tt|650|center-to-edge (from caster's center to target's edge)}}\n|angle        = {{tip|er|icononly = true}} 60{{degree}}\n|cooldown     = {{ap|11 to 9}}\n|cost         = {{ap|70 to 90}}\n|costtype     = mana\n|cast time    = {{fd|0.5}}\n|targeting    = Direction\n|affects      = Enemies\n|damagetype   = Magic\n|spelleffects = spellaoe\n|spellshield  = True\n|projectile   = False\n|knockdown    = \n|grounded     = \n|notes        =\n{{Effect at cast time end}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Cho%27Gath%2FFeral+Scream&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,333 @@
+{
+  "patch": "26.23",
+  "champion_id": "Lucian",
+  "display_name": "Lucian",
+  "title": "The Purifier",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 641.0,
+      "growth": 100.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 320.0,
+      "growth": 43.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 28.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 33.0,
+      "growth": 1.1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 2.9,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 3.75,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 500,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: After casting an ability, Lucian's next basic attack within 3.5 seconds fires an additional shot on-attack after 0.25 seconds, which deals {{pp|key=%|50 to 60|1;7;13 AD physical damage}}, increased to 100% AD against minions. He will shoot the same target, else another target within 50 units beyond his {{sti|range|basic attack range}} automatically. The second shot applies {{sti|life steal}} and on-hit effects, triggers on-attack effects, and is affected by critical strike modifiers. Innate - Vigilance: Whenever Lucian is healed or shielded by an ally, or an enemy champion within 1000 units is immobilized, his next two shots within 6 seconds are empowered to deal 5|magic damage (+ 15% AD) bonus magic damage on-hit. He can store up to 4 empowered shots at a time. Innate: After casting an ability, {{cis|Lucian}} next basic attack within a few seconds fires a second attack that deals reduced physical damage. Innate - Vigilance: Whenever Lucian is healed or shielded, or when a nearby enemy is immobilized, his next two shots within a few seconds are empowered to deal bonus magic damage. The shots can stack up to a cap.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "LucianQ",
+      "name": "Piercing Light",
+      "description": "Active: Lucian fires a laser in a line in the direction of the target enemy that deals physical damage to enemies hit. Active: {{ci|Lucian}} fires a laser in a line in the direction of the target enemy, dealing physical damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 400,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        48.0,
+        56.0,
+        64.0,
+        72.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            90.0,
+            130.0,
+            170.0,
+            210.0,
+            250.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "LucianW",
+      "name": "Ardent Blaze",
+      "description": "Active: Lucian fires a missile in the target direction that explodes in a cross pattern upon hitting an enemy or reaching maximum range, dealing magic damage to enemies hit and granting sight of the area for 1 second. Enemies hit are marked for 6 seconds. Lucian gains {{sti|bonus movement speed}} for 1 second when he or allied champions damage a marked target. Allied champions triggering this effect grant Lucian Lucian|Vigilance. Active: {{ci|Lucian}} fires a missile in the target direction that explodes in a cross pattern upon hitting an enemy or maximum range, dealing magic damage and marking enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        14000,
+        13000,
+        12000,
+        11000,
+        10000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            110.0,
+            145.0,
+            180.0,
+            215.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "LucianE",
+      "name": "Relentless Pursuit",
+      "description": "Passive: Relentless Pursuit's {{sti|current cooldown}} is reduced by 1 second for each Lucian shot hit, doubled to 2 seconds against enemy champions. Active: Lucian dashes in the target direction. Relentless Pursuit resets Lucian's basic attack timer. Lucian can cast any of his abilities during the dash. Relentless Pursuit can be cast during {{ais|W|Lucian}} cast time and during {{ais|R|Lucian}} channel. Passive: Relentless Pursuit's cooldown is {{sti|cdr|reduced}} for each Lucian shot hit, doubled against enemy champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        15500,
+        15000,
+        14500,
+        14000
+      ],
+      "cost": [
+        32.0,
+        24.0,
+        16.0,
+        8.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "LucianR",
+      "name": "The Culling",
+      "description": "Active: Lucian channels for up to 3 seconds, rapidly firing up to 22 (+ {{critical damage|0 to 22.222|flat=true|round=floor|critScaling=true)|crit chance}} shots in the target direction over the duration. Each shot deals physical damage to the first enemy hit, doubled against minions. The Culling can be recast after 0.75 seconds during the channel, and does so automatically when the channel ends. While channeling, Lucian is ghosted and may still move. Recast: Lucian ends The Culling. Active: {{ci|Lucian}} channels for a few seconds to rapidly fire a torrent of bullets in the target direction. Each shot deals physical damage to the first enemy hit. The Culling can be recast within the duration.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        110000,
+        105000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            15.0,
+            22.5,
+            30.0,
+            37.5,
+            45.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.25
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.15
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Lucian/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Lucian/Piercing Light",
+          "revid": 4064855,
+          "timestamp": "2026-09-22T19:08:58Z"
+        },
+        "W": {
+          "title": "Template:Data Lucian/Ardent Blaze",
+          "revid": 3594941,
+          "timestamp": "2023-09-12T19:08:23Z"
+        },
+        "E": {
+          "title": "Template:Data Lucian/Relentless Pursuit",
+          "revid": 4008455,
+          "timestamp": "2026-04-14T19:17:14Z"
+        },
+        "R": {
+          "title": "Template:Data Lucian/The Culling",
+          "revid": 4007670,
+          "timestamp": "2026-04-12T10:40:21Z"
+        },
+        "P": {
+          "title": "Template:Data Lucian/Lightslinger",
+          "revid": 4064854,
+          "timestamp": "2026-09-22T19:08:49Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "patch": "26.23",
+  "champion_id": "Ornn",
+  "display_name": "Ornn",
+  "title": "The Fire Below the Mountain",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 660.0,
+      "growth": 109.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 341.0,
+      "growth": 65.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 69.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.0,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Living Forge: Ornn can purchase items from the shop even while outside of its range and from anywhere on the battlefield, by forging them. He is able to forge any non-consumable item, and is also presented a Forge Menu to quickly forge his recommended items. Once Ornn attempts to purchase an item, he starts forging it, causing him to channel for 4 seconds. Upon completion of the channel, he builds the item and pays its {{g|gold}} cost. The channel is interrupted if Ornn takes damage from enemy champions or turrets. Living Forge is disabled for 4 seconds after starting the channel. Innate - Master Craftsman: Ornn uses his craftsmanship in forgery to upgrade most Legendary items that he and his teammates own into Masterwork items, increasing the gold value of all upgradeable stats on the item by exactly {{g|1000}}, shared equally among them. When Ornn reaches level 13, the first eligible Legendary item in his inventory is upgraded automatically. For each level after 13 and before 18 (levels 14–17, total of 4, once per ally per game), Ornn can upgrade the first eligible Legendary item in an allied champion's inventory into its Masterwork variant. He can do so by selecting the ally while within 600 range, and forges the item's upgrade by performing Living Forge's channel. Additionally, Ornn increases his {{sti|bonus armor}}, {{sti|bonus magic resistance}} and {{sti|bonus health}} by 10% from all sources, further increased by 4% each time he upgrades a Legendary item into a Masterwork item, for a total increase of 30% to each stat after the maximum of 5 upgrades. Innate - Temper: Ornn applies Brittle to enemies hit by Ornn and Ornn. His basic attacks on-hit against enemies afflicted with Brittle are empowered to knock them back a short distance over {{fd seconds|Estimated}}. Ornn's and allies' immobilizing effects or silences against Brittle enemies will consume the debuff to deal bonus magic damage equal to {{pp|key=%|type=Ornn's level|9 + (17-9)/17*(x-1) for 2",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "OrnnQ",
+      "name": "Volcanic Rupture",
+      "description": "Active: Ornn sends a fissure in the target direction that deals physical damage to enemies hit and slows them by 40% for 2 seconds. The fissure stops at maximum range or 200 units behind the first enemy champion struck. After a 1.125-second delay, a magma pillar then erupts at the location to knock aside enemies, though not through terrain, and linger as impassible terrain for 4 seconds. The pillar will not expire during {{ais|Searing Charge|Ornn}} dash. Active: {{ci|Ornn}} sends a fissure in the target direction that deals physical damage and slows enemies hit for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        9000,
+        9000,
+        9000,
+        9000
+      ],
+      "cost": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            45.0,
+            70.0,
+            95.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.1
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "OrnnW",
+      "name": "Bellows Breath",
+      "description": "Active: Ornn marches forward in the target direction over 0.75 seconds, gaining displacement immunity and becoming unable to act for the duration. Over the march he belches fire over a cone in front of him, dealing magic damage every 0.15 seconds to enemies hit. The final gout of flame can reach slightly farther and will apply Brittle for 3 seconds. Bellows Breath has a minimum damage threshold, which is also the damage dealt to minions, and is capped against monsters. Active: {{ci|Ornn}} marches in the target direction with displacement immunity, belching fire in a cone that continually deals magic damage for a brief time. The final gout of flame will apply Brittle for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11500,
+        11000,
+        10500,
+        10000
+      ],
+      "cost": [
+        45.0,
+        50.0,
+        55.0,
+        60.0,
+        65.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "OrnnE",
+      "name": "Searing Charge",
+      "description": "Active: Ornn charges in the target direction, dealing physical damage to enemies he passes through and stopping upon colliding with terrain. If Ornn collides with terrain during the charge, he creates a shockwave that knocks up and stuns nearby enemies for 1.25 seconds and deals the same damage if they were not already hit by the charge. The shockwave destroys the pillar formed by Ornn and partially destroys terrain created by enemy champions. Active: {{ci|Ornn}} charges in the target direction, dealing physical damage to enemies he passes through.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 350,
+      "cooldown_ms": [
+        14000,
+        13500,
+        13000,
+        12500,
+        12000
+      ],
+      "cost": [
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 80.0,
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "OrnnR",
+      "name": "Call of the Forge God",
+      "description": "Active: Ornn sounds his horn, summoning a lava elemental at maximum range from the target direction that stampedes towards his casting position at increasing speed. The elemental deals magic damage to enemies it passes through and slows them for 2 seconds. Call of the Forge God can be recast after Includes the cast time seconds while the elemental is active. Recast: Ornn dashes in the target direction, though not through terrain. If he collides with the elemental, he sends it stampeding in the same direction. The elemental deals the same damage to enemies it passes through and knocks them up and stuns them for 1 second, reduced to 0.5 seconds after the first enemy champion hit. Active: {{ci|Ornn}} summons a lava elemental that stampedes toward him, dealing magic damage and slowing enemies hit for a short time. Call of the Forge God can be recast while the elemental is active.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        140000,
+        140000,
+        140000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 125.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.2
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "stun CC is conditional; not applied automatically",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Ornn/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Ornn/Volcanic Rupture",
+          "revid": 3998234,
+          "timestamp": "2026-03-10T20:08:53Z"
+        },
+        "W": {
+          "title": "Template:Data Ornn/Bellows Breath",
+          "revid": 4096663,
+          "timestamp": "2026-11-22T20:25:18Z"
+        },
+        "E": {
+          "title": "Template:Data Ornn/Searing Charge",
+          "revid": 4007982,
+          "timestamp": "2026-04-13T02:25:31Z"
+        },
+        "R": {
+          "title": "Template:Data Ornn/Call of the Forge God",
+          "revid": 4007985,
+          "timestamp": "2026-04-13T02:32:34Z"
+        },
+        "P": {
+          "title": "Template:Data Ornn/Living Forge",
+          "revid": 4089066,
+          "timestamp": "2026-10-22T20:31:26Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "patch": "26.23",
+  "champion_id": "Fizz",
+  "display_name": "Fizz",
+  "title": "The Tidal Trickster",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 640.0,
+      "growth": 106.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 317.0,
+      "growth": 52.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 26.0,
+      "growth": 4.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 58.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 3.1,
+    "attack_speed_ratio": 0.657999992370605
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Fizz is permanently ghosted and reduces every instance of pre-mitigation damage taken by 4 (+ 1% AP), up to a maximum of 50% reduction. The damage reduction is increased to 14 (+ 1% AP) against monsters. Innate: {{ci|Fizz}} becomes permanently ghosted and takes slightly reduced damage from all hits.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "FizzQ",
+      "name": "Urchin Strike",
+      "description": "Active: Fizz dashes a fixed distance in the direction of the target enemy. If they are in range upon arrival, he deals magic damage plus 100% AD physical damage and applies on-hit effects. Fizz and Fizz can be cast during the dash. Active: {{ci|Fizz}} dashes through the target enemy, dealing magic damage, physical damage, and applying on-hit effects.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            25.0,
+            40.0,
+            55.0,
+            70.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "FizzW",
+      "name": "Seastone Trident",
+      "description": "Passive: Fizz's basic attacks rend enemies on-hit, dealing magic damage every 0.5 seconds over 3 seconds, refreshing on subsequent hits. Active: Fizz empowers his next basic attack within 4 seconds to have an uncancellable windup, gain {{sti|range|50 bonus range}}, and deal bonus magic damage. If Seastone Trident kills its target, the {{sti|cooldown}} is reduced to 1 second and the {{sti|mana cost}} is refunded. Otherwise, if the target is not killed, Fizz's basic attacks deal bonus magic damage on-hit for the next 5 seconds. Passive: {{cis|Fizz}} basic attacks bleed his enemies, continually dealing magic damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        7000,
+        6000,
+        5000,
+        4000,
+        3000
+      ],
+      "cost": [
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 3000,
+          "damage_type": "magic",
+          "amount": [
+            30.0,
+            45.0,
+            60.0,
+            75.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.25
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "FizzE",
+      "name": "Playful",
+      "description": "Active: Fizz dashes to the target location while becoming untargetable, balancing on his trident for 0.75 seconds, during which he can cast Fizz after 0.15 seconds into the duration. He then begins to hop off of his trident over 0.5 seconds, during which he gains {{sti|50% bonus movement speed}}, and afterwards becoming targetable and landing to create a splash that deals magic damage to nearby enemies and slows them for 2 seconds. While hopping off of the trident, Fizz may input movement commands to direct his landing. Active: {{ci|Fizz}} vaults in the target direction and balances onto his spear, becoming untargetable. From this position, Fizz can either slam the ground or choose to jump again with Fizz.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        14000,
+        12000,
+        10000,
+        8000
+      ],
+      "cost": [
+        75.0,
+        80.0,
+        85.0,
+        90.0,
+        95.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            130.0,
+            180.0,
+            230.0,
+            280.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.95
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "FizzR",
+      "name": "Chum the Waters",
+      "description": "Active: Fizz throws down a lure at the target location that attracts a shark, granting sight of the area before it emerges to chomp at the lure after 2 seconds, dealing magic damage to nearby enemies, knocking them back, though not through terrain, and slowing them for 2 seconds. The further the lure travels in its initial flight, the larger the shark that is attracted; increasing Chum the Waters' damage, slow, eruption radius and knock back distance. Guppy (<455): 40% slow, 200 eruption radius and 150 unit knock back distance. Chomper (455-910): {{ap|(1+(1.5-1)*(1/2))*100}}% damage, 60% slow, 325 eruption radius and 250 unit knock back distance. Active: {{ci|Fizz}} tosses a lure in the target direction that lands on the ground, attracting a shark that erupts after a short delay, dealing magic damage to nearby enemies, knocking them back and slowing them. The farther the lure flies, the larger the shark that is attracted, increasing the effects.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            180.0,
+            240.0,
+            300.0,
+            360.0,
+            420.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Fizz/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Fizz/Urchin Strike",
+          "revid": 3948968,
+          "timestamp": "2025-08-20T15:07:12Z"
+        },
+        "W": {
+          "title": "Template:Data Fizz/Seastone Trident",
+          "revid": 4015181,
+          "timestamp": "2026-05-03T16:22:19Z"
+        },
+        "E": {
+          "title": "Template:Data Fizz/Playful",
+          "revid": 4008451,
+          "timestamp": "2026-04-14T19:15:38Z"
+        },
+        "R": {
+          "title": "Template:Data Fizz/Chum the Waters",
+          "revid": 4010638,
+          "timestamp": "2026-04-19T21:45:27Z"
+        },
+        "P": {
+          "title": "Template:Data Fizz/Nimble Fighter",
+          "revid": 4042251,
+          "timestamp": "2026-07-13T11:47:29Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

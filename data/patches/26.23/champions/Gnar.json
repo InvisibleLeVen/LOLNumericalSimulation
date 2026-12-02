@@ -1,0 +1,339 @@
+{
+  "patch": "26.23",
+  "champion_id": "Gnar",
+  "display_name": "Gnar",
+  "title": "The Missing Link",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 540.0,
+      "growth": 79.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 32.0,
+      "growth": 3.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 3.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 4.5,
+      "growth": 1.25,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 6.0,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Rage Gene: Mini Gnar generates {{pp|4;7;11|1 to 11}} Gnar|Rage over 2 seconds upon dealing or receiving damage, up to 100. Against non-champions, basic attacks on-hit and Gnar instantly generate{{ft|{{pp|4*0.125;7*0.125;11*0.125|1 to 11|round=false}} Rage.|12.5% of the amount.}} Against champions, Gnar instantly generates{{ft|{{pp|4*0.25;7*0.25;11*0.25|1 to 11|round=false}} Rage,|25% of the amount,}}and basic attacks on-hit instantly generate{{ft|{{pp|4*0.5;7*0.5;11*0.5|1 to 11|round=false}}.|50% of the amount.}}Gnar can only generate Rage once per cast, and grants Rage based on the first enemy hit. Gnar's Rage decays after being out of combat for 13 seconds. At maximum Rage, Gnar's abilities switch to {{cis|Mega Gnar}} abilities, for 4 seconds and until transforming back to his Mini Gnar form, with the exception of Gnar|Hop, which switches after the transformation. Casting any of them during this time also causes Gnar to transform into {{ci|Mega Gnar}} instantly, else he will transform automatically after the 4 seconds have elapsed. Gnar's Mega form lasts for 15 seconds, with his Rage bar depleting as an indication of remaining time. Rage cannot be generated while in this form. Afterwards, Gnar returns to Mini Gnar, retaining his {{sti|health|current percentage health}} and becoming too 20px tired to generate Rage for 15 seconds. Gnar gains different stat bonuses based on whether he is in Gnar|Mini or Gnar|Mega form. Both of Gnar's forms share their ability cooldowns. Innate - Rage Gene: Mini Gnar generates Rage while fighting. At maximum Rage, his next ability will be {{cis|Mega Gnar}} as he transforms, losing Mini Gnar's passive effects in exchange for increased stats and new abilities. Mega Gnar form lasts for some time before reverting to Mini Gnar, afterwards he cannot generate Rage for some time.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GnarQ",
+      "name": "Boomerang Throw",
+      "description": "Active: Gnar throws a boomerang in a line in the target direction that deals physical damage to enemies in its path and slows them for 2 seconds. After reaching its maximum range or hitting an enemy, the boomerang flies back toward Gnar based on his current movement, dealing 50% damage to subsequent targets. Catching the boomerang while it is returning back refunds 40% of the ability's {{sti|total cooldown}}. Enemies can be hit only once per pass. Active: Mini Gnar throws a boomerang in the target direction that deals physical damage and slows enemies hit. At maximum range or hitting an enemy, the boomerang flies back toward Gnar based on his current movement, dealing reduced damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            5.0,
+            45.0,
+            85.0,
+            125.0,
+            165.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.35
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GnarW",
+      "name": "Hyper",
+      "description": "Passive: Gnar's basic attacks on-hit and ability hits apply a stack of Hyper to enemies for 3.5 seconds, refreshing on subsequent applications and stacking up to 3 times. The third stack against a target consumes them all to deal bonus magic damage, capped at 300 against monsters, and grant Gnar {{pp|type = 20px|border GNAR!'s rank|key=%|20 to 80 for 4|0 to 3|formula = 20% + 20% per GNAR!'s rank|color=ms}} {{sti|ms|bonus movement speed}} that decays over 3 seconds. Gnar gains Hyper's {{sti|ms|bonus movement speed}} when he leaves Mega form. Passive: Mini Gnar's basic attacks on-hit and damaging abilities apply stacks. The third stack deals bonus magic damage based on the target's maximum health, and grants a burst of {{sti|ms|movement speed}} to Gnar.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GnarE",
+      "name": "Hop",
+      "description": "Active: Gnar leaps to the target location, then gains {{sti|bonus attack speed}} for 6 seconds. If Gnar lands on a unit he will bounce 500 units further in the same direction. Landing on an enemy deals them physical damage and slows them by 80% for 0.5 seconds. If Hop is used to transform, it will not grant {{sti|as|bonus attack speed}}. Instead, after bouncing Gnar will send out a shockwave as per Gnar where he lands. Active: Mini Gnar leaps to the target location and bounces off of any unit he lands on, leaping forth again without a bounce. He also gains {{sti|as|bonus attack speed}} for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        22000,
+        19500,
+        17000,
+        14500,
+        12000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50.0,
+            85.0,
+            120.0,
+            155.0,
+            190.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GnarR",
+      "name": "GNAR!",
+      "description": "Mini Gnar - Passive: {{ais|Hyper|Gnar}} {{sti|ms|bonus movement speed}} is increased. {{ci|Mega Gnar - Active:}} Gnar thrusts in the target direction, knocking away nearby enemies up to 590 units in that direction, though not through terrain, and afterwards dealing them physical damage, as well as slowing them by 45% after a 0.4-second delay for a duration. Enemies that collide with terrain take {{ccs|50% increased damage|physical}} immediately and are stunned instantly instead of slowed after a delay. Passive: {{ais|Hyper|Gnar}} {{sti|ms|bonus movement speed}} is increased.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        90000,
+        75000,
+        60000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W is passive-only at this level",
+      "W cooldown missing/zero in Wiki template; fallback 5s",
+      "W passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Gnar/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Gnar/Boomerang Throw",
+          "revid": 4095257,
+          "timestamp": "2026-11-17T22:54:33Z"
+        },
+        "W": {
+          "title": "Template:Data Gnar/Hyper",
+          "revid": 3932657,
+          "timestamp": "2025-07-19T03:27:36Z"
+        },
+        "E": {
+          "title": "Template:Data Gnar/Hop",
+          "revid": 4007742,
+          "timestamp": "2026-04-12T13:49:00Z"
+        },
+        "R": {
+          "title": "Template:Data Gnar/GNAR!",
+          "revid": 3936277,
+          "timestamp": "2025-07-24T12:00:35Z"
+        },
+        "P": {
+          "title": "Template:Data Gnar/Rage Gene",
+          "revid": 4062252,
+          "timestamp": "2026-09-13T11:26:02Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

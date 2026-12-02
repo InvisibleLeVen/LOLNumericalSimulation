@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Hecarim/Warpath",
+  "title": "Template:Data Hecarim/Warpath",
+  "revid": 3985372,
+  "timestamp": "2026-01-19T22:34:25Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Warpath|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Hecarim\n|skill        = I\n|icon         = Warpath.png\n|blurb        = {{sbc|Innate:}} {{ci|Hecarim}} gains {{sti|{{as|'''bonus''' attack damage}}}} equal to a portion of his {{sti|{{as|'''bonus''' movement speed}}}}.\n|description  = {{sbc|Innate:}} '''Hecarim''' gains {{sti|{{as|'''bonus''' attack damage}}}} equal to {{as|{{pp|key=%|12 to 24 for 7|1;3 to 18|formula=12%+2% every 3 levels starting from level 3 and capped at level 18}} of his {{sti|'''bonus''' movement speed}}}}.\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* ''Warpath's'' '''bonus''' attack damage will adjust itself to any temporary movement speed {{tip|buffs}} and {{tip|debuffs}} '''Hecarim''' is affected by.\n** Since this only affects '''bonus''' values '''Hecarim''' will not dip below his regular attack damage if he is {{tip|slow|slowed}} below his '''base''' movement speed.\n* The amount of movement speed scaling to '''bonus''' attack damage is refreshed every {{fd|0.25}} seconds.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Hecarim%2FWarpath&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

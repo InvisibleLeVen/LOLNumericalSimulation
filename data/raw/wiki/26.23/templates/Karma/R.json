@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Karma/Mantra",
+  "title": "Template:Data Karma/Mantra",
+  "revid": 4005102,
+  "timestamp": "2026-04-03T21:44:38Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Mantra|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Karma\n|skill        = R\n|icon         = Mantra.png\n|blurb        = {{sbc|Active:}} {{ci|Karma}} empowers her next ability within a period to apply an additional effect.\n|blurb4      = '''Karma''' begins the game with one rank in ''Mantra''. Her empowered abilities scale based on ''Mantra's'' rank.\n|description  = {{sbc|Active:}} '''Karma''' empowers her next basic ability within 8 seconds for an additional effect.\n|description2 = '''Karma''' begins the game with one rank in ''Mantra''. Her empowered abilities scale based on ''Mantra's'' rank.<br/><br/>''Mantra can be used while affected by {{tip|cast-inhibiting crowd control}}.''\n|cast time = none\n|cooldown     = {{ap|40 to 34 4}}\n|cdstart      = on-cast\n|targeting    = Auto\n|affects      = Self\n|notes        = \n|flavorsound = {{sm2|Karma_Original_R_1.ogg}} ''\"Sae Eleisa Tera Vi.\"''\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Karma%2FMantra&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

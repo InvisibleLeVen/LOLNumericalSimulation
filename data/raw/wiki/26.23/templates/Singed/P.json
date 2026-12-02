@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Singed/Noxious Slipstream",
+  "title": "Template:Data Singed/Noxious Slipstream",
+  "revid": 3985843,
+  "timestamp": "2026-01-21T20:18:22Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Noxious Slipstream|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Singed\n|skill        = I\n|icon         = false\n|icon2        = Noxious Slipstream.png\n|blurb        = {{sbc|Innate:}} Whenever {{ci|Singed}} moves near a {{tip|champion}}, he gains {{sti|ms|{{as|'''bonus''' movement speed}}}} for a short time, which refreshes on subsequent passes and {{tip|stacks}} up to a cap.\n|blurb2       = This effect cannot occur on the same target more than once every few seconds.\n|description  = {{sbc|Innate:}} Whenever '''Singed''' moves near a {{tip|champion}}, he gains a {{tip|stack}} of ''Noxious Slipstream'' for 2 seconds, refreshing on subsequent passes and stacking up to 25 times.\n|description2 = {{sbc|Noxious Slipstream:}} For each stack, '''Singed''' gains {{sti|ms|{{as|25% '''bonus''' movement speed}}}}, up to a maximum of {{as|625%|ms}}.\n|description3 = This effect cannot occur on the same target more than once every few seconds.\n|effect radius= {{tip|er|icononly=true}} {{tt|225|Center-to-edge}}\n|ontargetcdstatic= 8\n|targeting    = Passive\n|affects      = Self\n|notes        = \n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Singed%2FNoxious+Slipstream&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

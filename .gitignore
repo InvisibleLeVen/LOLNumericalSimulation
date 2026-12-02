@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Local virtualenvs
+.venv/
+venv/
+
+# Generated run artifacts
+results/logs/
+results/results.sqlite
+results/*.jsonl
+results/matchups_progress.txt
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Large generated result artifacts (regenerate with the CLI)
+results/*_all.json
+results/*_report.html

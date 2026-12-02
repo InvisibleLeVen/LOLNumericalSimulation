@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "standstill_top_1v1",
+  "description": "Both champions stand still at the same level, at full health and resource, always in auto-attack range. Every cast is assumed to hit. No items, runes, summoner spells, minions, towers, movement or random crits.",
+  "rules": {
+    "level": 6,
+    "max_duration_ms": 60000,
+    "both_full_health": true,
+    "both_full_resource": true,
+    "auto_attack": true,
+    "always_in_range": true,
+    "all_abilities_hit": true,
+    "include_health_regen": true,
+    "melee_ranged_precombat": true,
+    "precombat_autos": 3,
+    "precombat_gapcloser_autos": 1,
+    "precombat_ability": true,
+    "level_19_20_mode": "role_quest_extrapolated",
+    "tie_rule": "higher_remaining_hp_fraction_then_draw",
+    "excluded_systems": [
+      "items",
+      "runes",
+      "summoner_spells",
+      "minions",
+      "turrets",
+      "movement_and_positioning",
+      "random_crit_and_dodge_rolls"
+    ]
+  },
+  "notes": [
+    "This scenario measures kit and stat strength in isolation.",
+    "It is not a ranked win rate and does not model real laning, wave management, spacing or ganks.",
+    "Levels 19-20 reuse the nonlinear level-18 growth curve until patch-specific role-quest data is available."
+  ]
+}

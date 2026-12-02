@@ -1,0 +1,361 @@
+{
+  "patch": "26.23",
+  "champion_id": "Ambessa",
+  "display_name": "Ambessa",
+  "title": "Matriarch of War",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630.0,
+      "growth": 110.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 200.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 4.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "energy",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 50.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: During the lockout of Ambessa's abilities, inputting an attack or movement command causes her to dash to or towards the target or location, respectively, after the lockout ends. This dash cannot pass through terrain. Ambessa cannot dash while immobilized or grounded. Innate: Whenever Ambessa casts an ability, she generates a stack of Medarda Maxim after the ability's respective lockout for 4 seconds, refreshing with subsequent casts and stacking up to 3 times. Basic attacks consume one stack each to become empowered. Medarda Maxim: Ambessa's next basic attack on-attack is empowered to have an uncancellable windup, gain {{sti|75 bonus range}} and {{sti|50% bonus attack speed}}, deal {{pplevel|5 to 25|physical damage}} (+ 20% bonus AD) bonus physical damage, which applies {{sti|life steal}}, and restore {{sti|energy|{{pp|40 to 70|1;7;13 energy}}}}. Innate: During any of {{cis|Ambessa}} ability lockouts, the player may right-click to select a location or target to dash toward after the lockout ends. An indicator appears on the ground denoting the direction and destination location. Innate: Casting an ability generates a stack of Medarda Maxim for a few seconds, up to 3 stacks. Basic attacks consume one stack to become empowered.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "AmbessaQ",
+      "name": "Cunning Sweep",
+      "description": "Active: Ambessa enters a 0.225-second lockout, at the end of which she slashes with her twin drakehounds in a cone in the target direction, dealing physical damage to enemies hit. The damage is {{ccs|doubled|physical}} against enemies hit by the outer edge. {{ais|Drakehound's Step|Ambessa}} dash may be buffered during the lockout or initiated within 0.275 seconds of the lockout ending, and Ambessa will perform the dash after her slash completes. If this hits at least one enemy, Ambessa can cast Ambessa within the next 4 seconds. Against monsters, Cunning Sweep deals 75 bonus physical damage and the damage based on their health ratio is capped at {{pplevel|100 to 300}}. Active: {{ci|Ambessa}} slashes with her twin drakehounds in the target direction, dealing physical damage to enemies hit. The damage is {{ccs|increased|physical}} against enemies hit by the outer edge.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        14000,
+        13000,
+        12000,
+        11000,
+        10000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            30.0,
+            40.0,
+            50.0,
+            60.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "AmbessaW",
+      "name": "Repudiation",
+      "description": "Active: Ambessa braces herself for up to 0.5 seconds, during which in the first 0.225 seconds she is unable to act. After Ambessa finishes bracing, she smashes the ground beneath her, dealing physical damage to nearby enemies. {{ais|Drakehound's Step|Ambessa}} dash may be buffered during the lockout or initiated within 0.25 seconds of the lockout ending. Additionally, Ambessa shields herself at the time of cast for {{pplevel|50 to 320}} (+ 150% bonus AD) for 1.5 seconds. If the shield mitigates any amount of damage taken from champions, large monsters, or turrets before Ambessa smashes the ground, Repudiation's damage is increased by 50%. Ambessa will smash the ground at the end of {{ais|Drakehound's Step|Ambessa}} dash if she would finish bracing during it, and otherwise always smashes the ground from wherever she is at the end of the bracing time. Active: {{ci|Ambessa}} briefly braces herself, then smashes the ground beneath her. If she performs {{ais|Drakehound's Step|Ambessa}} dash during Repudiation, she will smash the ground at her destination instead.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        18000,
+        17000,
+        16000,
+        15000,
+        14000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50.0,
+            75.0,
+            100.0,
+            125.0,
+            150.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "AmbessaE",
+      "name": "Lacerate",
+      "description": "Active: Ambessa enters a 0.225-second lockout and spins her twin drakehounds around her to deal physical damage to nearby enemies and slow them by 99% decaying over 1 second. {{ais|Drakehound's Step|Ambessa}} dash may be buffered during the lockout or initiated within 0.275 seconds of the lockout ending; in either case, she will spin a second time at the end of the dash to apply the same effects at no additional cost. Active: {{ci|Ambessa}} spins her twin drakehounds around her, dealing physical damage to enemies hit and slowing them briefly.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12000,
+        11000,
+        10000,
+        9000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "AmbessaR",
+      "name": "Public Execution",
+      "description": "Passive: Ambessa gains {{sti|armor penetration}} and heals herself for a percentage of the post-mitigation damage she deals to enemies with her active abilities. The healing effectiveness is reduced to 25% against minions and monsters. Active: Ambessa prepares a strike in a line in the target direction, then blinks behind the farthest enemy champion within the area and seizes them. If she successfully seizes the target, Ambessa attaches them to herself and suppresses them for 0.75 seconds. While the target is suppressed, they are revealed and Ambessa picks them up off the ground before crashing them back down, afterwards dealing physical damage and stunning them for 0.4 seconds. Ambessa is displacement immune and unable to act during the cast time and while the target is suppressed. {{ais|Drakehound's Step|Ambessa}} dash may be buffered during the cast time or lockout, as well as initiated within 0.275 seconds of the lockout ending. Passive: {{ci|Ambessa}} gains {{sti|armor penetration|armor penetration}} and heals for a percentage of the damage dealt by her active abilities.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 700,
+      "cooldown_ms": [
+        130000,
+        122500,
+        115000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            150.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 400
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "W",
+      "E",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Ambessa/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Ambessa/Cunning Sweep",
+          "revid": 4077875,
+          "timestamp": "2026-10-06T14:46:36Z"
+        },
+        "W": {
+          "title": "Template:Data Ambessa/Repudiation",
+          "revid": 4085581,
+          "timestamp": "2026-10-15T15:27:13Z"
+        },
+        "E": {
+          "title": "Template:Data Ambessa/Lacerate",
+          "revid": 4077910,
+          "timestamp": "2026-10-06T15:09:13Z"
+        },
+        "R": {
+          "title": "Template:Data Ambessa/Public Execution",
+          "revid": 4077930,
+          "timestamp": "2026-10-06T15:21:06Z"
+        },
+        "P": {
+          "title": "Template:Data Ambessa/Drakehound's Step",
+          "revid": 4078254,
+          "timestamp": "2026-10-06T20:43:13Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

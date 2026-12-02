@@ -1,0 +1,370 @@
+{
+  "patch": "26.23",
+  "champion_id": "Sion",
+  "display_name": "Sion",
+  "title": "The Undead Juggernaut",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 655.0,
+      "growth": 95.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 400.0,
+      "growth": 52.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.679,
+    "attack_speed_growth_pct": 1.3,
+    "attack_speed_ratio": 0.67900002002716
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Upon taking fatal damage, Sion enters stasis for 1.5 seconds to reanimate into a frenzy, restoring 100% of his maximum health but losing {{pp|2 + (19-2)/17*(x-1) for 20 health}} every {{rutngt|0.25}}, increasing by{{ft|70% of the base value|{{pp|2*0.7 + (19*0.7-2*0.7)/17*(x-1) for 20|health}}}}per subsequent tick. Sion's {{sti|health regeneration}} and any healing (except {{sti|life steal}} and omnivamp) he receives during this time is 0% effective. Sion can only move and use his basic attacks and item actives, and empowers himself with the following effects: * {{sti|attack speed|1.75 attack speed}} minimum and maximum * {{sti|life steal|100% life steal}} * Basic attacks deal bonus physical damage on-hit equal to 10% of the target's maximum health, capped at 75 against non-champions * Ghosting * One cast of Sion, which replaces all of his abilities Sion's damage to structures is reduced to 40% under the effects of Glory in Death. Innate: Upon dying, {{ci|Sion}} reanimates into a frenzy where he is restored to max health that rapidly decays, and <u>reduces</u> incoming healing. Sion can cast Death Surge, move and basic attack. His attacks become very rapid, gain {{sti|life steal}}, and deal bonus physical damage based on the target's maximum health.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SionQ",
+      "name": "Decimating Smash",
+      "description": "Active: Sion prepares a strike in the target direction, charging for up to 2 seconds to increase Decimating Smash's {{sti|range}} over an area, knock up duration, stun duration, and damage every 0.25 seconds, which has up to a maximum bonus for the base damage and up to a 200% bonus for the scaling damage. Decimating Smash can be recast within the duration, and does so automatically afterwards. If the charge is interrupted, Decimating Smash is placed on a {{sti|cd|2-second}} cooldown. Recast: Sion flails his axe in the direction he targeted at the time of cast, dealing physical damage to enemies hit and slowing them by 50% for 0.25 seconds. Decimating Smash deals 165% damage against monsters and 60% damage against minions. Active: {{ci|Sion}} charges for a short time, increasing the {{sti|range}} of his strike over an area. After a brief moment, it becomes empowered with a new effect. Decimating Smash can be recast within the duration, and automatically does so afterwards.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            45.0,
+            60.0,
+            75.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.4
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SionW",
+      "name": "Soul Furnace",
+      "description": "Passive: Sion gains {{sti|health|4 bonus health}} whenever he kills an enemy, increased to 15|health for large enemies and takedowns against enemy champions. Active: Sion grants himself a shield that lasts for up to 6 seconds. Soul Furnace can be recast after 3 seconds while the shield holds, and does so automatically at the end of the duration. Recast: Sion consumes the shield to deal magic damage to nearby enemies, capped at 400 against minions and monsters. Passive: {{ci|Sion}} gains {{sti|health|bonus health}} whenever he kills an enemy, increased against large enemies and champion takedowns.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        15000,
+        14000,
+        13000,
+        12000,
+        11000
+      ],
+      "cost": [
+        75.0,
+        80.0,
+        85.0,
+        90.0,
+        95.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            65.0,
+            90.0,
+            115.0,
+            140.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.4
+            },
+            {
+              "stat": "target_max_health",
+              "ratio": 0.14
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SionE",
+      "name": "Roar of the Slayer",
+      "description": "Active: Sion bellows a shockwave in the target direction that deals magic damage to the first enemy hit, slows them for 2.5 seconds and inflicts them with {{sti|armor penetration|25% armor reduction}} for 4 seconds. If the target is a minion or non-epic monster, they are also stunned for 0.75 seconds and knocked back for up to 1350 units further, though not through terrain, applying Roar of the Slayer's effects to enemies they pass through as well as briefly granting sight of the area around their trajectory. Active: {{ci|Sion}} bellows a shockwave in the target direction that deals magic damage and shortly slows the first enemy hit, {{sti|armor penetration|reducing their armor}} for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            65.0,
+            100.0,
+            135.0,
+            170.0,
+            205.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SionR",
+      "name": "Unstoppable Onslaught",
+      "description": "Active: Sion becomes immune to crowd control and ghosted and, after a brief delay, charges forward in the direction of the cursor for up to 8 seconds, during which he is able to steer at a slow turn rate while automatically navigating his movement. Unstoppable Onslaught can be recast after Estimated seconds during the channel. The charge ramps up Sion's Post movement speed caps at the time of cast by 40 movement speed every 0.1 seconds, up to 950 total movement speed. At the end of the charge's duration, Sion leaps forward 300 units, landing after 0.55 seconds and slamming the ground beneath him. Sion will stop upon colliding with an enemy champion or terrain during the charge, ending Unstoppable Onslaught with a slam. Crashing into terrain stuns Sion for 0.5 seconds. Active: {{ci|Sion}} becomes Cc-immune and ghosted, and charges forward for a period, gradually gaining bonus movement speed. Sion's charge may end upon colliding with an enemy, causing him to slam the ground around him to deal physical damage to enemies hit based on charge time.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        140000,
+        120000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            150.0,
+            225.0,
+            300.0,
+            375.0,
+            450.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.4
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Sion/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Sion/Decimating Smash",
+          "revid": 4095481,
+          "timestamp": "2026-11-18T14:28:03Z"
+        },
+        "W": {
+          "title": "Template:Data Sion/Soul Furnace",
+          "revid": 4034710,
+          "timestamp": "2026-06-23T21:23:55Z"
+        },
+        "E": {
+          "title": "Template:Data Sion/Roar of the Slayer",
+          "revid": 4008040,
+          "timestamp": "2026-04-13T04:29:14Z"
+        },
+        "R": {
+          "title": "Template:Data Sion/Unstoppable Onslaught",
+          "revid": 4088520,
+          "timestamp": "2026-10-21T17:29:54Z"
+        },
+        "P": {
+          "title": "Template:Data Sion/Glory in Death",
+          "revid": 4058210,
+          "timestamp": "2026-09-02T08:02:28Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

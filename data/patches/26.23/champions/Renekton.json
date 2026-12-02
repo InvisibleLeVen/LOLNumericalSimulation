@@ -1,0 +1,371 @@
+{
+  "patch": "26.23",
+  "champion_id": "Renekton",
+  "display_name": "Renekton",
+  "title": "The Butcher of the Sands",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 660.0,
+      "growth": 111.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 69.0,
+      "growth": 4.15,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.665,
+    "attack_speed_growth_pct": 2.75,
+    "attack_speed_ratio": 0.665000021457672
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Renekton's basic attacks generate 5 Fury on-hit. After 12 seconds of being out of combat and not basic attacking, he loses 1 Fury every 0.25 seconds. Entering combat or using an attack will stop the Fury loss and refresh the timer. Additionally, while Renekton is active, the timer is continuously refreshed. While Renekton has at least 50 Fury, his next basic ability, excluding Renekton|Slice, consumes 50 Fury to become empowered with an additional effect. Empowered abilities do not generate Fury. Renekton generates 50% bonus Fury from all sources while below 50% of his maximum health. Innate: {{cis|Renekton}} basic attacks on-hit and ability hits generate Fury, which continually expires after a period without fighting. He generates bonus Fury while below half health. While Renekton has at least 50% Fury, his next basic ability consumes 50% Fury to become empowered with an additional effect.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RenektonQ",
+      "name": "Cull the Meek",
+      "description": "Active: Renekton cleaves around himself, dealing physical damage to nearby enemies and healing himself for each enemy hit, up to a cap. Against champions, the healing is increased. Renekton generates 2.5 Fury for each non-champion hit and 10 Fury for each champion hit, up to 30|Fury total per cast. Active: {{ci|Renekton}} cleaves around himself, dealing physical damage to nearby enemies. He also generates Fury and heals for each enemy hit, increased against champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        7000,
+        7000,
+        7000,
+        7000,
+        7000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            50.0,
+            75.0,
+            100.0,
+            125.0,
+            150.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RenektonW",
+      "name": "Ruthless Predator",
+      "description": "Active: Renekton empowers his next basic attack within 7 seconds to have a {{fd-second cast time|(Estimated)}}, have {{sti|range|175 range}} and strike the target twice, dealing modified physical damage and stunning them for 0.75 seconds. Each strike applies on-hit effects and generates Fury. Hitting an enemy champion generates 10 bonus Fury. Ruthless Predator's first strike can critically strike for {{critical damage|{{ccd|Renekton|crit_base|100|base=100}}|critical damage}} AD bonus physical damage. Renekton Bonus: Renekton instead strikes 3 times, completely destroying damage-mitigating shields on the target upon the first strike if they are not a monster, as well as increasing the stun duration to 1.5 seconds. Active: {{cis|Renekton}} next basic attack within a few seconds will strike twice, dealing modified physical damage and briefly stunning the target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        14000,
+        12000,
+        10000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 7000,
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            40.0,
+            70.0,
+            100.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.5
+            }
+          ],
+          "charges": 1
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 750
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RenektonE",
+      "name": "Slice and Dice",
+      "description": "Active - Slice: Renekton dashes a fixed distance in the target direction, dealing physical damage to enemies he passes through. If Renekton hits an enemy, he can recast Slice and Dice within the next 4 seconds. Recast - Dice: Renekton repeats the first cast's effects. Active - Slice: {{ci|Renekton}} dashes in the target direction, dealing physical damage to enemies he passes through.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            70.0,
+            100.0,
+            130.0,
+            160.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RenektonR",
+      "name": "Dominus",
+      "description": "Active: Renekton empowers himself for 15 seconds, gaining {{sti|health|bonus health}}, 20% increased size, {{sti|range|25 bonus attack range}}, and 20 Fury, as well as increasing {{ais|Cull the Meek|Renekton}} effect radius. During this time, he deals magic damage every 0.5 seconds to nearby enemies and generates 5 Fury per second, up to a maximum of 75 Fury. Active: {{ci|Renekton}} empowers himself for some time, gaining Fury, {{sti|health|bonus health}}, bonus size, {{sti|range|bonus attack range}}, and increased area on Renekton.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            30.0,
+            52.5,
+            75.0,
+            97.5,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.05
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.05
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Renekton/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Renekton/Cull the Meek",
+          "revid": 4008014,
+          "timestamp": "2026-04-13T03:35:33Z"
+        },
+        "W": {
+          "title": "Template:Data Renekton/Ruthless Predator",
+          "revid": 4065616,
+          "timestamp": "2026-09-23T19:37:45Z"
+        },
+        "E": {
+          "title": "Template:Data Renekton/Slice and Dice",
+          "revid": 3943397,
+          "timestamp": "2025-08-08T18:04:56Z"
+        },
+        "R": {
+          "title": "Template:Data Renekton/Dominus",
+          "revid": 3963895,
+          "timestamp": "2025-11-07T10:15:32Z"
+        },
+        "P": {
+          "title": "Template:Data Renekton/Reign of Anger",
+          "revid": 3961774,
+          "timestamp": "2025-10-29T04:36:45Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

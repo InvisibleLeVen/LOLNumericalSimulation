@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Gangplank/Remove Scurvy",
+  "title": "Template:Data Gangplank/Remove Scurvy",
+  "revid": 4085490,
+  "timestamp": "2026-10-15T08:23:24Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Remove Scurvy|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Gangplank\n|skill        = W\n|icon         = Remove Scurvy.png\n|blurb        = {{sbc|Active:}} {{ci|Gangplank}} eats citrus to {{tip|cleanse}} {{tip|crowd control}} effects and {{tip|heal}} based on {{as|his '''missing''' health}}.\n|description  = {{sbc|Active:}} '''Gangplank''' consumes a large quantity of citrus fruit, {{tip|cleanse|cleansing}} himself from all {{tip|crowd control}} and {{tip|heal|healing}} himself.\n|leveling     = {{st|Heal|{{ap|45 to 145}} {{as|(+ 90% AP)}} {{as|(+ 13% '''missing''' health)}}}}\n|cooldown     = {{ap|22 to 14}}\n|cost         = {{ap|60 to 100}}\n|cast time    = {{fd|0.25}}\n|costtype     = Mana\n|targeting    = Auto\n|affects      = Self\n|damagetype   = \n|spellshield  = \n|spelleffects = \n|projectile   = \n|grounded     = \n|knockdown    = \n|notes        = \n* ''Remove Scurvy'' does not remove [[debuff]]s other than {{tip|crowd control}}, even if both occur from the same effect. For example, ''Remove Scurvy'' will dispel the {{tip|slow}} from {{si|Exhaust}}, but not its [[damage modifier|damage reduction]].\n* ''Remove Scurvy'' can remove the underlying {{tip|stun}} from {{tip|airborne}}, but a {{tip|blink}} or {{tip|dash}} ability is required to override the displacement.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Gangplank%2FRemove+Scurvy&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

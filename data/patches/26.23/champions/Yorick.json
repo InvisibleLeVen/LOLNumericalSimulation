@@ -1,0 +1,302 @@
+{
+  "patch": "26.23",
+  "champion_id": "Yorick",
+  "display_name": "Yorick",
+  "title": "Shepherd of Souls",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 114.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 300.0,
+      "growth": 60.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.0,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Final Service: Whenever Yorick uses Yorick to score the killing blow on any enemy or damage an enemy champion or large monster, he raises a grave at their location. Additionally, a grave is passively raised for every {{pp|8th;7th;6th;5th;4th;3rd;2nd|1;3;5;7;9;11;13}} enemy that dies otherwise near him. Up to 4 graves can exist at once, lasting until Yorick exits the general area or dies, with the furthest one always being replaced by the newest upon raising one over the limit. Yorick can use Yorick and {{ais|Mourning Mist|Yorick}} mark to raise 1 Mist Walker|mist from each grave after a 1-second delay, consuming the graves in the process. Innate - The Cursed Horde: Up to 4 Mist Walkers|mist can be active at once near Yorick or near {{ui|Maiden of the Mist|The Maiden|nolink=true}}, with the nearest one always being replaced by the newest upon raising one over the limit. See Pets for more details about Mist Walkers|mist. Innate- Final Service: Enemies that die near {{ci|Yorick}} will leave a grave, as well as those he kills or damages with Yorick. Yorick can use Yorick and Yorick to turn all graves into Mist Walkers|mist that assist him in combat. Innate - The Cursed Horde: Mist Walkers|mist will autonomously advance a lane upon entering combat within. Yorick can have up to 4 Mist Walkers|mist.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "YorickQ",
+      "name": "Last Rites",
+      "description": "Active: Yorick empowers his next basic attack within 5 seconds to have an uncancellable windup, gain {{sti|range|50 bonus range}}, deal bonus physical damage, and heal him. The heal is reduced by 50% against non-champions. While there are at least 3 graves nearby and Last Rites is active or on {{sti|cooldown}}, Yorick can cast Yorick. Last Rites resets Yorick's basic attack timer. Active: {{cis|Yorick}} next basic attack within a few seconds will gain {{sti|range|bonus range}}, deal bonus physical damage, and heal him based on his missing health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        5500,
+        5000,
+        4500,
+        4000
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 5000,
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            50.0,
+            70.0,
+            90.0,
+            110.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.5
+            }
+          ],
+          "charges": 1
+        },
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": 8.0,
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "YorickW",
+      "name": "Dark Procession",
+      "description": "Active: Yorick summons a ring of spirits around the target location that arises after a 0.75-second delay, knocking aside enemies hit by the walls over 0.25 seconds, though not through terrain. Within 210-units, they are pulled inside; otherwise they are pushed away. The ring remains for 4 seconds as impassible terrain against enemies, granting sight inside the ring. Dark Procession can only be targeted by enemy champion basic attacks and turrets. The wall takes 1 damage per attack from champions and is destroyed instantly from turret attacks. Active: {{ci|Yorick}} summons a destructible ring of spirits at the target location that knocks aside enemies hit. It remains as terrain against enemies for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        20000,
+        18000,
+        16000,
+        14000,
+        12000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "stun"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "YorickE",
+      "name": "Mourning Mist",
+      "description": "Active: Yorick hurls a globule of Black Mist that splashes across an area at the target location, dealing magic damage to enemies hit, down to a minimum threshold against minions, and capped against monsters. Enemy champions and monsters hit are slowed by 30% for 1.5 seconds and marked as Cursed for 4 seconds. Cursed: The target is revealed and inflicted with {{sti|armor penetration|armor reduction}}, and continually raises a Mist Walker|mist from each nearby grave, up to a maximum of 4. Yorick, Mist Walkers|mist and the {{ui|Maiden of the Mist|The Maiden|nolink=true}} gain {{sti|ms|bonus movement speed}} while facing nearby Cursed enemies. Mist Walkers|mist will leap to nearby Cursed enemy champions and large monsters once, attacking them upon arrival. Active: {{ci|Yorick}} hurls a globule of Black Mist that splashes at the target location dealing magic damage to enemies. Enemy champions and monsters hit are also shortly slowed, and marked Cursed for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "YorickR",
+      "name": "Eulogy of the Isles",
+      "description": "Active: Yorick summons the {{ui|Maiden of the Mist|nolink=true}} over {{fd seconds|From the start of the cast time; summons become alive 1 second after cast.}}, along with a number of Mist Walkers|mist surrounding her at the target location, which remain on the battlefield until she or Yorick dies. Eulogy of the Isles can be recast once while the Maiden is alive after 10 seconds of the activation. Recast: Yorick sets the Maiden free, allowing her to push the nearest lane until she dies. See Pets for more details about The {{ui|Maiden of the Mist|nolink=true}}. Active: {{ci|Yorick}} summons the {{ui|Maiden of the Mist|nolink=true}} and a few Mist Walkers|mist at the target location. The Maiden will automatically raise Mist Walkers|mist from dead enemies, and mark her attack target with Touch of the Maiden.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        160000,
+        145000,
+        130000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "E damage values could not be parsed (variables/multi-part); manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Yorick/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Yorick/Last Rites",
+          "revid": 4001491,
+          "timestamp": "2026-03-20T23:10:28Z"
+        },
+        "W": {
+          "title": "Template:Data Yorick/Dark Procession",
+          "revid": 4096908,
+          "timestamp": "2026-11-24T15:45:01Z"
+        },
+        "E": {
+          "title": "Template:Data Yorick/Mourning Mist",
+          "revid": 4046036,
+          "timestamp": "2026-07-27T08:12:29Z"
+        },
+        "R": {
+          "title": "Template:Data Yorick/Eulogy of the Isles",
+          "revid": 3972823,
+          "timestamp": "2025-12-07T12:55:27Z"
+        },
+        "P": {
+          "title": "Template:Data Yorick/Shepherd of Souls",
+          "revid": 4008645,
+          "timestamp": "2026-04-15T00:40:10Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

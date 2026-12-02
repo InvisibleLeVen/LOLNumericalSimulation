@@ -1,0 +1,369 @@
+{
+  "patch": "26.23",
+  "champion_id": "Gragas",
+  "display_name": "Gragas",
+  "title": "The Rabble Rouser",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 640.0,
+      "growth": 115.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 400.0,
+      "growth": 47.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 38.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.675,
+    "attack_speed_growth_pct": 2.05,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Periodically, after casting an ability, Gragas heals himself for {{sti|health|5.5% of his maximum health}}. Innate: Every few seconds, {{ci|Gragas}} will heal a portion of his maximum health upon casting an ability.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GragasQ",
+      "name": "Barrel Roll",
+      "description": "Active: Gragas rolls a cask to the target location, remaining there for 4 seconds and granting sight of the area. Upon arrival, the cask starts to ferment over the first 2 seconds of its duration to increase its {{ccs|damage|magic}} and the effectiveness of its slow, up to a maximum of 150% of their initial values. Barrel Roll can be recast at any time within its duration after the cask has fully travelled, and does so automatically after its duration ends. Recast: Gragas detonates the cask, dealing magic damage to nearby enemies, reduced by 30% against minions, and slowing them for 2 seconds. Active: {{ci|Gragas}} rolls a cask to the target location that lingers for a short time before exploding. Barrel Roll can be recast within the duration once it fully travels.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        80.0,
+        80.0,
+        80.0,
+        80.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            120.0,
+            160.0,
+            200.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GragasW",
+      "name": "Drunken Rage",
+      "description": "Active: Gragas channels for 0.75 seconds, drinking out of his brew, and gains damage reduction for 2.5 seconds. Upon completing the channel, Gragas empowers his next basic attack within 5 seconds to have an uncancellable windup, gain {{sti|range|50 bonus range}} and deal bonus magic damage to the target and nearby enemies, reduced to 50% against structures. The damage based on the target's health ratio is capped at 300 against monsters. Active: {{ci|Gragas}} channels, then gains damage reduction.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 750,
+          "damage_type": "magic",
+          "amount": [
+            10.0,
+            14.0,
+            18.0,
+            22.0,
+            26.0
+          ],
+          "scaling": [],
+          "charges": 1
+        },
+        {
+          "type": "status",
+          "target": "self",
+          "status": "damage_reduction_pct",
+          "duration_ms": 750,
+          "params": {
+            "pct": [
+              10.0,
+              14.0,
+              18.0,
+              22.0,
+              26.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GragasE",
+      "name": "Body Slam",
+      "description": "Active: Gragas charges in the target direction and stops upon colliding with an enemy, dealing magic damage to all nearby enemies, knocking them back, though not through terrain, and stunning them for 1 second. Body Slam's {{sti|current cooldown}} is reduced by 40% if Gragas hits an enemy. Gragas and Gragas can be cast during the dash. Passive: {{ci|Gragas}} charges in the target direction, stopping upon the first enemy hit, which deals magic damage to nearby enemies, knocks them back, and stuns them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        14000,
+        13500,
+        13000,
+        12500,
+        12000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            125.0,
+            170.0,
+            215.0,
+            260.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GragasR",
+      "name": "Explosive Cask",
+      "description": "Active: Gragas hurls a cask that travels to the target location over 0.5 seconds, exploding on impact to deal magic damage to all enemies within the area and knock them back 900 units, though not through terrain, from the epicenter of the explosion, as well as granting sight of the area for 1 second. Active: {{ci|Gragas}} hurls a cask to the target location that explodes upon impact, dealing magic damage to nearby enemies and knocking them back.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        100000,
+        92500,
+        85000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Gragas/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Gragas/Barrel Roll",
+          "revid": 3907002,
+          "timestamp": "2025-06-06T16:30:40Z"
+        },
+        "W": {
+          "title": "Template:Data Gragas/Drunken Rage",
+          "revid": 4013236,
+          "timestamp": "2026-04-28T21:20:57Z"
+        },
+        "E": {
+          "title": "Template:Data Gragas/Body Slam",
+          "revid": 4007602,
+          "timestamp": "2026-04-12T07:10:39Z"
+        },
+        "R": {
+          "title": "Template:Data Gragas/Explosive Cask",
+          "revid": 3906845,
+          "timestamp": "2025-06-06T06:14:37Z"
+        },
+        "P": {
+          "title": "Template:Data Gragas/Happy Hour",
+          "revid": 3985369,
+          "timestamp": "2026-01-19T21:44:51Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

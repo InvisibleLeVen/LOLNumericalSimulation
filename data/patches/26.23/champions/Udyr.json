@@ -1,0 +1,291 @@
+{
+  "patch": "26.23",
+  "champion_id": "Udyr",
+  "display_name": "Udyr",
+  "title": "The Spirit Walker",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 664.0,
+      "growth": 92.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 271.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 31.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.45,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.65,
+    "attack_speed_growth_pct": 3.0,
+    "attack_speed_ratio": 0.6499999761581421
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Awakened Spirit: Udyr has no ultimate ability and instead has 4 basic abilities that each incur a {{sti|cd|{{fd-second global cooldown|Affected by ability haste}}}} when cast. Each ability grants a Stance that empowers his basic attacks, and switching Stances will replace the empowered attacks of the previous Stance. Periodically, after Udyr enters a Stance, he can cast it again at no cost after 0.25 seconds and within the following 5 seconds to Awaken it, empowering the Stance with an additional effect and placing the effect on cooldown. If Udyr does not consume the Awaken cast within the duration and has not switched Stances, his current Stance's respective ability incurs a 0.25-second cooldown. Awakened Spirit is placed on full cooldown at the start of the game. Innate - Monk Training: After casting an ability, Udyr empowers his next two basic attacks on-hit within 4 seconds to gain {{sti|30% bonus attack speed}} and refund 5% of Awakened Spirit's total cooldown, though not if the remaining cooldown is less than 1 second. Innate - Awakened Spirit: {{ci|Udyr}} has no ultimate ability and instead he has 4 basic abilities that each incur a {{sti|cd|brief}} global cooldown. Each ability grants a Stance that empowers his next two basic attacks. Periodically, after Udyr enters a Stance, he can cast it again to Awaken it: empowering the Stance with an additional effect.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "UdyrQ",
+      "name": "Wilding Claw",
+      "description": "Active - Stance: Udyr enters Claw Stance, empowering his next two basic attacks to gain {{sti|range|50}} bonus range and deal bonus physical damage on-hit, capped at 15 (+ 100% bonus AD) (+ 50% AP) against monsters. Additionally, Udyr gains bonus attack speed and deals bonus physical damage on-hit for 4 seconds. Recast - Awaken: Udyr gains an additional {{pp|20 + (70-20)/17*(x-1) for 20|key=% bonus attack speed|attack speed}}. The empowered attacks deal an additional {{pp|2 + (4-2)/17*(x-1) for 20|key=% (+ 1.5% per 100 bonus AD) (+ 0.1% per 100 bonus health) of the target's maximum health}} {{ccs|bonus physical damage}} if used within 4 seconds. Udyr's next two basic attacks on-hit in any Stance within 4 seconds are each empowered to strike with lightning{{ft|6 times over 1 second,|every {{fd seconds|First strike is applied instantly, while the remaining 5 are applied every 0.2 seconds thereafter}} over 1 second,}}dealing {{ccs|bonus magic damage|magic}} equal to {{pp|1.5 + (3-1.5)/17*(x-1) for 20|key=%|health}} (+ 0.6% per 100 AP) of the target's maximum health per hit, chaining to up to 3 nearby visible enemies and being able to hit the same target multiple times, for a total of {{pp|1.5*6 + (3*6-1.5*6)/17*(x-1) for 20|key=%|health}} (+ {{ap|0.6*6% per 100 AP)}} of the target's maximum health. Each lightning strike deals a minimum of {{pp|40 + (160-40)/17*(x-1) for 20}} against minions and is capped at 15 (+ 100% bonus AD) (+ 50% AP) against monsters. Claw Stance: {{ci|Udyr}} first two basic attacks deal bonus physical damage equal to a portion of the target's maximum health. Additionally, he gains {{sti|attack speed}} and bonus on-hit physical damage for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "UdyrW",
+      "name": "Iron Mantle",
+      "description": "Active - Stance: Udyr enters Mantle Stance, empowering his next two basic attacks on-hit to gain {{sti|life steal}} and heal him for 1.2% of his maximum health (+ 8% AP). Additionally, Udyr grants himself a shield for 4 seconds. Recast - Awaken: Udyr increases the shield's strength, stacking with the remaining shield from the first cast, and heals every 0.25 seconds over the next 4 seconds, as well as causes the empowered attacks to instead gain doubled {{sti|life steal}} and heal him for {{ap|1.2*2% of his maximum health}} (+ {{ap|8*2% AP)}}. Mantle Stance: {{ci|Udyr}} gains a shield and his next two basic attacks gain {{sti|life steal}} and heal him.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "UdyrE",
+      "name": "Blazing Stampede",
+      "description": "Active - Stance: Udyr enters Stampede Stance, empowering his basic attacks to have an uncancellable windup and pounce on the target to stun them for 0.75 seconds. This cannot affect the same target more than once every few seconds. Additionally, Udyr becomes ghosted and gains {{sti|bonus movement speed}} for 4 seconds, which decays to 30% effectiveness over 1.5 seconds. Recast - Awaken: Udyr gains {{sti|range|75}} bonus attack range and an additional {{pp|30 + (40-30)/17*(x-1) for 20|key=%|ms}} (+ 10% per 100 bonus AD) bonus movement speed|ms. He also gains immunity to crowd control for 1.5 seconds. Stampede Stance: {{ci|Udyr}} gains ghosting and a burst of {{sti|movement speed}} that decays over a few seconds. His attacks in this stance briefly stun his target, but this cannot affect them more than once every few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 750
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "UdyrR",
+      "name": "Wingborne Storm",
+      "description": "Active - Stance: Udyr enters Storm Stance, empowering his next two basic attacks on-hit to deal {{pp|10 + (40-10)/17*(x-1) for 20|magic damage}} (+ 35% AP) magic damage to nearby enemies. Additionally, Udyr summons a blizzard around himself for 4 seconds that deals magic damage every 0.5 seconds to nearby enemies and slows them while they remain within. Minions take {{pp|50 to 80 for 4|1 to 16|key=%}} damage. Recast - Awaken: Udyr ends the blizzard if it is active and unleashes a glacial storm for 4 seconds that is able to move on its own, as well as causes the empowered attacks to instead deal their damage to enemies within that storm. The storm applies the same effects as the blizzard but deals {{ccs|bonus magic damage|magic}} equal to{{ft|{{pp|8/8 + (14/8-8/8)/17*(x-1) for 20|key=%|health}} (+ {{ap|3.5/8% per 100 AP)}} of the target's maximum health per tick|{{pp|8 + (14-8)/17*(x-1) for 20|key=%|health}} (+ 3.5% per 100 AP) of the target's maximum health over the duration}}and slows by an additional 5%. Against monsters, the damage based on the target's health ratio{{ft|has a per tick minimum threshold of {{pp|40/8 + (280/8-40/8)/17*(x-1) for 20}} and is capped at {{pp|80/8 + (400/8-80/8)/17*(x-1) for 20}}.|over the duration deals a minimum total of {{pp|40 + (280-40)/17*(x-1) for 20}} and maximum of {{pp|80 + (400-80)/17*(x-1) for 20}}.}} Storm Stance: {{ci|Udyr}} summons a blizzard around himself for a few seconds that continuously deals magic damage and slows enemies inside. His next two basic attacks each cause the blizzard to deal a burst of additional magic damage to enemies inside it.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.175
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q damage values could not be parsed (variables/multi-part); manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Udyr/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Udyr/Wilding Claw",
+          "revid": 4092828,
+          "timestamp": "2026-11-05T17:01:40Z"
+        },
+        "W": {
+          "title": "Template:Data Udyr/Iron Mantle",
+          "revid": 4092822,
+          "timestamp": "2026-11-05T14:58:27Z"
+        },
+        "E": {
+          "title": "Template:Data Udyr/Blazing Stampede",
+          "revid": 4052353,
+          "timestamp": "2026-08-17T17:19:39Z"
+        },
+        "R": {
+          "title": "Template:Data Udyr/Wingborne Storm",
+          "revid": 4093276,
+          "timestamp": "2026-11-09T23:23:11Z"
+        },
+        "P": {
+          "title": "Template:Data Udyr/Bridge Between",
+          "revid": 3983420,
+          "timestamp": "2026-01-12T02:24:27Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

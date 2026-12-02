@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Ryze/Rune Prison",
+  "title": "Template:Data Ryze/Rune Prison",
+  "revid": 4088356,
+  "timestamp": "2026-10-20T23:34:58Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Rune Prison|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Ryze\n|skill        = W\n|icon         = Rune Prison.png\n|blurb        = {{sbc|Active:}} {{ci|Ryze}} seizes the target enemy, dealing {{as|magic damage}} and briefly {{tip|slow|slowing}} them.\n|blurb4       = {{sbc|{{ai|Spell Flux|Ryze|Flux}} Bonus:}} The target is {{tip|root|rooted}} instead of {{tip|slow|slowed}}.\n|description  = {{sbc|Active:}} '''Ryze''' seizes the target enemy, dealing {{as|magic damage}} and {{tip|slow|slowing}} them by 50% for {{fd|1.5}} seconds.\n|leveling     = {{st|Magic Damage|{{ap|60 to 180}} {{as|(+ 70% AP)}} {{as|(+ 3% '''bonus''' mana)}}}}\n|description2 = {{sbc|{{ai|Spell Flux|Ryze|Flux}} Bonus:}} The target is {{tip|root|rooted}} instead of {{tip|slow|slowed}}.\n|cooldown     = {{ap|11 to 9}}\n|cost         = {{ap|50 to 90}}\n|costtype     = Mana\n|target range = {{tip|er|icononly = true}} 550\n|cast time    = {{fd|0.25}}\n|queue time   = {{fd|0.35}}\n|targeting    = Unit\n|affects      = Enemies\n|damagetype   = Magic\n|spellshield  = True\n|spelleffects = Single target\n|projectile   = \n|callforhelp  = True\n|notes        = \n* ''Rune Prison'' can be buffered {{fd|0.5}} seconds before it comes off cooldown.\n{{Unit-targeted cancel conditions}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Ryze%2FRune+Prison&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

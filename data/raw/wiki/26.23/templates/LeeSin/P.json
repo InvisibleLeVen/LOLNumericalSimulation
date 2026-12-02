@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Lee Sin/Flurry",
+  "title": "Template:Data Lee Sin/Flurry",
+  "revid": 4015078,
+  "timestamp": "2026-05-02T19:41:57Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Flurry|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Lee Sin\n|skill        = I\n|icon         = Flurry.png\n|blurb        = {{sbc|Innate:}} After {{ci|Lee Sin}} casts an ability, his next 2 {{tip|basic attacks}} within a short time gain {{sti|attack speed|{{as|'''bonus''' attack speed}}}} and restore {{sti|{{as|energy}}}}.\n|description  = {{sbc|Innate:}} After casting an {{tip|ability}}, '''Lee Sin's''' next 2 {{tip|basic attacks}} {{tip|on-hit}} within 3 seconds gain {{sti|attack speed|{{as|40% '''bonus''' attack speed}}}} and restore {{sti|{{as|energy}}}}.<br><br>The first attack restores {{as|{{pp|20 to 40 for 3|1 to 13}} energy}} and the second attack restores{{ft|{{as|{{pp|10 to 20 for 3|1 to 13}} energy}}.|half of the previous amount.}}\n|targeting    = Passive\n|affects      = Self\n|damagetype   = \n|spellshield  = \n|spelleffects = \n|grounded     = \n|knockdown    = \n|parry        = true\n|notes        = \n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Lee+Sin%2FFlurry&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

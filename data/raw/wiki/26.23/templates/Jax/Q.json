@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Jax/Leap Strike",
+  "title": "Template:Data Jax/Leap Strike",
+  "revid": 4026413,
+  "timestamp": "2026-06-09T21:52:26Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Leap Strike|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Jax\n|skill        = Q\n|icon         = Leap Strike.png\n|blurbicon    = Leap Strike.png\n|blurb        = {{sbc|Active:}} {{ci|Jax}} {{tip|dash|dashes}} to the target unit. If they are an enemy, he deals {{as|physical damage}}.\n|description  = {{sbc|Active:}} '''Jax''' {{tip|dashes}} to the target unit's location.\n|description2 = If the target is an enemy and they are in range <!--how many units? center or edge?--> upon arrival, '''Jax''' deals {{as|physical damage}} to them.\n|leveling2    = {{st|Physical Damage|{{ap|65 to 225}} {{as|(+ 100% '''bonus''' AD)}}}}\n|description3 = '''''Jax''' can cast any of his {{tip|abilities}} during the dash.''\n|cooldown     = {{ap|8 to 6}}\n|cost         = 50\n|costtype     = Mana\n|cast time    = false\n|target range = {{tip|cr|icononly = true}} 700\n|targeting    = Unit\n|affects      = Enemies\n|damagetype   = physical\n|spelleffects = single\n|onhiteffects = \n|spellshield  = true\n|callforhelp  = True\n|grounded     = true\n|knockdown    = true\n|notes        = \n* ''Leap Strike'' cannot be cast on {{tip|structures}}.\n* If the target is an enemy champion, '''Jax''' will be ordered to {{tip|basic attack}} them after the dash ends.\n* {{tip|Spell shield}} will block the damage, including when {{ai|Empower|Jax|empowered}}.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Jax%2FLeap+Strike&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

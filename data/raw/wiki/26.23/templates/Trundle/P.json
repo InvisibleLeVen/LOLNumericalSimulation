@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Trundle/King's Tribute",
+  "title": "Template:Data Trundle/King's Tribute",
+  "revid": 3986655,
+  "timestamp": "2026-01-22T20:24:02Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|King's Tribute|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Trundle\n|skill        = I\n|icon         = King's Tribute.png\n|blurb        = {{sbc|Innate:}} Enemies that die near {{ci|Trundle}} cause him to {{tip|heal}} based on {{as|their '''maximum''' health}}.\n|description  = {{sbc|Innate:}} Whenever a nearby enemy dies, '''Trundle''' {{tip|heal|heals}} himself for {{as|{{pp|key=%|1.8 + (5.5-1.8)/17*(x-1) for 20}} of their '''maximum''' health}}.\n|effect radius= {{tip|cr|icononly = true}} 1400\n|targeting    = Passive\n|affects      = Self\n|spelleffects = \n|notes   = \n* ''King's Tribute'' does not trigger when an enemy structure is destroyed.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Trundle%2FKing%27s+Tribute&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Pantheon/Mortal Will",
+  "title": "Template:Data Pantheon/Mortal Will",
+  "revid": 3963570,
+  "timestamp": "2025-11-05T11:52:49Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Mortal Will|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Pantheon\n|skill        = I\n|icon         = Mortal Will.png\n|blurb        = {{sbc|Innate:}} {{ci|Pantheon}} generates {{tip|stacks}} of ''Mortal Will'' whenever he lands a {{tip|basic attack}} {{tip|on-hit}} or casts an {{tip|ability}}. At max stacks, his next basic ability consumes them to become empowered with an additional effect.\n|description  = {{sbc|Innate:}} '''Pantheon''' generates a {{tip|stack}} of ''Mortal Will'' whenever he lands a {{tip|basic attack}} {{tip|on-hit}} or casts an {{tip|ability}}, stacking up to 5 times. At 5 stacks, '''Pantheon's''' next basic ability consumes the stacks to become empowered with an additional effect.\n|description2 = '''Pantheon''' gains maximum stacks of ''Mortal Will'' upon starting the game, completing a {{si|Recall}} channel, and [[death|respawning]].\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* The current number of ''Mortal Will'' stacks is represented by a counter under '''Pantheon's''' [[health bar]], visible to all players. It will light up when he reaches maximum stacks and the empowered effect is ready.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Pantheon%2FMortal+Will&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

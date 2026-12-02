@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topduel"
+version = "0.1.0"
+description = "Deterministic League of Legends top-lane standstill duel simulator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "topduel contributors" }]
+dependencies = []
+
+[project.scripts]
+topduel = "topduel.cli:main"
+simulate = "topduel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+topduel = ["py.typed"]

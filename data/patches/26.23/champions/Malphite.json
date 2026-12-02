@@ -1,0 +1,371 @@
+{
+  "patch": "26.23",
+  "champion_id": "Malphite",
+  "display_name": "Malphite",
+  "title": "Shard of the Monolith",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 665.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280.0,
+      "growth": 60.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 40.0,
+      "growth": 4.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.3,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.736,
+    "attack_speed_growth_pct": 3.4,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Shard of the Monolith: Malphite gains increased percentage size equal to 8% of his total armor, capped at 35% increased size at 437.5 armor. Innate - Granite Shield: Malphite grants himself a shield equal to 10% of his maximum health. The shield lasts until it is broken, and replenishes to full strength after a few seconds of not taking damage. Innate: {{ci|Malphite}} shields himself equal to a portion of his maximum health, which refreshes after a few seconds without taking damage.",
+    "effects": [
+      {
+        "trigger": "on_battle_start",
+        "type": "shield",
+        "target": "self",
+        "amount": 0.0,
+        "duration_ms": 600000,
+        "scaling": [
+          {
+            "stat": "max_health",
+            "ratio": 0.1
+          }
+        ]
+      }
+    ]
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "MalphiteQ",
+      "name": "Seismic Shard",
+      "description": "Active: Malphite sends a shard to the target enemy that deals magic damage and slows them for 3 seconds upon impact. Malphite also gains {{sti|ms|bonus movement speed}} equal to the raw amount of movement speed the target lost from the slow for the duration. Active: {{ci|Malphite}} sends a shard to the target enemy that deals magic damage and slows them for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70.0,
+            120.0,
+            170.0,
+            220.0,
+            270.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "MalphiteW",
+      "name": "Thunderclap",
+      "description": "Passive: Malphite gains {{sti|armor|bonus armor}}, tripled while Malphite is active. Active: Malphite empowers his next basic attack within 6 seconds to have an uncancellable windup, gain {{sti|50 bonus range}}, and deal {{ccs|additional physical damage|physical}} on-hit. Additionally, Malphite's basic attacks on-hit for the next 5 seconds are empowered to trigger a cone in the direction of the target that deals physical damage to enemies hit. Passive: {{ci|Malphite}} gains {{sti|armor|bonus armor}}, tripled while Malphite is active.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        30.0,
+        35.0,
+        40.0,
+        45.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 6000,
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            40.0,
+            50.0,
+            60.0,
+            70.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.2
+            },
+            {
+              "stat": "armor",
+              "ratio": 0.15
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "MalphiteE",
+      "name": "Ground Slam",
+      "description": "Active: Malphite slams the ground beneath him, dealing magic damage to nearby enemies and crippling them for 3 seconds. Active: {{ci|Malphite}} slams the ground beneath him, dealing magic damage to nearby enemies and crippling them for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 242,
+      "cooldown_ms": [
+        7000,
+        7000,
+        7000,
+        7000,
+        7000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            95.0,
+            130.0,
+            165.0,
+            200.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            },
+            {
+              "stat": "armor",
+              "ratio": 0.4
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "MalphiteR",
+      "name": "Unstoppable Force",
+      "description": "Active: Malphite dashes with displacement immunity to the target location. Upon arrival, he deals magic damage to nearby enemies and knocks them up for 1.5 seconds. Active: {{ci|Malphite}} dashes with displacement immunity to the target location. Upon arrival, he deals magic damage to nearby enemies and briefly knocks them up.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        130000,
+        122500,
+        115000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Malphite/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Malphite/Seismic Shard",
+          "revid": 4003493,
+          "timestamp": "2026-03-29T22:51:33Z"
+        },
+        "W": {
+          "title": "Template:Data Malphite/Thunderclap",
+          "revid": 4091409,
+          "timestamp": "2026-10-30T15:25:24Z"
+        },
+        "E": {
+          "title": "Template:Data Malphite/Ground Slam",
+          "revid": 3985874,
+          "timestamp": "2026-01-21T21:27:32Z"
+        },
+        "R": {
+          "title": "Template:Data Malphite/Unstoppable Force",
+          "revid": 4074437,
+          "timestamp": "2026-10-03T19:39:24Z"
+        },
+        "P": {
+          "title": "Template:Data Malphite/Granite Shield",
+          "revid": 3973718,
+          "timestamp": "2025-12-12T09:23:57Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

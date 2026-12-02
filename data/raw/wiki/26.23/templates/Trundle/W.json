@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Trundle/Frozen Domain",
+  "title": "Template:Data Trundle/Frozen Domain",
+  "revid": 4057475,
+  "timestamp": "2026-08-27T09:14:13Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Frozen Domain|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Trundle\n|skill        = W\n|icon         = Frozen Domain.png\n|blurb        = {{sbc|Active:}} {{ci|Trundle}} coats the target location in ice for a period. While he is within the area, he gains {{sti|{{as|'''bonus''' attack speed}}}}, {{sti|ms|{{as|'''bonus''' movement speed}}}}, and increased {{tip|healing}} from all sources.\n|description  = {{sbc|Active:}} '''Trundle''' coats the target location in ice for 8 seconds. While he is within the area, he gains {{sti|{{as|'''bonus''' attack speed}}}}, {{sti|ms|{{as|'''bonus''' movement speed}}}}, and 25% increased {{tip|healing}} from all sources.\n|leveling     = {{st|Bonus Attack Speed|{{ap|30 to 110}}%}}\n{{st|Bonus Movement Speed|{{ap|20 to 52}}%}}\n|cooldown     = {{ap|18 to 14}}\n|cost         = 40\n|costtype     = Mana\n|target range = 750\n|cast time    = none\n|effect radius= {{tip|cr|icononly = true}} 775\n|targeting    = Location\n|affects      = Self\n|outofrange   = cast at max\n|notes   = \n* No additional details.\n|flavorsound  = {{sm2|Trundle_Original_W_2.ogg}} ''\"You're in MY kingdom now!\"''\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Trundle%2FFrozen+Domain&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

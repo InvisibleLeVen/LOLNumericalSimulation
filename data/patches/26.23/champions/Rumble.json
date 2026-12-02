@@ -1,0 +1,370 @@
+{
+  "patch": "26.23",
+  "champion_id": "Rumble",
+  "display_name": "Rumble",
+  "title": "The Mechanized Menace",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 640.0,
+      "growth": 105.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 150.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 1.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64.0,
+      "growth": 3.2,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.644,
+    "attack_speed_growth_pct": 1.85,
+    "attack_speed_ratio": 0.643999993801116
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Rumble's basic ability casts generate Heat, which decays by 10 Heat per second after not using any basic ability within 4 seconds or Rumble within 2 seconds. Rumble's mech enters the Danger Zone when at or above 50 Heat, and becomes Overheated while at 150 Heat. Danger Zone: Rumble's mech enters the Danger Zone, empowering his basic abilities. Overheated: Rumble's mech becomes Overheated, disabling his abilities as his Heat decays back down to 0 over 4 seconds. During this time, he gains {{sti|{{pp|30+((100-30)/17)*(x-1)*(0.7025+0.0175*(x-1)) for 20|key=% bonus attack speed}}}} and empowers his basic attacks to deal {{pp|5 + (40-5)/17*(x-1) for 20|color=magic damage}} (+ 25% AP) (+ 4% of the target's maximum health) bonus magic damage on-hit. The damage based on the target's health ratio is capped at {{pp|90+((175-90)/17)*(x-1)*(0.7025+0.0175*(x-1)) for 20}} against monsters. Innate: {{cis|Rumble}} basic ability casts generate Heat, which gradually expires after a few seconds without generating Heat. Rumble enters the Danger Zone while he has at least 50 Heat, and becomes Overheated at Max Heat. 24px Danger Zone: Rumble's basic abilities are empowered.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RumbleQ",
+      "name": "Flamespitter",
+      "description": "Active: Rumble generates 20 Heat to activate his flamethrower for 3 seconds, spewing forth flames in a frontal cone every 0.25 seconds. Enemies hit by the flame are scorched for {{ap|0.5 + 0.1}} seconds, taking magic damage every 0.25 seconds as well as upon being hit if not currently scorched, refreshing on subsequent inflictions. Flamespitter's damage is reduced to {{ap|0.7*100}}% against minions. Rumble|Danger Zone Bonus: Flamespitter's damage is increased by 50%. Flamespitter's total damage based on the target's health is capped at {{pp|65+((300-65)/17)*(x-1)*(0.7025+0.0175*(x-1)) for 20|formula=Uses stat growth interpolation; 65 base, 300 maximum}} against monsters. Active: {{ci|Rumble}} activates a flamethrower for a short time that continually deals magic damage in a frontal cone.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            12.5,
+            18.75,
+            25.0,
+            31.25,
+            37.5
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.2625
+            },
+            {
+              "stat": "target_max_health",
+              "ratio": 0.015
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RumbleW",
+      "name": "Scrap Shield",
+      "description": "Active: Rumble generates 20 Heat to grant himself a shield for 1.5 seconds. Rumble also gains {{sti|ms|bonus movement speed}} for 1 to {{fd seconds.|See notes}} Rumble|Danger Zone Bonus: Scrap Shield's shield strength and bonus movement speed are increased in effectiveness by 50%. Active: {{ci|Rumble}} briefly shields himself and gains {{sti|ms|bonus movement speed}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            25.0,
+            55.0,
+            85.0,
+            115.0,
+            145.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.3
+            },
+            {
+              "stat": "max_health",
+              "ratio": 0.04
+            }
+          ],
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RumbleE",
+      "name": "Electro Harpoon",
+      "description": "Active: Rumble generates 20 Heat to shoot a harpoon in the target direction that deals magic damage to the first enemy hit, inflicting them with {{sti|magic penetration|magic resistance reduction}} for 4 seconds and slowing them for 2 seconds. These effects stack additively with multiple harpoons, refreshing their duration and stacking up to 2 times. Rumble periodically stocks an Electro Harpoon charge, up to a maximum of 2. Rumble|Danger Zone Bonus: Electro Harpoon's effects are increased by 50%. Active: {{ci|Rumble}} shoots a harpoon in the target direction that deals magic damage and briefly slows the first enemy hit, reducing their {{sti|mpen|magic resist}} for a few seconds. These effects can stack with multiple harpoons.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            55.0,
+            80.0,
+            105.0,
+            130.0,
+            155.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "magic_resist_shred_pct",
+          "duration_ms": 4000,
+          "params": {
+            "pct": [
+              10.0,
+              12.0,
+              14.0,
+              16.0,
+              18.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 2,
+      "charge_recharge_ms": 6000
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RumbleR",
+      "name": "The Equalizer",
+      "description": "Active: Rumble deploys a barrage of rockets from the sky along the target path in a line over 0.75 seconds. Each rocket impacts the ground to create a field of fire that lasts 4.5 seconds. Enemies struck by the impact or within the field are marked Burning for 1 second, taking magic damage every 0.25 seconds and being slowed by 35%, refreshing while in the area. Enemies may be Burning for up to 5 seconds, for a total of 20 instances of its effect. Active: {{ci|Rumble}} deploys a barrage of rockets along the target path that create a field which lingers for a few seconds.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        130000,
+        117500,
+        105000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            30.0,
+            40.0,
+            50.0,
+            60.0,
+            70.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.4
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Rumble/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Rumble/Flamespitter",
+          "revid": 4034705,
+          "timestamp": "2026-06-23T21:21:04Z"
+        },
+        "W": {
+          "title": "Template:Data Rumble/Scrap Shield",
+          "revid": 3923327,
+          "timestamp": "2025-07-05T02:04:38Z"
+        },
+        "E": {
+          "title": "Template:Data Rumble/Electro Harpoon",
+          "revid": 4008020,
+          "timestamp": "2026-04-13T03:44:16Z"
+        },
+        "R": {
+          "title": "Template:Data Rumble/The Equalizer",
+          "revid": 4092084,
+          "timestamp": "2026-11-03T21:30:46Z"
+        },
+        "P": {
+          "title": "Template:Data Rumble/Junkyard Titan",
+          "revid": 4064861,
+          "timestamp": "2026-09-22T19:11:10Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

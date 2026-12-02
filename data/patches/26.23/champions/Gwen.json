@@ -1,0 +1,321 @@
+{
+  "patch": "26.23",
+  "champion_id": "Gwen",
+  "display_name": "Gwen",
+  "title": "The Hallowed Seamstress",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 115.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 330.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 39.0,
+      "growth": 4.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 150,
+    "base_attack_speed": 0.69,
+    "attack_speed_growth_pct": 2.25,
+    "attack_speed_ratio": 0.69
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Gwen's basic attacks on-hit, the center of Gwen, and Gwen deal bonus magic damage equal to 1% {{as|(+ 0.6% per 100 AP) of the target's maximum health}}. A Thousand Cuts is modified based on the target: * Heals Gwen for 67% of post-mitigation damage dealt against champions, capped at {{pplevel|12 to 40}} (+ 7% AP) per instance. * Deals an additional {{pplevel|8 to 30 bonus magic damage}} against minions that are below 40% health. * Deals a maximum of 3 {{as|(+ 5% AP) magic damage|magic damage}} against monsters. Innate: {{cis|Gwen}} basic attacks on-hit and damaging abilities deal bonus magic damage equal to a portion of the target's maximum health and heal her for a portion of this damage dealt against champions.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GwenQ",
+      "name": "Snip Snip!",
+      "description": "Passive: Gwen's basic attacks generate a stack of Snippy on-hit for 6 seconds, stacking up to 4 times and refreshing on subsequent attacks. Active: Gwen snips at least twice with her scissors in a cone in the target direction over the cast time, dealing magic damage per snip to all enemies within the area, with the final snip dealing increased damage. The center of each snip converts 50% of the damage to {{ccs|{{sti|true damage}}|true}}, then applies Gwen. Snip Snip! deals 80% damage against minions, and executes them on the first damage instance if they are below 20% health. If Gwen has any Snippy stacks, she consumes them to snip an additional time for each. Passive: {{cis|Gwen}} basic attacks on-hit generate stacks of Snippy, up to a cap.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        6500,
+        5750,
+        5000,
+        4250,
+        3500
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            10.0,
+            14.0,
+            18.0,
+            22.0,
+            26.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.05
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GwenW",
+      "name": "Hallowed Mist",
+      "description": "Active: Gwen summons the Hallowed Mist upon her current location, lasting for 4 seconds. Hallowed Mist can be recast after 0.5 seconds, and does so automatically if Gwen attempts to leave the area. While inside the mist, Gwen becomes ghosted, gains {{sti|bonus armor}} and {{sti|bonus magic resistance}} and is untargetable to all enemies (except turrets and monsters) outside of the mist. Recast: Gwen commands the mist to move to her current location. Active: {{ci|Gwen}} summons the Hallowed Mist upon her current location for a few seconds. Hallowed Mist can be recast within this time, and does so automatically if she attempts to leave the area.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        22000,
+        21000,
+        20000,
+        19000,
+        18000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GwenE",
+      "name": "Skip 'n Slash",
+      "description": "Active: Gwen dashes to the target location, then empowers her basic attacks within the next 4 seconds to deal 15 (+ 20% AP) bonus magic damage on-hit and gain {{sti|bonus attack speed}} and {{sti|75 bonus attack range}}. Gwen's first basic attack within the duration refunds a percentage of Skip 'n Slash's {{sti|cooldown}}. Skip 'n Slash resets Gwen's basic attack timer, and can be cast during any of her abilities, and vice versa. Active: {{ci|Gwen}} dashes to the target location, and afterwards empowers her basic attacks for a duration, gaining {{sti|bonus attack speed}}, magic damage, and {{sti|range}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12500,
+        12000,
+        11500,
+        11000
+      ],
+      "cost": [
+        35.0,
+        35.0,
+        35.0,
+        35.0,
+        35.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "self",
+          "status": "attack_speed_pct",
+          "duration_ms": 5000,
+          "params": {
+            "pct": [
+              30.0,
+              42.5,
+              55.0,
+              67.5,
+              80.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GwenR",
+      "name": "Needlework",
+      "description": "Active: Gwen launches a needle in the target direction that deals magic damage to enemies hit and slows them for 1.5 seconds. Needlework can be recast twice more within 8 seconds of the activation at no additional cost, with a 1-second static cooldown between casts. Each subsequent cast refreshes the duration and increases the number of needles launched by 2. Needle hits beyond the first apply a slow against each individual target. Recast: Gwen mimics the first cast's effects, while barraging three needles on the second cast and five on the third cast. First Cast: {{ci|Gwen}} launches a needle in the target direction that deals magic damage and slows enemies hit. Needlework can be recast up to two more times.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            30.0,
+            40.0,
+            50.0,
+            60.0,
+            70.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.1
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Gwen/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Gwen/Snip Snip!",
+          "revid": 4026398,
+          "timestamp": "2026-06-09T21:51:08Z"
+        },
+        "W": {
+          "title": "Template:Data Gwen/Hallowed Mist",
+          "revid": 3973613,
+          "timestamp": "2025-12-11T11:22:05Z"
+        },
+        "E": {
+          "title": "Template:Data Gwen/Skip 'n Slash",
+          "revid": 4026400,
+          "timestamp": "2026-06-09T21:51:27Z"
+        },
+        "R": {
+          "title": "Template:Data Gwen/Needlework",
+          "revid": 4085130,
+          "timestamp": "2026-10-14T00:57:19Z"
+        },
+        "P": {
+          "title": "Template:Data Gwen/A Thousand Cuts",
+          "revid": 4081720,
+          "timestamp": "2026-10-09T12:23:52Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "patch": "26.23",
+  "champion_id": "Zac",
+  "display_name": "Zac",
+  "title": "The Secret Weapon",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 685.0,
+      "growth": 109.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 3.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "health",
+    "hp_regen_5s": {
+      "base": 5.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.736,
+    "attack_speed_growth_pct": 1.6,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - The Secret Weapon: Zac gains increased percentage size equal to 1.5% of his bonus health, capped at 35% increased size at {{#expr:35/0.015 round 1{{recurring|3}} bonus health}}. Zac's size also reduces based on his missing health, down to 70% total size while at 0% health. Innate - Goo: Whenever Zac hits enemies with an ability, he sheds a number of chunks of himself to a nearby location, landing towards nearby visible enemy champions and lasting for 6 seconds. * Zac: 1 chunk for the initial hit, and 1 chunk if the second hits a different enemy * Zac: 1 chunk if it hits at least one enemy * Zac: 1 chunk for each enemy champion hit, with a minimum of 1 if it hits at least one enemy * Zac: 1 chunk for each bounce that hits at least one enemy Both Zac and enemy champions can interact with a chunk by being within 50 units of it: an enemy will destroy it, while Zac will consume it to heal for {{pp|key=%|4 + (8-4)/17*(x-1) for 20 of his maximum health}}. Innate - Cell Division: Periodically, upon taking fatal damage, Zac enters resurrection for {{pp|8 to 4 for 5|1;6;10;13;17}} seconds, instantly restoring 50% of his maximum health and becoming untargetable and unable to act for the duration. Zac then splits into four uncontrollable 20px|link=Zac#Pets bloblets away from his location, though stopping at terrain. After 1.5 seconds of the bloblets being untargetable, they start moving toward Zac's location over the remaining duration. Any damage the bloblets receive, excluding damage dealt in excess of each bloblet's total maximum health, is also echoed to Zac as {{sti|true damage}}. While in resurrection, Zac cannot take damage from sources other than the echoed damage from his bloblets. Innate - Goo: {{cis|Zac}} abilities have a {{sti|health cost}}. Whenever Zac's abilities damage an enemy, he sheds a number of chunks on the ground that remain for a few seconds. Zac and enemy champions can collect the chunks; an enemy will destroy it, while Zac will heal a portion ",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "ZacQ",
+      "name": "Stretching Strikes",
+      "description": "Active: Zac stretches his left arm in the target direction that catches the first enemy hit, dealing magic damage, slowing them by 40% for 0.5 seconds, and forming a tether between Zac and the target for 2 seconds, during which they are revealed. While the tether persists, Zac's next basic attack is replaced by a second Stretching Strike, empowering it to have a 0.25-second cast time and gain {{sti|25 bonus attack range}}. This attack triggers on-attack effects, but cannot critically strike nor apply on-hit effects. If the two Stretching Strikes affect different targets, both are knocked down and rooted for Estimated seconds while the secondary target is dealt the initial magic damage and applied the same slow. After a {{fd-second delay|After the attack's cast time}}, Zac displaces them toward each other over 300 units, though not through terrain. Active: {{ci|Zac}} stretches his arm in the target direction that briefly slows and deals magic damage to the first enemy hit based on his maximum health. He also forms a revealing tether with the target for a short time, during which his next basic attack is replaced with a second Stretching Strike.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 330,
+      "cooldown_ms": [
+        14000,
+        12500,
+        11000,
+        9500,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 500,
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.3
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "ZacW",
+      "name": "Unstable Matter",
+      "description": "Active: Zac explodes to deal magic damage to nearby enemies. The damage based on the target's max health ratio is capped at 200 against minions and monsters. Zac grants ghosting to aggroed monsters hit for 5 seconds. Unstable Matter's {{sti|current cooldown}} is reduced by 1 second whenever Zac collects a Zac chunk. Active: {{ci|Zac}} explodes to deal magic damage to nearby enemies hit based on their maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            50.0,
+            60.0,
+            70.0,
+            80.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "ZacE",
+      "name": "Elastic Slingshot",
+      "description": "Active: Zac charges for up to 4.5 seconds to increase Elastic Slingshot's range over a cone in the target direction. Elastic Slingshot can be recast within the duration. If Zac cancels the channel himself, or the charge completes without reactivation, 50% of Elastic Slingshot's {{sti|health cost}} and {{sti|cooldown}} are refunded. Recast: Zac leaps to the target location within the boundaries of the cone. Upon landing, he deals magic damage to nearby enemies and knocks them up and stuns them for 0.5 seconds, increased to 1 second if Elastic Slingshot was charged for more than 1 second. Active: {{ci|Zac}} charges up to a few seconds, increasing the {{sti|range}} of his launch over a cone in the target direction.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        21000,
+        18000,
+        15000,
+        12000,
+        9000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            105.0,
+            150.0,
+            195.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "ZacR",
+      "name": "Let's Bounce!",
+      "description": "Active: Zac bounces after the cast time, then bounces 3 additional times each second over 3 seconds. Each bounce deals magic damage to enemies hit, knocks them back over 1 second, and slows them by 20% for the same duration. An enemy can be hit by multiple bounces, but ones beyond the first deal 50% damage to them and do not apply the knock back. Zac can move while Let's Bounce! is active, gaining ghosting and {{sti|ms|{{pp|type=duration|key=%|20 to 50 for 7|0 to 3 bonus movement speed}}}}, but becomes unable to declare basic attacks, Zac, and Zac. He also automatically consumes all Zac|chunks within the bounce radius. Active: {{ci|Zac}} bounces four times. Each impact deals magic damage to enemies hit and briefly knocks back and slows them.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        120000,
+        112500,
+        105000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            120.0,
+            155.0,
+            190.0,
+            225.0,
+            260.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.4
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Zac/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Zac/Stretching Strikes",
+          "revid": 4008654,
+          "timestamp": "2026-04-15T00:51:01Z"
+        },
+        "W": {
+          "title": "Template:Data Zac/Unstable Matter",
+          "revid": 4022472,
+          "timestamp": "2026-05-25T18:31:40Z"
+        },
+        "E": {
+          "title": "Template:Data Zac/Elastic Slingshot",
+          "revid": 4046591,
+          "timestamp": "2026-07-28T20:04:38Z"
+        },
+        "R": {
+          "title": "Template:Data Zac/Let's Bounce!",
+          "revid": 4013080,
+          "timestamp": "2026-04-28T17:03:41Z"
+        },
+        "P": {
+          "title": "Template:Data Zac/Cell Division",
+          "revid": 4061399,
+          "timestamp": "2026-09-11T22:20:21Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

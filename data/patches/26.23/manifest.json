@@ -1,0 +1,1964 @@
+{
+  "patch": "26.23",
+  "client_patch": "26.23",
+  "schema_version": 1,
+  "engine_version": "0.1.0",
+  "generated_at": "2026-12-02T11:08:16+00:00",
+  "data_hash": "b82297d80d3666354bc9464732c8a28b5324ffe34eaf0fa3d72ab66d65c49183",
+  "sources": [
+    {
+      "kind": "wiki_champion_stats",
+      "title": "Module:ChampionData/data",
+      "revid": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Module%3AChampionData%2Fdata&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+    },
+    {
+      "kind": "wiki_abilities",
+      "count": 380,
+      "revisions": {
+        "Aatrox/Q": {
+          "title": "Template:Data Aatrox/The Darkin Blade",
+          "revid": 4074361,
+          "timestamp": "2026-10-03T19:01:52Z"
+        },
+        "Aatrox/W": {
+          "title": "Template:Data Aatrox/Infernal Chains",
+          "revid": 4064835,
+          "timestamp": "2026-09-22T18:59:43Z"
+        },
+        "Aatrox/E": {
+          "title": "Template:Data Aatrox/Umbral Dash",
+          "revid": 4064836,
+          "timestamp": "2026-09-22T18:59:48Z"
+        },
+        "Aatrox/R": {
+          "title": "Template:Data Aatrox/World Ender",
+          "revid": 3959270,
+          "timestamp": "2025-10-13T14:36:07Z"
+        },
+        "Aatrox/P": {
+          "title": "Template:Data Aatrox/Deathbringer Stance",
+          "revid": 4093663,
+          "timestamp": "2026-11-13T12:41:32Z"
+        },
+        "Ambessa/Q": {
+          "title": "Template:Data Ambessa/Cunning Sweep",
+          "revid": 4077875,
+          "timestamp": "2026-10-06T14:46:36Z"
+        },
+        "Ambessa/W": {
+          "title": "Template:Data Ambessa/Repudiation",
+          "revid": 4085581,
+          "timestamp": "2026-10-15T15:27:13Z"
+        },
+        "Ambessa/E": {
+          "title": "Template:Data Ambessa/Lacerate",
+          "revid": 4077910,
+          "timestamp": "2026-10-06T15:09:13Z"
+        },
+        "Ambessa/R": {
+          "title": "Template:Data Ambessa/Public Execution",
+          "revid": 4077930,
+          "timestamp": "2026-10-06T15:21:06Z"
+        },
+        "Ambessa/P": {
+          "title": "Template:Data Ambessa/Drakehound's Step",
+          "revid": 4078254,
+          "timestamp": "2026-10-06T20:43:13Z"
+        },
+        "Camille/Q": {
+          "title": "Template:Data Camille/Precision Protocol",
+          "revid": 3972807,
+          "timestamp": "2025-12-07T12:15:40Z"
+        },
+        "Camille/W": {
+          "title": "Template:Data Camille/Tactical Sweep",
+          "revid": 4065255,
+          "timestamp": "2026-09-23T08:42:31Z"
+        },
+        "Camille/E": {
+          "title": "Template:Data Camille/Hookshot",
+          "revid": 4085723,
+          "timestamp": "2026-10-16T10:34:04Z"
+        },
+        "Camille/R": {
+          "title": "Template:Data Camille/The Hextech Ultimatum",
+          "revid": 4098910,
+          "timestamp": "2026-12-02T03:24:33Z"
+        },
+        "Camille/P": {
+          "title": "Template:Data Camille/Adaptive Defenses",
+          "revid": 4051341,
+          "timestamp": "2026-08-12T12:00:14Z"
+        },
+        "Chogath/Q": {
+          "title": "Template:Data Cho'Gath/Rupture",
+          "revid": 4094421,
+          "timestamp": "2026-11-16T05:58:18Z"
+        },
+        "Chogath/W": {
+          "title": "Template:Data Cho'Gath/Feral Scream",
+          "revid": 4052916,
+          "timestamp": "2026-08-21T15:42:12Z"
+        },
+        "Chogath/E": {
+          "title": "Template:Data Cho'Gath/Vorpal Spikes",
+          "revid": 4057853,
+          "timestamp": "2026-08-29T05:09:51Z"
+        },
+        "Chogath/R": {
+          "title": "Template:Data Cho'Gath/Feast",
+          "revid": 3932267,
+          "timestamp": "2025-07-18T21:20:14Z"
+        },
+        "Chogath/P": {
+          "title": "Template:Data Cho'Gath/Carnivore",
+          "revid": 4038297,
+          "timestamp": "2026-06-30T08:37:13Z"
+        },
+        "Darius/Q": {
+          "title": "Template:Data Darius/Decimate",
+          "revid": 4088338,
+          "timestamp": "2026-10-20T23:27:51Z"
+        },
+        "Darius/W": {
+          "title": "Template:Data Darius/Crippling Strike",
+          "revid": 4013692,
+          "timestamp": "2026-04-29T23:15:35Z"
+        },
+        "Darius/E": {
+          "title": "Template:Data Darius/Apprehend",
+          "revid": 3906616,
+          "timestamp": "2025-06-06T04:36:34Z"
+        },
+        "Darius/R": {
+          "title": "Template:Data Darius/Noxian Guillotine",
+          "revid": 4004898,
+          "timestamp": "2026-04-02T16:54:28Z"
+        },
+        "Darius/P": {
+          "title": "Template:Data Darius/Hemorrhage",
+          "revid": 4063939,
+          "timestamp": "2026-09-18T06:49:12Z"
+        },
+        "DrMundo/Q": {
+          "title": "Template:Data Dr. Mundo/Infected Bonesaw",
+          "revid": 4008441,
+          "timestamp": "2026-04-14T19:08:23Z"
+        },
+        "DrMundo/W": {
+          "title": "Template:Data Dr. Mundo/Heart Zapper",
+          "revid": 4038332,
+          "timestamp": "2026-06-30T08:46:43Z"
+        },
+        "DrMundo/E": {
+          "title": "Template:Data Dr. Mundo/Blunt Force Trauma",
+          "revid": 4059881,
+          "timestamp": "2026-09-08T15:34:57Z"
+        },
+        "DrMundo/R": {
+          "title": "Template:Data Dr. Mundo/Maximum Dosage",
+          "revid": 4037515,
+          "timestamp": "2026-06-29T05:25:11Z"
+        },
+        "DrMundo/P": {
+          "title": "Template:Data Dr. Mundo/Goes Where He Pleases",
+          "revid": 4038331,
+          "timestamp": "2026-06-30T08:46:21Z"
+        },
+        "Fiora/Q": {
+          "title": "Template:Data Fiora/Lunge",
+          "revid": 4007770,
+          "timestamp": "2026-04-12T14:37:46Z"
+        },
+        "Fiora/W": {
+          "title": "Template:Data Fiora/Riposte",
+          "revid": 4007365,
+          "timestamp": "2026-04-11T14:32:57Z"
+        },
+        "Fiora/E": {
+          "title": "Template:Data Fiora/Bladework",
+          "revid": 3906658,
+          "timestamp": "2025-06-06T04:37:00Z"
+        },
+        "Fiora/R": {
+          "title": "Template:Data Fiora/Grand Challenge",
+          "revid": 4064848,
+          "timestamp": "2026-09-22T19:07:07Z"
+        },
+        "Fiora/P": {
+          "title": "Template:Data Fiora/Duelist's Dance",
+          "revid": 4038335,
+          "timestamp": "2026-06-30T08:52:51Z"
+        },
+        "Gangplank/Q": {
+          "title": "Template:Data Gangplank/Parrrley",
+          "revid": 4063653,
+          "timestamp": "2026-09-17T13:58:15Z"
+        },
+        "Gangplank/W": {
+          "title": "Template:Data Gangplank/Remove Scurvy",
+          "revid": 4085490,
+          "timestamp": "2026-10-15T08:23:24Z"
+        },
+        "Gangplank/E": {
+          "title": "Template:Data Gangplank/Powder Keg",
+          "revid": 4091400,
+          "timestamp": "2026-10-30T14:21:16Z"
+        },
+        "Gangplank/R": {
+          "title": "Template:Data Gangplank/Cannon Barrage",
+          "revid": 4048098,
+          "timestamp": "2026-08-01T10:21:27Z"
+        },
+        "Gangplank/P": {
+          "title": "Template:Data Gangplank/Trial by Fire",
+          "revid": 4038337,
+          "timestamp": "2026-06-30T08:54:57Z"
+        },
+        "Garen/Q": {
+          "title": "Template:Data Garen/Decisive Strike",
+          "revid": 4085605,
+          "timestamp": "2026-10-15T18:34:40Z"
+        },
+        "Garen/W": {
+          "title": "Template:Data Garen/Courage",
+          "revid": 4064595,
+          "timestamp": "2026-09-22T03:33:20Z"
+        },
+        "Garen/E": {
+          "title": "Template:Data Garen/Judgment",
+          "revid": 4097376,
+          "timestamp": "2026-11-27T01:54:42Z"
+        },
+        "Garen/R": {
+          "title": "Template:Data Garen/Demacian Justice",
+          "revid": 4042864,
+          "timestamp": "2026-07-14T19:35:45Z"
+        },
+        "Garen/P": {
+          "title": "Template:Data Garen/Perseverance",
+          "revid": 4038338,
+          "timestamp": "2026-06-30T08:55:54Z"
+        },
+        "Gnar/Q": {
+          "title": "Template:Data Gnar/Boomerang Throw",
+          "revid": 4095257,
+          "timestamp": "2026-11-17T22:54:33Z"
+        },
+        "Gnar/W": {
+          "title": "Template:Data Gnar/Hyper",
+          "revid": 3932657,
+          "timestamp": "2025-07-19T03:27:36Z"
+        },
+        "Gnar/E": {
+          "title": "Template:Data Gnar/Hop",
+          "revid": 4007742,
+          "timestamp": "2026-04-12T13:49:00Z"
+        },
+        "Gnar/R": {
+          "title": "Template:Data Gnar/GNAR!",
+          "revid": 3936277,
+          "timestamp": "2025-07-24T12:00:35Z"
+        },
+        "Gnar/P": {
+          "title": "Template:Data Gnar/Rage Gene",
+          "revid": 4062252,
+          "timestamp": "2026-09-13T11:26:02Z"
+        },
+        "Gragas/Q": {
+          "title": "Template:Data Gragas/Barrel Roll",
+          "revid": 3907002,
+          "timestamp": "2025-06-06T16:30:40Z"
+        },
+        "Gragas/W": {
+          "title": "Template:Data Gragas/Drunken Rage",
+          "revid": 4013236,
+          "timestamp": "2026-04-28T21:20:57Z"
+        },
+        "Gragas/E": {
+          "title": "Template:Data Gragas/Body Slam",
+          "revid": 4007602,
+          "timestamp": "2026-04-12T07:10:39Z"
+        },
+        "Gragas/R": {
+          "title": "Template:Data Gragas/Explosive Cask",
+          "revid": 3906845,
+          "timestamp": "2025-06-06T06:14:37Z"
+        },
+        "Gragas/P": {
+          "title": "Template:Data Gragas/Happy Hour",
+          "revid": 3985369,
+          "timestamp": "2026-01-19T21:44:51Z"
+        },
+        "Gwen/Q": {
+          "title": "Template:Data Gwen/Snip Snip!",
+          "revid": 4026398,
+          "timestamp": "2026-06-09T21:51:08Z"
+        },
+        "Gwen/W": {
+          "title": "Template:Data Gwen/Hallowed Mist",
+          "revid": 3973613,
+          "timestamp": "2025-12-11T11:22:05Z"
+        },
+        "Gwen/E": {
+          "title": "Template:Data Gwen/Skip 'n Slash",
+          "revid": 4026400,
+          "timestamp": "2026-06-09T21:51:27Z"
+        },
+        "Gwen/R": {
+          "title": "Template:Data Gwen/Needlework",
+          "revid": 4085130,
+          "timestamp": "2026-10-14T00:57:19Z"
+        },
+        "Gwen/P": {
+          "title": "Template:Data Gwen/A Thousand Cuts",
+          "revid": 4081720,
+          "timestamp": "2026-10-09T12:23:52Z"
+        },
+        "Illaoi/Q": {
+          "title": "Template:Data Illaoi/Tentacle Smash",
+          "revid": 4098355,
+          "timestamp": "2026-11-29T22:12:47Z"
+        },
+        "Illaoi/W": {
+          "title": "Template:Data Illaoi/Harsh Lesson",
+          "revid": 4078463,
+          "timestamp": "2026-10-07T11:51:01Z"
+        },
+        "Illaoi/E": {
+          "title": "Template:Data Illaoi/Test of Spirit",
+          "revid": 4093075,
+          "timestamp": "2026-11-07T14:10:15Z"
+        },
+        "Illaoi/R": {
+          "title": "Template:Data Illaoi/Leap of Faith",
+          "revid": 4090698,
+          "timestamp": "2026-10-27T12:13:35Z"
+        },
+        "Illaoi/P": {
+          "title": "Template:Data Illaoi/Prophet of an Elder God",
+          "revid": 4070338,
+          "timestamp": "2026-09-29T18:54:26Z"
+        },
+        "Irelia/Q": {
+          "title": "Template:Data Irelia/Bladesurge",
+          "revid": 4057466,
+          "timestamp": "2026-08-27T09:09:37Z"
+        },
+        "Irelia/W": {
+          "title": "Template:Data Irelia/Defiant Dance",
+          "revid": 4057467,
+          "timestamp": "2026-08-27T09:09:47Z"
+        },
+        "Irelia/E": {
+          "title": "Template:Data Irelia/Flawless Duet",
+          "revid": 4021834,
+          "timestamp": "2026-05-21T16:27:19Z"
+        },
+        "Irelia/R": {
+          "title": "Template:Data Irelia/Vanguard's Edge",
+          "revid": 4057346,
+          "timestamp": "2026-08-26T20:00:35Z"
+        },
+        "Irelia/P": {
+          "title": "Template:Data Irelia/Ionian Fervor",
+          "revid": 4045313,
+          "timestamp": "2026-07-22T21:54:56Z"
+        },
+        "Jax/Q": {
+          "title": "Template:Data Jax/Leap Strike",
+          "revid": 4026413,
+          "timestamp": "2026-06-09T21:52:26Z"
+        },
+        "Jax/W": {
+          "title": "Template:Data Jax/Empower",
+          "revid": 3973571,
+          "timestamp": "2025-12-11T05:34:58Z"
+        },
+        "Jax/E": {
+          "title": "Template:Data Jax/Counter Strike",
+          "revid": 4026415,
+          "timestamp": "2026-06-09T21:52:38Z"
+        },
+        "Jax/R": {
+          "title": "Template:Data Jax/Grandmaster-at-Arms",
+          "revid": 3973573,
+          "timestamp": "2025-12-11T05:37:32Z"
+        },
+        "Jax/P": {
+          "title": "Template:Data Jax/Relentless Assault",
+          "revid": 4038387,
+          "timestamp": "2026-06-30T09:20:04Z"
+        },
+        "Jayce/Q": {
+          "title": "Template:Data Jayce/To the Skies!",
+          "revid": 4073054,
+          "timestamp": "2026-10-02T12:20:13Z"
+        },
+        "Jayce/W": {
+          "title": "Template:Data Jayce/Lightning Field",
+          "revid": 3948933,
+          "timestamp": "2025-08-20T14:28:04Z"
+        },
+        "Jayce/E": {
+          "title": "Template:Data Jayce/Thundering Blow",
+          "revid": 3965179,
+          "timestamp": "2025-11-11T19:00:26Z"
+        },
+        "Jayce/R": {
+          "title": "Template:Data Jayce/Transform Mercury Cannon",
+          "revid": 3989867,
+          "timestamp": "2026-02-03T23:21:18Z"
+        },
+        "Jayce/P": {
+          "title": "Template:Data Jayce/Hextech Capacitor",
+          "revid": 4042868,
+          "timestamp": "2026-07-14T19:36:28Z"
+        },
+        "KSante/Q": {
+          "title": "Template:Data K'Sante/Ntofo Strikes",
+          "revid": 4007617,
+          "timestamp": "2026-04-12T07:31:29Z"
+        },
+        "KSante/W": {
+          "title": "Template:Data K'Sante/Path Maker",
+          "revid": 4095259,
+          "timestamp": "2026-11-17T22:56:14Z"
+        },
+        "KSante/E": {
+          "title": "Template:Data K'Sante/Footwork",
+          "revid": 4034698,
+          "timestamp": "2026-06-23T21:14:42Z"
+        },
+        "KSante/R": {
+          "title": "Template:Data K'Sante/All Out",
+          "revid": 4051537,
+          "timestamp": "2026-08-12T20:43:25Z"
+        },
+        "KSante/P": {
+          "title": "Template:Data K'Sante/Dauntless Instinct",
+          "revid": 4038388,
+          "timestamp": "2026-06-30T09:21:08Z"
+        },
+        "Kayle/Q": {
+          "title": "Template:Data Kayle/Radiant Blast",
+          "revid": 4092078,
+          "timestamp": "2026-11-03T21:28:46Z"
+        },
+        "Kayle/W": {
+          "title": "Template:Data Kayle/Celestial Blessing",
+          "revid": 3997873,
+          "timestamp": "2026-03-09T15:04:29Z"
+        },
+        "Kayle/E": {
+          "title": "Template:Data Kayle/Starfire Spellblade",
+          "revid": 3982990,
+          "timestamp": "2026-01-10T09:53:22Z"
+        },
+        "Kayle/R": {
+          "title": "Template:Data Kayle/Divine Judgment",
+          "revid": 4092077,
+          "timestamp": "2026-11-03T21:28:43Z"
+        },
+        "Kayle/P": {
+          "title": "Template:Data Kayle/Divine Ascent",
+          "revid": 4051190,
+          "timestamp": "2026-08-12T00:12:54Z"
+        },
+        "Kennen/Q": {
+          "title": "Template:Data Kennen/Thundering Shuriken",
+          "revid": 3936401,
+          "timestamp": "2025-07-24T16:45:55Z"
+        },
+        "Kennen/W": {
+          "title": "Template:Data Kennen/Electrical Surge",
+          "revid": 4057481,
+          "timestamp": "2026-08-27T09:17:16Z"
+        },
+        "Kennen/E": {
+          "title": "Template:Data Kennen/Lightning Rush",
+          "revid": 4078259,
+          "timestamp": "2026-10-06T20:44:36Z"
+        },
+        "Kennen/R": {
+          "title": "Template:Data Kennen/Slicing Maelstrom",
+          "revid": 4051345,
+          "timestamp": "2026-08-12T12:04:48Z"
+        },
+        "Kennen/P": {
+          "title": "Template:Data Kennen/Mark of the Storm",
+          "revid": 3932481,
+          "timestamp": "2025-07-19T00:51:10Z"
+        },
+        "Kled/Q": {
+          "title": "Template:Data Kled/Bear Trap on a Rope",
+          "revid": 4072610,
+          "timestamp": "2026-10-01T19:39:07Z"
+        },
+        "Kled/W": {
+          "title": "Template:Data Kled/Violent Tendencies",
+          "revid": 4072987,
+          "timestamp": "2026-10-02T01:03:31Z"
+        },
+        "Kled/E": {
+          "title": "Template:Data Kled/Jousting",
+          "revid": 4070349,
+          "timestamp": "2026-09-29T19:29:29Z"
+        },
+        "Kled/R": {
+          "title": "Template:Data Kled/Chaaaaaaaarge!!!",
+          "revid": 4093278,
+          "timestamp": "2026-11-09T23:28:02Z"
+        },
+        "Kled/P": {
+          "title": "Template:Data Kled/Skaarl the Cowardly Lizard",
+          "revid": 4058479,
+          "timestamp": "2026-09-03T17:35:19Z"
+        },
+        "Malphite/Q": {
+          "title": "Template:Data Malphite/Seismic Shard",
+          "revid": 4003493,
+          "timestamp": "2026-03-29T22:51:33Z"
+        },
+        "Malphite/W": {
+          "title": "Template:Data Malphite/Thunderclap",
+          "revid": 4091409,
+          "timestamp": "2026-10-30T15:25:24Z"
+        },
+        "Malphite/E": {
+          "title": "Template:Data Malphite/Ground Slam",
+          "revid": 3985874,
+          "timestamp": "2026-01-21T21:27:32Z"
+        },
+        "Malphite/R": {
+          "title": "Template:Data Malphite/Unstoppable Force",
+          "revid": 4074437,
+          "timestamp": "2026-10-03T19:39:24Z"
+        },
+        "Malphite/P": {
+          "title": "Template:Data Malphite/Granite Shield",
+          "revid": 3973718,
+          "timestamp": "2025-12-12T09:23:57Z"
+        },
+        "Mordekaiser/Q": {
+          "title": "Template:Data Mordekaiser/Obliterate",
+          "revid": 4078264,
+          "timestamp": "2026-10-06T20:47:39Z"
+        },
+        "Mordekaiser/W": {
+          "title": "Template:Data Mordekaiser/Indestructible",
+          "revid": 4016354,
+          "timestamp": "2026-05-10T19:48:19Z"
+        },
+        "Mordekaiser/E": {
+          "title": "Template:Data Mordekaiser/Death's Grasp",
+          "revid": 4070332,
+          "timestamp": "2026-09-29T18:36:13Z"
+        },
+        "Mordekaiser/R": {
+          "title": "Template:Data Mordekaiser/Realm of Death",
+          "revid": 4093177,
+          "timestamp": "2026-11-08T17:57:11Z"
+        },
+        "Mordekaiser/P": {
+          "title": "Template:Data Mordekaiser/Darkness Rise",
+          "revid": 4070051,
+          "timestamp": "2026-09-29T15:58:08Z"
+        },
+        "Nasus/Q": {
+          "title": "Template:Data Nasus/Siphoning Strike",
+          "revid": 4091418,
+          "timestamp": "2026-10-30T16:04:30Z"
+        },
+        "Nasus/W": {
+          "title": "Template:Data Nasus/Wither",
+          "revid": 4064193,
+          "timestamp": "2026-09-19T15:53:27Z"
+        },
+        "Nasus/E": {
+          "title": "Template:Data Nasus/Spirit Fire",
+          "revid": 4035787,
+          "timestamp": "2026-06-26T00:36:47Z"
+        },
+        "Nasus/R": {
+          "title": "Template:Data Nasus/Fury of the Sands",
+          "revid": 4007699,
+          "timestamp": "2026-04-12T12:12:24Z"
+        },
+        "Nasus/P": {
+          "title": "Template:Data Nasus/Soul Eater",
+          "revid": 4057470,
+          "timestamp": "2026-08-27T09:10:39Z"
+        },
+        "Ornn/Q": {
+          "title": "Template:Data Ornn/Volcanic Rupture",
+          "revid": 3998234,
+          "timestamp": "2026-03-10T20:08:53Z"
+        },
+        "Ornn/W": {
+          "title": "Template:Data Ornn/Bellows Breath",
+          "revid": 4096663,
+          "timestamp": "2026-11-22T20:25:18Z"
+        },
+        "Ornn/E": {
+          "title": "Template:Data Ornn/Searing Charge",
+          "revid": 4007982,
+          "timestamp": "2026-04-13T02:25:31Z"
+        },
+        "Ornn/R": {
+          "title": "Template:Data Ornn/Call of the Forge God",
+          "revid": 4007985,
+          "timestamp": "2026-04-13T02:32:34Z"
+        },
+        "Ornn/P": {
+          "title": "Template:Data Ornn/Living Forge",
+          "revid": 4089066,
+          "timestamp": "2026-10-22T20:31:26Z"
+        },
+        "Pantheon/Q": {
+          "title": "Template:Data Pantheon/Comet Spear",
+          "revid": 4016044,
+          "timestamp": "2026-05-09T02:04:16Z"
+        },
+        "Pantheon/W": {
+          "title": "Template:Data Pantheon/Shield Vault",
+          "revid": 4093080,
+          "timestamp": "2026-11-07T14:27:16Z"
+        },
+        "Pantheon/E": {
+          "title": "Template:Data Pantheon/Aegis Assault",
+          "revid": 4049965,
+          "timestamp": "2026-08-04T04:04:50Z"
+        },
+        "Pantheon/R": {
+          "title": "Template:Data Pantheon/Grand Starfall",
+          "revid": 4046502,
+          "timestamp": "2026-07-28T14:20:40Z"
+        },
+        "Pantheon/P": {
+          "title": "Template:Data Pantheon/Mortal Will",
+          "revid": 3963570,
+          "timestamp": "2025-11-05T11:52:49Z"
+        },
+        "Poppy/Q": {
+          "title": "Template:Data Poppy/Hammer Shock",
+          "revid": 4064860,
+          "timestamp": "2026-09-22T19:10:26Z"
+        },
+        "Poppy/W": {
+          "title": "Template:Data Poppy/Steadfast Presence",
+          "revid": 4051176,
+          "timestamp": "2026-08-11T20:34:04Z"
+        },
+        "Poppy/E": {
+          "title": "Template:Data Poppy/Heroic Charge",
+          "revid": 3946254,
+          "timestamp": "2025-08-13T15:52:54Z"
+        },
+        "Poppy/R": {
+          "title": "Template:Data Poppy/Keeper's Verdict",
+          "revid": 4007992,
+          "timestamp": "2026-04-13T02:45:16Z"
+        },
+        "Poppy/P": {
+          "title": "Template:Data Poppy/Iron Ambassador",
+          "revid": 3994225,
+          "timestamp": "2026-02-26T23:08:02Z"
+        },
+        "Renekton/Q": {
+          "title": "Template:Data Renekton/Cull the Meek",
+          "revid": 4008014,
+          "timestamp": "2026-04-13T03:35:33Z"
+        },
+        "Renekton/W": {
+          "title": "Template:Data Renekton/Ruthless Predator",
+          "revid": 4065616,
+          "timestamp": "2026-09-23T19:37:45Z"
+        },
+        "Renekton/E": {
+          "title": "Template:Data Renekton/Slice and Dice",
+          "revid": 3943397,
+          "timestamp": "2025-08-08T18:04:56Z"
+        },
+        "Renekton/R": {
+          "title": "Template:Data Renekton/Dominus",
+          "revid": 3963895,
+          "timestamp": "2025-11-07T10:15:32Z"
+        },
+        "Renekton/P": {
+          "title": "Template:Data Renekton/Reign of Anger",
+          "revid": 3961774,
+          "timestamp": "2025-10-29T04:36:45Z"
+        },
+        "Riven/Q": {
+          "title": "Template:Data Riven/Broken Wings",
+          "revid": 4025373,
+          "timestamp": "2026-06-05T15:05:11Z"
+        },
+        "Riven/W": {
+          "title": "Template:Data Riven/Ki Burst",
+          "revid": 4024218,
+          "timestamp": "2026-05-30T15:30:49Z"
+        },
+        "Riven/E": {
+          "title": "Template:Data Riven/Valor",
+          "revid": 3959341,
+          "timestamp": "2025-10-13T20:20:07Z"
+        },
+        "Riven/R": {
+          "title": "Template:Data Riven/Blade of the Exile",
+          "revid": 4046587,
+          "timestamp": "2026-07-28T20:03:18Z"
+        },
+        "Riven/P": {
+          "title": "Template:Data Riven/Runic Blade",
+          "revid": 4091406,
+          "timestamp": "2026-10-30T14:54:09Z"
+        },
+        "Rumble/Q": {
+          "title": "Template:Data Rumble/Flamespitter",
+          "revid": 4034705,
+          "timestamp": "2026-06-23T21:21:04Z"
+        },
+        "Rumble/W": {
+          "title": "Template:Data Rumble/Scrap Shield",
+          "revid": 3923327,
+          "timestamp": "2025-07-05T02:04:38Z"
+        },
+        "Rumble/E": {
+          "title": "Template:Data Rumble/Electro Harpoon",
+          "revid": 4008020,
+          "timestamp": "2026-04-13T03:44:16Z"
+        },
+        "Rumble/R": {
+          "title": "Template:Data Rumble/The Equalizer",
+          "revid": 4092084,
+          "timestamp": "2026-11-03T21:30:46Z"
+        },
+        "Rumble/P": {
+          "title": "Template:Data Rumble/Junkyard Titan",
+          "revid": 4064861,
+          "timestamp": "2026-09-22T19:11:10Z"
+        },
+        "Sett/Q": {
+          "title": "Template:Data Sett/Knuckle Down",
+          "revid": 4093123,
+          "timestamp": "2026-11-07T21:38:10Z"
+        },
+        "Sett/W": {
+          "title": "Template:Data Sett/Haymaker",
+          "revid": 4008036,
+          "timestamp": "2026-04-13T04:12:41Z"
+        },
+        "Sett/E": {
+          "title": "Template:Data Sett/Facebreaker",
+          "revid": 4013095,
+          "timestamp": "2026-04-28T17:50:24Z"
+        },
+        "Sett/R": {
+          "title": "Template:Data Sett/The Show Stopper",
+          "revid": 3936244,
+          "timestamp": "2025-07-24T11:05:56Z"
+        },
+        "Sett/P": {
+          "title": "Template:Data Sett/Pit Grit",
+          "revid": 4085310,
+          "timestamp": "2026-10-14T20:42:18Z"
+        },
+        "Shen/Q": {
+          "title": "Template:Data Shen/Twilight Assault",
+          "revid": 4092085,
+          "timestamp": "2026-11-03T21:31:08Z"
+        },
+        "Shen/W": {
+          "title": "Template:Data Shen/Spirit's Refuge",
+          "revid": 3977238,
+          "timestamp": "2025-12-18T16:34:14Z"
+        },
+        "Shen/E": {
+          "title": "Template:Data Shen/Shadow Dash",
+          "revid": 4007754,
+          "timestamp": "2026-04-12T14:09:29Z"
+        },
+        "Shen/R": {
+          "title": "Template:Data Shen/Stand United",
+          "revid": 4004939,
+          "timestamp": "2026-04-02T19:26:56Z"
+        },
+        "Shen/P": {
+          "title": "Template:Data Shen/Ki Barrier",
+          "revid": 3985839,
+          "timestamp": "2026-01-21T19:55:43Z"
+        },
+        "Singed/Q": {
+          "title": "Template:Data Singed/Poison Trail",
+          "revid": 4006737,
+          "timestamp": "2026-04-07T16:37:19Z"
+        },
+        "Singed/W": {
+          "title": "Template:Data Singed/Mega Adhesive",
+          "revid": 4001677,
+          "timestamp": "2026-03-22T11:27:51Z"
+        },
+        "Singed/E": {
+          "title": "Template:Data Singed/Fling",
+          "revid": 4026605,
+          "timestamp": "2026-06-10T02:27:22Z"
+        },
+        "Singed/R": {
+          "title": "Template:Data Singed/Insanity Potion",
+          "revid": 4005000,
+          "timestamp": "2026-04-03T16:01:54Z"
+        },
+        "Singed/P": {
+          "title": "Template:Data Singed/Noxious Slipstream",
+          "revid": 3985843,
+          "timestamp": "2026-01-21T20:18:22Z"
+        },
+        "Sion/Q": {
+          "title": "Template:Data Sion/Decimating Smash",
+          "revid": 4095481,
+          "timestamp": "2026-11-18T14:28:03Z"
+        },
+        "Sion/W": {
+          "title": "Template:Data Sion/Soul Furnace",
+          "revid": 4034710,
+          "timestamp": "2026-06-23T21:23:55Z"
+        },
+        "Sion/E": {
+          "title": "Template:Data Sion/Roar of the Slayer",
+          "revid": 4008040,
+          "timestamp": "2026-04-13T04:29:14Z"
+        },
+        "Sion/R": {
+          "title": "Template:Data Sion/Unstoppable Onslaught",
+          "revid": 4088520,
+          "timestamp": "2026-10-21T17:29:54Z"
+        },
+        "Sion/P": {
+          "title": "Template:Data Sion/Glory in Death",
+          "revid": 4058210,
+          "timestamp": "2026-09-02T08:02:28Z"
+        },
+        "TahmKench/Q": {
+          "title": "Template:Data Tahm Kench/Tongue Lash",
+          "revid": 4078270,
+          "timestamp": "2026-10-06T20:51:17Z"
+        },
+        "TahmKench/W": {
+          "title": "Template:Data Tahm Kench/Abyssal Dive",
+          "revid": 4020963,
+          "timestamp": "2026-05-20T18:53:23Z"
+        },
+        "TahmKench/E": {
+          "title": "Template:Data Tahm Kench/Thick Skin",
+          "revid": 4021898,
+          "timestamp": "2026-05-21T19:49:09Z"
+        },
+        "TahmKench/R": {
+          "title": "Template:Data Tahm Kench/Devour",
+          "revid": 4063964,
+          "timestamp": "2026-09-18T17:09:08Z"
+        },
+        "TahmKench/P": {
+          "title": "Template:Data Tahm Kench/An Acquired Taste",
+          "revid": 4008458,
+          "timestamp": "2026-04-14T19:19:10Z"
+        },
+        "Teemo/Q": {
+          "title": "Template:Data Teemo/Blinding Dart",
+          "revid": 3948425,
+          "timestamp": "2025-08-19T15:37:23Z"
+        },
+        "Teemo/W": {
+          "title": "Template:Data Teemo/Move Quick",
+          "revid": 4010102,
+          "timestamp": "2026-04-18T15:10:43Z"
+        },
+        "Teemo/E": {
+          "title": "Template:Data Teemo/Toxic Shot",
+          "revid": 4062253,
+          "timestamp": "2026-09-13T11:43:42Z"
+        },
+        "Teemo/R": {
+          "title": "Template:Data Teemo/Noxious Trap",
+          "revid": 4015245,
+          "timestamp": "2026-05-03T21:15:42Z"
+        },
+        "Teemo/P": {
+          "title": "Template:Data Teemo/Guerrilla Warfare",
+          "revid": 4010103,
+          "timestamp": "2026-04-18T15:10:56Z"
+        },
+        "Trundle/Q": {
+          "title": "Template:Data Trundle/Chomp",
+          "revid": 3949665,
+          "timestamp": "2025-08-25T00:26:48Z"
+        },
+        "Trundle/W": {
+          "title": "Template:Data Trundle/Frozen Domain",
+          "revid": 4057475,
+          "timestamp": "2026-08-27T09:14:13Z"
+        },
+        "Trundle/E": {
+          "title": "Template:Data Trundle/Pillar of Ice",
+          "revid": 4008207,
+          "timestamp": "2026-04-14T05:38:14Z"
+        },
+        "Trundle/R": {
+          "title": "Template:Data Trundle/Subjugate",
+          "revid": 4015247,
+          "timestamp": "2026-05-03T21:19:54Z"
+        },
+        "Trundle/P": {
+          "title": "Template:Data Trundle/King's Tribute",
+          "revid": 3986655,
+          "timestamp": "2026-01-22T20:24:02Z"
+        },
+        "Tryndamere/Q": {
+          "title": "Template:Data Tryndamere/Bloodlust",
+          "revid": 4058457,
+          "timestamp": "2026-09-03T07:27:13Z"
+        },
+        "Tryndamere/W": {
+          "title": "Template:Data Tryndamere/Mocking Shout",
+          "revid": 4052438,
+          "timestamp": "2026-08-19T02:02:48Z"
+        },
+        "Tryndamere/E": {
+          "title": "Template:Data Tryndamere/Spinning Slash",
+          "revid": 4007759,
+          "timestamp": "2026-04-12T14:14:27Z"
+        },
+        "Tryndamere/R": {
+          "title": "Template:Data Tryndamere/Undying Rage",
+          "revid": 4018945,
+          "timestamp": "2026-05-16T02:23:17Z"
+        },
+        "Tryndamere/P": {
+          "title": "Template:Data Tryndamere/Battle Fury",
+          "revid": 4041166,
+          "timestamp": "2026-07-07T23:47:59Z"
+        },
+        "Urgot/Q": {
+          "title": "Template:Data Urgot/Corrosive Charge",
+          "revid": 3952903,
+          "timestamp": "2025-09-10T13:16:17Z"
+        },
+        "Urgot/W": {
+          "title": "Template:Data Urgot/Purge",
+          "revid": 4058781,
+          "timestamp": "2026-09-05T11:51:40Z"
+        },
+        "Urgot/E": {
+          "title": "Template:Data Urgot/Disdain",
+          "revid": 4008211,
+          "timestamp": "2026-04-14T05:42:53Z"
+        },
+        "Urgot/R": {
+          "title": "Template:Data Urgot/Fear Beyond Death",
+          "revid": 4098552,
+          "timestamp": "2026-11-30T23:23:14Z"
+        },
+        "Urgot/P": {
+          "title": "Template:Data Urgot/Echoing Flames",
+          "revid": 4051193,
+          "timestamp": "2026-08-12T00:23:15Z"
+        },
+        "Vladimir/Q": {
+          "title": "Template:Data Vladimir/Transfusion",
+          "revid": 3997094,
+          "timestamp": "2026-03-06T17:23:54Z"
+        },
+        "Vladimir/W": {
+          "title": "Template:Data Vladimir/Sanguine Pool",
+          "revid": 4034923,
+          "timestamp": "2026-06-24T05:29:20Z"
+        },
+        "Vladimir/E": {
+          "title": "Template:Data Vladimir/Tides of Blood",
+          "revid": 3853799,
+          "timestamp": "2025-01-17T17:25:10Z"
+        },
+        "Vladimir/R": {
+          "title": "Template:Data Vladimir/Hemoplague",
+          "revid": 4039794,
+          "timestamp": "2026-07-05T11:15:06Z"
+        },
+        "Vladimir/P": {
+          "title": "Template:Data Vladimir/Crimson Pact",
+          "revid": 4073468,
+          "timestamp": "2026-10-02T20:04:37Z"
+        },
+        "Volibear/Q": {
+          "title": "Template:Data Volibear/Thundering Smash",
+          "revid": 4046590,
+          "timestamp": "2026-07-28T20:04:26Z"
+        },
+        "Volibear/W": {
+          "title": "Template:Data Volibear/Frenzied Maul",
+          "revid": 4008612,
+          "timestamp": "2026-04-15T00:24:14Z"
+        },
+        "Volibear/E": {
+          "title": "Template:Data Volibear/Sky Splitter",
+          "revid": 4008614,
+          "timestamp": "2026-04-15T00:24:38Z"
+        },
+        "Volibear/R": {
+          "title": "Template:Data Volibear/Stormbringer",
+          "revid": 4007765,
+          "timestamp": "2026-04-12T14:23:38Z"
+        },
+        "Volibear/P": {
+          "title": "Template:Data Volibear/The Relentless Storm",
+          "revid": 4064866,
+          "timestamp": "2026-09-22T19:12:59Z"
+        },
+        "MonkeyKing/Q": {
+          "title": "Template:Data Wukong/Crushing Blow",
+          "revid": 4091419,
+          "timestamp": "2026-10-30T16:05:22Z"
+        },
+        "MonkeyKing/W": {
+          "title": "Template:Data Wukong/Warrior Trickster",
+          "revid": 4016976,
+          "timestamp": "2026-05-13T14:34:17Z"
+        },
+        "MonkeyKing/E": {
+          "title": "Template:Data Wukong/Nimbus Strike",
+          "revid": 4021858,
+          "timestamp": "2026-05-21T18:42:42Z"
+        },
+        "MonkeyKing/R": {
+          "title": "Template:Data Wukong/Cyclone",
+          "revid": 4021867,
+          "timestamp": "2026-05-21T18:57:24Z"
+        },
+        "MonkeyKing/P": {
+          "title": "Template:Data Wukong/Stone Skin",
+          "revid": 4088382,
+          "timestamp": "2026-10-20T23:53:16Z"
+        },
+        "Yone/Q": {
+          "title": "Template:Data Yone/Mortal Steel",
+          "revid": 4093864,
+          "timestamp": "2026-11-13T22:38:17Z"
+        },
+        "Yone/W": {
+          "title": "Template:Data Yone/Spirit Cleave",
+          "revid": 4066502,
+          "timestamp": "2026-09-25T04:22:24Z"
+        },
+        "Yone/E": {
+          "title": "Template:Data Yone/Soul Unbound",
+          "revid": 4093305,
+          "timestamp": "2026-11-10T15:52:48Z"
+        },
+        "Yone/R": {
+          "title": "Template:Data Yone/Fate Sealed",
+          "revid": 4009198,
+          "timestamp": "2026-04-16T00:22:53Z"
+        },
+        "Yone/P": {
+          "title": "Template:Data Yone/Way of the Hunter",
+          "revid": 4088438,
+          "timestamp": "2026-10-21T01:21:08Z"
+        },
+        "Yorick/Q": {
+          "title": "Template:Data Yorick/Last Rites",
+          "revid": 4001491,
+          "timestamp": "2026-03-20T23:10:28Z"
+        },
+        "Yorick/W": {
+          "title": "Template:Data Yorick/Dark Procession",
+          "revid": 4096908,
+          "timestamp": "2026-11-24T15:45:01Z"
+        },
+        "Yorick/E": {
+          "title": "Template:Data Yorick/Mourning Mist",
+          "revid": 4046036,
+          "timestamp": "2026-07-27T08:12:29Z"
+        },
+        "Yorick/R": {
+          "title": "Template:Data Yorick/Eulogy of the Isles",
+          "revid": 3972823,
+          "timestamp": "2025-12-07T12:55:27Z"
+        },
+        "Yorick/P": {
+          "title": "Template:Data Yorick/Shepherd of Souls",
+          "revid": 4008645,
+          "timestamp": "2026-04-15T00:40:10Z"
+        },
+        "Akali/Q": {
+          "title": "Template:Data Akali/Five Point Strike",
+          "revid": 4074596,
+          "timestamp": "2026-10-03T20:58:17Z"
+        },
+        "Akali/W": {
+          "title": "Template:Data Akali/Twilight Shroud",
+          "revid": 4007406,
+          "timestamp": "2026-04-11T16:41:19Z"
+        },
+        "Akali/E": {
+          "title": "Template:Data Akali/Shuriken Flip",
+          "revid": 4074602,
+          "timestamp": "2026-10-03T21:14:41Z"
+        },
+        "Akali/R": {
+          "title": "Template:Data Akali/Perfect Execution",
+          "revid": 4074605,
+          "timestamp": "2026-10-03T21:16:12Z"
+        },
+        "Akali/P": {
+          "title": "Template:Data Akali/Assassin's Mark",
+          "revid": 4074464,
+          "timestamp": "2026-10-03T20:00:57Z"
+        },
+        "Aurora/Q": {
+          "title": "Template:Data Aurora/Twofold Hex",
+          "revid": 4021922,
+          "timestamp": "2026-05-21T23:55:16Z"
+        },
+        "Aurora/W": {
+          "title": "Template:Data Aurora/Across the Veil",
+          "revid": 4007570,
+          "timestamp": "2026-04-12T06:35:42Z"
+        },
+        "Aurora/E": {
+          "title": "Template:Data Aurora/The Weirding",
+          "revid": 4064843,
+          "timestamp": "2026-09-22T19:03:41Z"
+        },
+        "Aurora/R": {
+          "title": "Template:Data Aurora/Between Worlds",
+          "revid": 4093073,
+          "timestamp": "2026-11-07T14:08:41Z"
+        },
+        "Aurora/P": {
+          "title": "Template:Data Aurora/Spirit Abjuration",
+          "revid": 4064315,
+          "timestamp": "2026-09-21T01:47:28Z"
+        },
+        "Cassiopeia/Q": {
+          "title": "Template:Data Cassiopeia/Noxious Blast",
+          "revid": 4060358,
+          "timestamp": "2026-09-09T19:54:48Z"
+        },
+        "Cassiopeia/W": {
+          "title": "Template:Data Cassiopeia/Miasma",
+          "revid": 3936292,
+          "timestamp": "2025-07-24T12:30:58Z"
+        },
+        "Cassiopeia/E": {
+          "title": "Template:Data Cassiopeia/Twin Fang",
+          "revid": 4064399,
+          "timestamp": "2026-09-21T15:19:40Z"
+        },
+        "Cassiopeia/R": {
+          "title": "Template:Data Cassiopeia/Petrifying Gaze",
+          "revid": 4060360,
+          "timestamp": "2026-09-09T19:55:47Z"
+        },
+        "Cassiopeia/P": {
+          "title": "Template:Data Cassiopeia/Serpentine Grace",
+          "revid": 4060357,
+          "timestamp": "2026-09-09T19:54:03Z"
+        },
+        "Corki/Q": {
+          "title": "Template:Data Corki/Phosphorus Bomb",
+          "revid": 4007588,
+          "timestamp": "2026-04-12T06:50:59Z"
+        },
+        "Corki/W": {
+          "title": "Template:Data Corki/Valkyrie",
+          "revid": 4007589,
+          "timestamp": "2026-04-12T06:52:18Z"
+        },
+        "Corki/E": {
+          "title": "Template:Data Corki/Gatling Gun",
+          "revid": 3948411,
+          "timestamp": "2025-08-19T14:25:04Z"
+        },
+        "Corki/R": {
+          "title": "Template:Data Corki/Missile Barrage",
+          "revid": 4092076,
+          "timestamp": "2026-11-03T21:28:12Z"
+        },
+        "Corki/P": {
+          "title": "Template:Data Corki/Hextech Munitions",
+          "revid": 4050625,
+          "timestamp": "2026-08-08T15:34:39Z"
+        },
+        "Diana/Q": {
+          "title": "Template:Data Diana/Crescent Strike",
+          "revid": 4007592,
+          "timestamp": "2026-04-12T06:56:56Z"
+        },
+        "Diana/W": {
+          "title": "Template:Data Diana/Pale Cascade",
+          "revid": 4096352,
+          "timestamp": "2026-11-22T01:07:29Z"
+        },
+        "Diana/E": {
+          "title": "Template:Data Diana/Lunar Rush",
+          "revid": 3937024,
+          "timestamp": "2025-07-27T22:08:48Z"
+        },
+        "Diana/R": {
+          "title": "Template:Data Diana/Moonfall",
+          "revid": 4007593,
+          "timestamp": "2026-04-12T06:58:43Z"
+        },
+        "Diana/P": {
+          "title": "Template:Data Diana/Moonsilver Blade",
+          "revid": 4047026,
+          "timestamp": "2026-07-29T00:30:52Z"
+        },
+        "Elise/Q": {
+          "title": "Template:Data Elise/Neurotoxin",
+          "revid": 3982568,
+          "timestamp": "2026-01-09T09:07:09Z"
+        },
+        "Elise/W": {
+          "title": "Template:Data Elise/Volatile Spiderling",
+          "revid": 3906822,
+          "timestamp": "2025-06-06T05:33:18Z"
+        },
+        "Elise/E": {
+          "title": "Template:Data Elise/Cocoon",
+          "revid": 3906643,
+          "timestamp": "2025-06-06T04:36:51Z"
+        },
+        "Elise/R": {
+          "title": "Template:Data Elise/Spider Form / Human Form",
+          "revid": 3979322,
+          "timestamp": "2025-12-26T13:55:00Z"
+        },
+        "Elise/P": {
+          "title": "Template:Data Elise/Spider Queen",
+          "revid": 4064845,
+          "timestamp": "2026-09-22T19:05:37Z"
+        },
+        "Fizz/Q": {
+          "title": "Template:Data Fizz/Urchin Strike",
+          "revid": 3948968,
+          "timestamp": "2025-08-20T15:07:12Z"
+        },
+        "Fizz/W": {
+          "title": "Template:Data Fizz/Seastone Trident",
+          "revid": 4015181,
+          "timestamp": "2026-05-03T16:22:19Z"
+        },
+        "Fizz/E": {
+          "title": "Template:Data Fizz/Playful",
+          "revid": 4008451,
+          "timestamp": "2026-04-14T19:15:38Z"
+        },
+        "Fizz/R": {
+          "title": "Template:Data Fizz/Chum the Waters",
+          "revid": 4010638,
+          "timestamp": "2026-04-19T21:45:27Z"
+        },
+        "Fizz/P": {
+          "title": "Template:Data Fizz/Nimble Fighter",
+          "revid": 4042251,
+          "timestamp": "2026-07-13T11:47:29Z"
+        },
+        "Hecarim/Q": {
+          "title": "Template:Data Hecarim/Rampage",
+          "revid": 3989863,
+          "timestamp": "2026-02-03T23:19:46Z"
+        },
+        "Hecarim/W": {
+          "title": "Template:Data Hecarim/Spirit of Dread",
+          "revid": 4061151,
+          "timestamp": "2026-09-11T06:52:35Z"
+        },
+        "Hecarim/E": {
+          "title": "Template:Data Hecarim/Devastating Charge",
+          "revid": 3959924,
+          "timestamp": "2025-10-18T11:52:09Z"
+        },
+        "Hecarim/R": {
+          "title": "Template:Data Hecarim/Onslaught of Shadows",
+          "revid": 4007604,
+          "timestamp": "2026-04-12T07:13:41Z"
+        },
+        "Hecarim/P": {
+          "title": "Template:Data Hecarim/Warpath",
+          "revid": 3985372,
+          "timestamp": "2026-01-19T22:34:25Z"
+        },
+        "Heimerdinger/Q": {
+          "title": "Template:Data Heimerdinger/H-28G Evolution Turret",
+          "revid": 4036534,
+          "timestamp": "2026-06-27T10:23:36Z"
+        },
+        "Heimerdinger/W": {
+          "title": "Template:Data Heimerdinger/Hextech Micro-Rockets",
+          "revid": 3989864,
+          "timestamp": "2026-02-03T23:20:06Z"
+        },
+        "Heimerdinger/E": {
+          "title": "Template:Data Heimerdinger/CH-2 Electron Storm Grenade",
+          "revid": 4022980,
+          "timestamp": "2026-05-27T21:13:19Z"
+        },
+        "Heimerdinger/R": {
+          "title": "Template:Data Heimerdinger/UPGRADE!!!",
+          "revid": 4006857,
+          "timestamp": "2026-04-08T00:22:23Z"
+        },
+        "Heimerdinger/P": {
+          "title": "Template:Data Heimerdinger/Hextech Affinity",
+          "revid": 3428651,
+          "timestamp": "2022-06-18T06:40:53Z"
+        },
+        "Karma/Q": {
+          "title": "Template:Data Karma/Inner Flame",
+          "revid": 3875842,
+          "timestamp": "2025-03-19T09:48:06Z"
+        },
+        "Karma/W": {
+          "title": "Template:Data Karma/Focused Resolve",
+          "revid": 3968365,
+          "timestamp": "2025-11-19T20:45:33Z"
+        },
+        "Karma/E": {
+          "title": "Template:Data Karma/Inspire",
+          "revid": 4008449,
+          "timestamp": "2026-04-14T19:14:51Z"
+        },
+        "Karma/R": {
+          "title": "Template:Data Karma/Mantra",
+          "revid": 4005102,
+          "timestamp": "2026-04-03T21:44:38Z"
+        },
+        "Karma/P": {
+          "title": "Template:Data Karma/Gathering Fire",
+          "revid": 3985386,
+          "timestamp": "2026-01-20T00:26:28Z"
+        },
+        "LeeSin/Q": {
+          "title": "Template:Data Lee Sin/Sonic Wave",
+          "revid": 4070797,
+          "timestamp": "2026-09-30T14:44:14Z"
+        },
+        "LeeSin/W": {
+          "title": "Template:Data Lee Sin/Safeguard",
+          "revid": 4088339,
+          "timestamp": "2026-10-20T23:28:07Z"
+        },
+        "LeeSin/E": {
+          "title": "Template:Data Lee Sin/Tempest",
+          "revid": 4016969,
+          "timestamp": "2026-05-13T14:29:37Z"
+        },
+        "LeeSin/R": {
+          "title": "Template:Data Lee Sin/Dragon's Rage",
+          "revid": 4088340,
+          "timestamp": "2026-10-20T23:28:17Z"
+        },
+        "LeeSin/P": {
+          "title": "Template:Data Lee Sin/Flurry",
+          "revid": 4015078,
+          "timestamp": "2026-05-02T19:41:57Z"
+        },
+        "Lillia/Q": {
+          "title": "Template:Data Lillia/Blooming Blows",
+          "revid": 4007646,
+          "timestamp": "2026-04-12T09:59:43Z"
+        },
+        "Lillia/W": {
+          "title": "Template:Data Lillia/Watch Out! Eep!",
+          "revid": 4007660,
+          "timestamp": "2026-04-12T10:19:38Z"
+        },
+        "Lillia/E": {
+          "title": "Template:Data Lillia/Swirlseed",
+          "revid": 4007662,
+          "timestamp": "2026-04-12T10:23:25Z"
+        },
+        "Lillia/R": {
+          "title": "Template:Data Lillia/Lilting Lullaby",
+          "revid": 4078262,
+          "timestamp": "2026-10-06T20:46:52Z"
+        },
+        "Lillia/P": {
+          "title": "Template:Data Lillia/Dream-Laden Bough",
+          "revid": 4038402,
+          "timestamp": "2026-06-30T09:40:52Z"
+        },
+        "Lissandra/Q": {
+          "title": "Template:Data Lissandra/Ice Shard",
+          "revid": 4007664,
+          "timestamp": "2026-04-12T10:26:56Z"
+        },
+        "Lissandra/W": {
+          "title": "Template:Data Lissandra/Ring of Frost",
+          "revid": 3936419,
+          "timestamp": "2025-07-24T17:33:52Z"
+        },
+        "Lissandra/E": {
+          "title": "Template:Data Lissandra/Glacial Path",
+          "revid": 4050877,
+          "timestamp": "2026-08-09T21:20:36Z"
+        },
+        "Lissandra/R": {
+          "title": "Template:Data Lissandra/Frozen Tomb",
+          "revid": 4017996,
+          "timestamp": "2026-05-14T13:55:57Z"
+        },
+        "Lissandra/P": {
+          "title": "Template:Data Lissandra/Iceborn Subjugation",
+          "revid": 4038403,
+          "timestamp": "2026-06-30T09:42:38Z"
+        },
+        "Lucian/Q": {
+          "title": "Template:Data Lucian/Piercing Light",
+          "revid": 4064855,
+          "timestamp": "2026-09-22T19:08:58Z"
+        },
+        "Lucian/W": {
+          "title": "Template:Data Lucian/Ardent Blaze",
+          "revid": 3594941,
+          "timestamp": "2023-09-12T19:08:23Z"
+        },
+        "Lucian/E": {
+          "title": "Template:Data Lucian/Relentless Pursuit",
+          "revid": 4008455,
+          "timestamp": "2026-04-14T19:17:14Z"
+        },
+        "Lucian/R": {
+          "title": "Template:Data Lucian/The Culling",
+          "revid": 4007670,
+          "timestamp": "2026-04-12T10:40:21Z"
+        },
+        "Lucian/P": {
+          "title": "Template:Data Lucian/Lightslinger",
+          "revid": 4064854,
+          "timestamp": "2026-09-22T19:08:49Z"
+        },
+        "Neeko/Q": {
+          "title": "Template:Data Neeko/Blooming Burst",
+          "revid": 3961205,
+          "timestamp": "2025-10-26T14:29:11Z"
+        },
+        "Neeko/W": {
+          "title": "Template:Data Neeko/Shapesplitter",
+          "revid": 4098425,
+          "timestamp": "2026-11-30T13:47:54Z"
+        },
+        "Neeko/E": {
+          "title": "Template:Data Neeko/Tangle-Barbs",
+          "revid": 4090101,
+          "timestamp": "2026-10-24T23:23:37Z"
+        },
+        "Neeko/R": {
+          "title": "Template:Data Neeko/Pop Blossom",
+          "revid": 4058467,
+          "timestamp": "2026-09-03T11:53:13Z"
+        },
+        "Neeko/P": {
+          "title": "Template:Data Neeko/Inherent Glamour",
+          "revid": 4049951,
+          "timestamp": "2026-08-04T00:42:16Z"
+        },
+        "Nocturne/Q": {
+          "title": "Template:Data Nocturne/Duskbringer",
+          "revid": 4026429,
+          "timestamp": "2026-06-09T21:53:27Z"
+        },
+        "Nocturne/W": {
+          "title": "Template:Data Nocturne/Shroud of Darkness",
+          "revid": 3948584,
+          "timestamp": "2025-08-19T17:40:10Z"
+        },
+        "Nocturne/E": {
+          "title": "Template:Data Nocturne/Unspeakable Horror",
+          "revid": 4015219,
+          "timestamp": "2026-05-03T19:25:43Z"
+        },
+        "Nocturne/R": {
+          "title": "Template:Data Nocturne/Paranoia",
+          "revid": 4064858,
+          "timestamp": "2026-09-22T19:10:01Z"
+        },
+        "Nocturne/P": {
+          "title": "Template:Data Nocturne/Umbra Blades",
+          "revid": 4007794,
+          "timestamp": "2026-04-12T15:46:39Z"
+        },
+        "Olaf/Q": {
+          "title": "Template:Data Olaf/Undertow",
+          "revid": 4068141,
+          "timestamp": "2026-09-27T07:08:25Z"
+        },
+        "Olaf/W": {
+          "title": "Template:Data Olaf/Tough It Out",
+          "revid": 4033201,
+          "timestamp": "2026-06-21T16:57:34Z"
+        },
+        "Olaf/E": {
+          "title": "Template:Data Olaf/Reckless Swing",
+          "revid": 4060268,
+          "timestamp": "2026-09-09T15:03:05Z"
+        },
+        "Olaf/R": {
+          "title": "Template:Data Olaf/Ragnarok",
+          "revid": 3939795,
+          "timestamp": "2025-07-31T07:57:40Z"
+        },
+        "Olaf/P": {
+          "title": "Template:Data Olaf/Berserker Rage",
+          "revid": 4046494,
+          "timestamp": "2026-07-28T13:28:38Z"
+        },
+        "Quinn/Q": {
+          "title": "Template:Data Quinn/Blinding Assault",
+          "revid": 4056272,
+          "timestamp": "2026-08-24T23:08:19Z"
+        },
+        "Quinn/W": {
+          "title": "Template:Data Quinn/Heightened Senses",
+          "revid": 4096909,
+          "timestamp": "2026-11-24T15:45:41Z"
+        },
+        "Quinn/E": {
+          "title": "Template:Data Quinn/Vault",
+          "revid": 4024768,
+          "timestamp": "2026-06-03T00:51:11Z"
+        },
+        "Quinn/R": {
+          "title": "Template:Data Quinn/Behind Enemy Lines",
+          "revid": 4021953,
+          "timestamp": "2026-05-22T15:43:49Z"
+        },
+        "Quinn/P": {
+          "title": "Template:Data Quinn/Harrier",
+          "revid": 4024765,
+          "timestamp": "2026-06-03T00:49:03Z"
+        },
+        "Rengar/Q": {
+          "title": "Template:Data Rengar/Savagery",
+          "revid": 4052789,
+          "timestamp": "2026-08-20T02:56:07Z"
+        },
+        "Rengar/W": {
+          "title": "Template:Data Rengar/Battle Roar",
+          "revid": 4093217,
+          "timestamp": "2026-11-09T11:53:15Z"
+        },
+        "Rengar/E": {
+          "title": "Template:Data Rengar/Bola Strike",
+          "revid": 4009137,
+          "timestamp": "2026-04-15T21:28:51Z"
+        },
+        "Rengar/R": {
+          "title": "Template:Data Rengar/Thrill of the Hunt",
+          "revid": 4092808,
+          "timestamp": "2026-11-05T06:30:16Z"
+        },
+        "Rengar/P": {
+          "title": "Template:Data Rengar/Unseen Predator",
+          "revid": 4097997,
+          "timestamp": "2026-11-28T01:03:36Z"
+        },
+        "Ryze/Q": {
+          "title": "Template:Data Ryze/Overload",
+          "revid": 4088355,
+          "timestamp": "2026-10-20T23:34:52Z"
+        },
+        "Ryze/W": {
+          "title": "Template:Data Ryze/Rune Prison",
+          "revid": 4088356,
+          "timestamp": "2026-10-20T23:34:58Z"
+        },
+        "Ryze/E": {
+          "title": "Template:Data Ryze/Spell Flux",
+          "revid": 4064864,
+          "timestamp": "2026-09-22T19:12:17Z"
+        },
+        "Ryze/R": {
+          "title": "Template:Data Ryze/Realm Warp",
+          "revid": 4088357,
+          "timestamp": "2026-10-20T23:35:06Z"
+        },
+        "Ryze/P": {
+          "title": "Template:Data Ryze/Arcane Mastery",
+          "revid": 4059875,
+          "timestamp": "2026-09-08T14:46:22Z"
+        },
+        "Sejuani/Q": {
+          "title": "Template:Data Sejuani/Arctic Assault",
+          "revid": 4007753,
+          "timestamp": "2026-04-12T14:07:34Z"
+        },
+        "Sejuani/W": {
+          "title": "Template:Data Sejuani/Winter's Wrath",
+          "revid": 3971350,
+          "timestamp": "2025-12-02T21:36:37Z"
+        },
+        "Sejuani/E": {
+          "title": "Template:Data Sejuani/Permafrost",
+          "revid": 4061739,
+          "timestamp": "2026-09-12T06:22:45Z"
+        },
+        "Sejuani/R": {
+          "title": "Template:Data Sejuani/Glacial Prison",
+          "revid": 4008031,
+          "timestamp": "2026-04-13T04:03:51Z"
+        },
+        "Sejuani/P": {
+          "title": "Template:Data Sejuani/Fury of the North",
+          "revid": 4085306,
+          "timestamp": "2026-10-14T17:49:58Z"
+        },
+        "Smolder/Q": {
+          "title": "Template:Data Smolder/Super Scorcher Breath",
+          "revid": 4030432,
+          "timestamp": "2026-06-16T02:43:29Z"
+        },
+        "Smolder/W": {
+          "title": "Template:Data Smolder/Achooo!",
+          "revid": 4092086,
+          "timestamp": "2026-11-03T21:31:39Z"
+        },
+        "Smolder/E": {
+          "title": "Template:Data Smolder/Flap, Flap, Flap",
+          "revid": 4025347,
+          "timestamp": "2026-06-05T11:06:40Z"
+        },
+        "Smolder/R": {
+          "title": "Template:Data Smolder/MMOOOMMMM!",
+          "revid": 4078267,
+          "timestamp": "2026-10-06T20:50:36Z"
+        },
+        "Smolder/P": {
+          "title": "Template:Data Smolder/Dragon Practice",
+          "revid": 4078266,
+          "timestamp": "2026-10-06T20:50:06Z"
+        },
+        "Sylas/Q": {
+          "title": "Template:Data Sylas/Chain Lash",
+          "revid": 4046589,
+          "timestamp": "2026-07-28T20:03:55Z"
+        },
+        "Sylas/W": {
+          "title": "Template:Data Sylas/Kingslayer",
+          "revid": 4026459,
+          "timestamp": "2026-06-09T21:58:35Z"
+        },
+        "Sylas/E": {
+          "title": "Template:Data Sylas/Abscond",
+          "revid": 4007757,
+          "timestamp": "2026-04-12T14:11:31Z"
+        },
+        "Sylas/R": {
+          "title": "Template:Data Sylas/Hijack",
+          "revid": 4093074,
+          "timestamp": "2026-11-07T14:09:14Z"
+        },
+        "Sylas/P": {
+          "title": "Template:Data Sylas/Petricite Burst",
+          "revid": 4061737,
+          "timestamp": "2026-09-12T06:15:21Z"
+        },
+        "Swain/Q": {
+          "title": "Template:Data Swain/Death's Hand",
+          "revid": 4042686,
+          "timestamp": "2026-07-14T09:15:35Z"
+        },
+        "Swain/W": {
+          "title": "Template:Data Swain/Vision of Empire",
+          "revid": 4078269,
+          "timestamp": "2026-10-06T20:51:00Z"
+        },
+        "Swain/E": {
+          "title": "Template:Data Swain/Nevermove",
+          "revid": 4008056,
+          "timestamp": "2026-04-13T04:45:42Z"
+        },
+        "Swain/R": {
+          "title": "Template:Data Swain/Demonic Ascension",
+          "revid": 4020887,
+          "timestamp": "2026-05-20T17:55:28Z"
+        },
+        "Swain/P": {
+          "title": "Template:Data Swain/Ravenous Flock",
+          "revid": 4008055,
+          "timestamp": "2026-04-13T04:44:38Z"
+        },
+        "TwistedFate/Q": {
+          "title": "Template:Data Twisted Fate/Wild Cards",
+          "revid": 3950864,
+          "timestamp": "2025-08-31T01:31:17Z"
+        },
+        "TwistedFate/W": {
+          "title": "Template:Data Twisted Fate/Pick a Card",
+          "revid": 4004668,
+          "timestamp": "2026-04-02T01:25:16Z"
+        },
+        "TwistedFate/E": {
+          "title": "Template:Data Twisted Fate/Stacked Deck",
+          "revid": 3963571,
+          "timestamp": "2025-11-05T11:54:01Z"
+        },
+        "TwistedFate/R": {
+          "title": "Template:Data Twisted Fate/Destiny",
+          "revid": 4093198,
+          "timestamp": "2026-11-08T22:23:06Z"
+        },
+        "TwistedFate/P": {
+          "title": "Template:Data Twisted Fate/Loaded Dice",
+          "revid": 4005221,
+          "timestamp": "2026-04-04T06:08:39Z"
+        },
+        "Udyr/Q": {
+          "title": "Template:Data Udyr/Wilding Claw",
+          "revid": 4092828,
+          "timestamp": "2026-11-05T17:01:40Z"
+        },
+        "Udyr/W": {
+          "title": "Template:Data Udyr/Iron Mantle",
+          "revid": 4092822,
+          "timestamp": "2026-11-05T14:58:27Z"
+        },
+        "Udyr/E": {
+          "title": "Template:Data Udyr/Blazing Stampede",
+          "revid": 4052353,
+          "timestamp": "2026-08-17T17:19:39Z"
+        },
+        "Udyr/R": {
+          "title": "Template:Data Udyr/Wingborne Storm",
+          "revid": 4093276,
+          "timestamp": "2026-11-09T23:23:11Z"
+        },
+        "Udyr/P": {
+          "title": "Template:Data Udyr/Bridge Between",
+          "revid": 3983420,
+          "timestamp": "2026-01-12T02:24:27Z"
+        },
+        "Vayne/Q": {
+          "title": "Template:Data Vayne/Tumble",
+          "revid": 4078271,
+          "timestamp": "2026-10-06T20:51:31Z"
+        },
+        "Vayne/W": {
+          "title": "Template:Data Vayne/Silver Bolts",
+          "revid": 4057477,
+          "timestamp": "2026-08-27T09:14:42Z"
+        },
+        "Vayne/E": {
+          "title": "Template:Data Vayne/Condemn",
+          "revid": 4008541,
+          "timestamp": "2026-04-14T23:45:40Z"
+        },
+        "Vayne/R": {
+          "title": "Template:Data Vayne/Final Hour",
+          "revid": 3807995,
+          "timestamp": "2024-11-05T22:07:10Z"
+        },
+        "Vayne/P": {
+          "title": "Template:Data Vayne/Night Hunter",
+          "revid": 3920984,
+          "timestamp": "2025-06-28T00:17:28Z"
+        },
+        "Viego/Q": {
+          "title": "Template:Data Viego/Blade of the Ruined King",
+          "revid": 4067448,
+          "timestamp": "2026-09-26T02:26:23Z"
+        },
+        "Viego/W": {
+          "title": "Template:Data Viego/Spectral Maw",
+          "revid": 4008551,
+          "timestamp": "2026-04-14T23:54:40Z"
+        },
+        "Viego/E": {
+          "title": "Template:Data Viego/Harrowed Path",
+          "revid": 4091880,
+          "timestamp": "2026-11-02T07:38:29Z"
+        },
+        "Viego/R": {
+          "title": "Template:Data Viego/Heartbreaker",
+          "revid": 4001566,
+          "timestamp": "2026-03-21T13:42:34Z"
+        },
+        "Viego/P": {
+          "title": "Template:Data Viego/Sovereign's Domination",
+          "revid": 4063480,
+          "timestamp": "2026-09-16T02:48:58Z"
+        },
+        "Warwick/Q": {
+          "title": "Template:Data Warwick/Jaws of the Beast",
+          "revid": 4007380,
+          "timestamp": "2026-04-11T15:56:25Z"
+        },
+        "Warwick/W": {
+          "title": "Template:Data Warwick/Blood Hunt",
+          "revid": 4052302,
+          "timestamp": "2026-08-17T06:25:27Z"
+        },
+        "Warwick/E": {
+          "title": "Template:Data Warwick/Primal Howl",
+          "revid": 4047663,
+          "timestamp": "2026-07-30T08:58:13Z"
+        },
+        "Warwick/R": {
+          "title": "Template:Data Warwick/Infinite Duress",
+          "revid": 4052859,
+          "timestamp": "2026-08-20T21:49:21Z"
+        },
+        "Warwick/P": {
+          "title": "Template:Data Warwick/Eternal Hunger",
+          "revid": 4051829,
+          "timestamp": "2026-08-14T05:43:32Z"
+        },
+        "XinZhao/Q": {
+          "title": "Template:Data Xin Zhao/Three Talon Strike",
+          "revid": 4088383,
+          "timestamp": "2026-10-20T23:53:52Z"
+        },
+        "XinZhao/W": {
+          "title": "Template:Data Xin Zhao/Wind Becomes Lightning",
+          "revid": 4026481,
+          "timestamp": "2026-06-09T22:02:50Z"
+        },
+        "XinZhao/E": {
+          "title": "Template:Data Xin Zhao/Audacious Charge",
+          "revid": 4088384,
+          "timestamp": "2026-10-20T23:54:00Z"
+        },
+        "XinZhao/R": {
+          "title": "Template:Data Xin Zhao/Crescent Guard",
+          "revid": 4008632,
+          "timestamp": "2026-04-15T00:31:09Z"
+        },
+        "XinZhao/P": {
+          "title": "Template:Data Xin Zhao/Determination",
+          "revid": 4051470,
+          "timestamp": "2026-08-12T18:22:02Z"
+        },
+        "Yasuo/Q": {
+          "title": "Template:Data Yasuo/Steel Tempest",
+          "revid": 4093865,
+          "timestamp": "2026-11-13T22:38:18Z"
+        },
+        "Yasuo/W": {
+          "title": "Template:Data Yasuo/Wind Wall",
+          "revid": 4008635,
+          "timestamp": "2026-04-15T00:36:22Z"
+        },
+        "Yasuo/E": {
+          "title": "Template:Data Yasuo/Sweeping Blade",
+          "revid": 4008638,
+          "timestamp": "2026-04-15T00:36:53Z"
+        },
+        "Yasuo/R": {
+          "title": "Template:Data Yasuo/Last Breath",
+          "revid": 4027670,
+          "timestamp": "2026-06-12T17:55:41Z"
+        },
+        "Yasuo/P": {
+          "title": "Template:Data Yasuo/Way of the Wanderer",
+          "revid": 4051866,
+          "timestamp": "2026-08-14T12:16:09Z"
+        },
+        "Zac/Q": {
+          "title": "Template:Data Zac/Stretching Strikes",
+          "revid": 4008654,
+          "timestamp": "2026-04-15T00:51:01Z"
+        },
+        "Zac/W": {
+          "title": "Template:Data Zac/Unstable Matter",
+          "revid": 4022472,
+          "timestamp": "2026-05-25T18:31:40Z"
+        },
+        "Zac/E": {
+          "title": "Template:Data Zac/Elastic Slingshot",
+          "revid": 4046591,
+          "timestamp": "2026-07-28T20:04:38Z"
+        },
+        "Zac/R": {
+          "title": "Template:Data Zac/Let's Bounce!",
+          "revid": 4013080,
+          "timestamp": "2026-04-28T17:03:41Z"
+        },
+        "Zac/P": {
+          "title": "Template:Data Zac/Cell Division",
+          "revid": 4061399,
+          "timestamp": "2026-09-11T22:20:21Z"
+        },
+        "Zed/Q": {
+          "title": "Template:Data Zed/Razor Shuriken",
+          "revid": 4006897,
+          "timestamp": "2026-04-08T04:44:29Z"
+        },
+        "Zed/W": {
+          "title": "Template:Data Zed/Living Shadow",
+          "revid": 4053262,
+          "timestamp": "2026-08-23T06:15:22Z"
+        },
+        "Zed/E": {
+          "title": "Template:Data Zed/Shadow Slash",
+          "revid": 4016889,
+          "timestamp": "2026-05-13T12:13:18Z"
+        },
+        "Zed/R": {
+          "title": "Template:Data Zed/Death Mark",
+          "revid": 4093201,
+          "timestamp": "2026-11-09T00:53:06Z"
+        },
+        "Zed/P": {
+          "title": "Template:Data Zed/Contempt for the Weak",
+          "revid": 4093307,
+          "timestamp": "2026-11-10T16:36:18Z"
+        }
+      }
+    },
+    {
+      "kind": "roster",
+      "path": "data/roster/top_roster_source_26.23.json",
+      "sha256": "981f7d8d453caeaab3bed4e6cae6b8c89986455e31370ac343f0c47cca02c94c"
+    }
+  ],
+  "raw_files": [
+    {
+      "path": "data/raw/wiki/26.23/champion_data.json",
+      "sha256": "0fc445c7d25942556a806c2fb377b9f5e38df3e32b8c44f845c893169a84a6f2",
+      "bytes": 438911
+    }
+  ],
+  "counts": {
+    "roster_champions": 76,
+    "champion_files": 76,
+    "coverage": {
+      "approximate": 76
+    },
+    "parse_failures": 0
+  },
+  "validation": {
+    "status": "wiki_first_pass",
+    "verified_fields": [
+      "base stats",
+      "rangetype",
+      "cooldown",
+      "cast time",
+      "damage type"
+    ],
+    "unverified_fields": [
+      "mechanical classification",
+      "passives",
+      "multi-part abilities",
+      "forms"
+    ]
+  },
+  "notes": [
+    "Built from revision-pinned League Wiki data (Module:ChampionData/data and Template:Data pages).",
+    "Wiki patch label is 26.23; Data Dragon/CommunityDragon may expose a different version label for the same client patch.",
+    "All champions are approximate until a hand review; complex mechanics are intentionally not guessed."
+  ]
+}

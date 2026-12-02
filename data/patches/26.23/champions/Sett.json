@@ -1,0 +1,356 @@
+{
+  "patch": "26.23",
+  "champion_id": "Sett",
+  "display_name": "Sett",
+  "title": "The Boss",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 670.0,
+      "growth": 114.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.75,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Heart of the Half-Beast: Sett {{sti|health regeneration|regenerates}}{{ft|an additional {{pp|0.075;0.25;0.5;1;1.025;1.05|1 to 16 for 4;19;20|changedisplay=true|round=3 health}} every 0.5 seconds per {{sti|5% of his missing health}}.|up-to an additional {{pp|0.075*20;0.25*20;0.5*20;1*20;1.025*20;1.05*20|1 to 16 for 4;19;20|changedisplay=true|round=3 health}} per 0.5 seconds, with the maximum approached as he nears {{sti|100% missing health}}.}} Innate - Heavy Hands: Sett's basic attacks alternate between his Left Punch|armor and a Right Punch|buzzword3 on-attack. Sett begins attacking with his Left Punch|armor, and will reset back to it after 2 seconds of not performing a Right Punch|buzzword3. Sett's Right Punch|buzzword3 is empowered to gain {{sti|range|50 bonus range}} (unless Sett is active), attack at 8 times the Left Punch's|armor attack speed, and deal {{pp|5 + (90-5)/17*(x-1) for 20|physical damage}} (+ 55% bonus AD) bonus physical damage. Innate - Heart of the Half-Beast: {{ci|Sett}} {{sti|health regeneration|regenerates}} additional health based on his missing health. Innate - Heavy Hands: Sett's basic attacks alternate between his Left Punch|armor and a Right Punch|buzzword3. His Right Punch|buzzword3 attacks more quickly with {{sti|range|bonus range}} and deals bonus physical damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SettQ",
+      "name": "Knuckle Down",
+      "description": "Active: Sett empowers his next two basic attacks within 5 seconds to gain {{sti|50 bonus range}} and deal modified physical damage. Knuckle Down's damage of each attack, excluding the base AD ratio, is capped at 400 against monsters. For 1.5 seconds, Sett also gains {{sti|movement speed|30% bonus movement speed}} while facing visible enemy champions within 2000 units. Knuckle Down resets Sett's basic attack timer. The empowered attacks are guaranteed to be a Left Punch|Armor followed by a Right Punch|buzzword3, resetting Sett's current Sett state (if applicable) and ignoring the usual time-out period for a follow-up Right Punch|buzzword3. Active: {{ci|Sett}} empowers his next two basic attacks within a few seconds to gain {{sti|bonus range}} and deal bonus physical damage based on the target's maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 5000,
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ],
+          "charges": 2
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SettW",
+      "name": "Haymaker",
+      "description": "Passive: Sett stores 100% of post-mitigation damage taken as Grit on his resource bar, up to a cap of 50% of his maximum health. Each instance of stored Grit decays in value by 30% every second after 4 seconds. Active: Sett charges up a strike over the cast time. Additionally, he immediately consumes all of his stored Grit to grant himself a shield at the start of the cast time that is equal to the expended Grit for 3 seconds, decaying in strength over the duration after 0.75 seconds. After the cast time, he unleashes a massive blast in an area in the target direction, dealing physical damage to enemies hit; those hit in a line in the middle are dealt {{ccs|{{sti|true damage}}|true}} instead. Passive: {{ci|Sett}} stores Grit equal to damage taken, which gradually expires after a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 750,
+      "cooldown_ms": [
+        18000,
+        16500,
+        15000,
+        13500,
+        12000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            80.0,
+            100.0,
+            120.0,
+            140.0,
+            160.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SettE",
+      "name": "Facebreaker",
+      "description": "Active: Sett pulls in enemies at his front and back along the target direction, dealing physical damage and slowing them by 70% for 0.5 seconds. Facebreaker deals {{pp|125 to 250 bonus physical damage}} to monsters. If Facebreaker affects at least one enemy on each side, all enemies are stunned for 1 second upon landing. Sett becomes unable to move or attack for 0.25 seconds after Facebreaker's cast time. Active: {{ci|Sett}} pulls in enemies along the target direction from both sides of himself, dealing physical damage and briefly slowing.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50.0,
+            70.0,
+            90.0,
+            110.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SettR",
+      "name": "The Show Stopper",
+      "description": "Active: Sett suppresses and reveals the target enemy champion while dashing with displacement immunity to their location and attaching them to himself upon arrival. He leaps another 600 units in the same direction to slam the target into the ground, creating a massive shockwave and quickly sliding forward 250 units beyond the impact. Enemies within the epicenter take {{ccs|physical damage|physical}}, and other enemies hit by the shockwave take physical damage that is reduced by up to 75% based on proximity. All targets hit are slowed by 99% for 1 second. The leap will end and create the impact prematurely upon encountering terrain that cannot be dashed through, whether by distance or invalid space. Active: {{ci|Sett}} carries the target enemy champion and dashes through the air with displacement immunity, then slams them into the ground to deal physical damage to nearby enemies based on the target's bonus health. Enemies hit are also briefly slowed.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.2
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Sett/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Sett/Knuckle Down",
+          "revid": 4093123,
+          "timestamp": "2026-11-07T21:38:10Z"
+        },
+        "W": {
+          "title": "Template:Data Sett/Haymaker",
+          "revid": 4008036,
+          "timestamp": "2026-04-13T04:12:41Z"
+        },
+        "E": {
+          "title": "Template:Data Sett/Facebreaker",
+          "revid": 4013095,
+          "timestamp": "2026-04-28T17:50:24Z"
+        },
+        "R": {
+          "title": "Template:Data Sett/The Show Stopper",
+          "revid": 3936244,
+          "timestamp": "2025-07-24T11:05:56Z"
+        },
+        "P": {
+          "title": "Template:Data Sett/Pit Grit",
+          "revid": 4085310,
+          "timestamp": "2026-10-14T20:42:18Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

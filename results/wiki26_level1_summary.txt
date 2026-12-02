@@ -1,0 +1,71 @@
+Patch 26.23  pool=all  levels=1  budget=fast  champions=76  matchups=2850
+Coverage: {"approximate": 76}
+
+Level 1
+rank champion           coverage     games  W-L-D    score    avg HP  
+1    Jax                approximate  75     74-1-0   0.987    0.281   
+2    Renekton           approximate  75     73-2-0   0.973    0.287   
+3    Teemo              approximate  75     73-2-0   0.973    0.287   
+4    Trundle            approximate  75     73-2-0   0.973    0.214   
+5    Malphite           approximate  75     70-5-0   0.933    0.247   
+6    Olaf               approximate  75     70-5-0   0.933    0.202   
+7    Urgot              approximate  75     68-7-0   0.907    0.160   
+8    Cho'Gath           approximate  75     65-9-1   0.873    0.163   
+9    Darius             approximate  75     63-10-2  0.853    0.183   
+10   Garen              approximate  75     63-11-1  0.847    0.157   
+11   Sion               approximate  75     61-11-3  0.833    0.178   
+12   Tahm Kench         approximate  75     62-12-1  0.833    0.171   
+13   Dr. Mundo          approximate  75     62-12-1  0.833    0.145   
+14   Yorick             approximate  75     59-16-0  0.787    0.147   
+15   Volibear           approximate  75     57-17-1  0.767    0.112   
+16   Tryndamere         approximate  75     55-18-2  0.747    0.159   
+17   Warwick            approximate  75     56-19-0  0.747    0.148   
+18   K'Sante            approximate  75     54-19-2  0.733    0.141   
+19   Sejuani            approximate  75     54-20-1  0.727    0.120   
+20   Zac                approximate  75     52-19-4  0.720    0.133   
+21   Gangplank          approximate  75     54-21-0  0.720    0.101   
+22   Nocturne           approximate  75     54-21-0  0.720    0.101   
+23   Gragas             approximate  75     51-20-4  0.707    0.150   
+24   Lee Sin            approximate  75     52-21-2  0.707    0.137   
+25   Rengar             approximate  75     50-21-4  0.693    0.120   
+26   Hecarim            approximate  75     49-23-3  0.673    0.122   
+27   Zed                approximate  75     47-24-4  0.653    0.123   
+28   Ornn               approximate  75     48-27-0  0.640    0.128   
+29   Rumble             approximate  75     48-27-0  0.640    0.118   
+30   Ryze               approximate  75     46-27-2  0.627    0.114   
+
+Overall (all selected levels)
+rank champion           coverage     games  W-L-D    score    avg HP  
+1    Jax                approximate  75     74-1-0   0.987    0.281   
+2    Renekton           approximate  75     73-2-0   0.973    0.287   
+3    Teemo              approximate  75     73-2-0   0.973    0.287   
+4    Trundle            approximate  75     73-2-0   0.973    0.214   
+5    Malphite           approximate  75     70-5-0   0.933    0.247   
+6    Olaf               approximate  75     70-5-0   0.933    0.202   
+7    Urgot              approximate  75     68-7-0   0.907    0.160   
+8    Cho'Gath           approximate  75     65-9-1   0.873    0.163   
+9    Darius             approximate  75     63-10-2  0.853    0.183   
+10   Garen              approximate  75     63-11-1  0.847    0.157   
+11   Sion               approximate  75     61-11-3  0.833    0.178   
+12   Tahm Kench         approximate  75     62-12-1  0.833    0.171   
+13   Dr. Mundo          approximate  75     62-12-1  0.833    0.145   
+14   Yorick             approximate  75     59-16-0  0.787    0.147   
+15   Volibear           approximate  75     57-17-1  0.767    0.112   
+16   Tryndamere         approximate  75     55-18-2  0.747    0.159   
+17   Warwick            approximate  75     56-19-0  0.747    0.148   
+18   K'Sante            approximate  75     54-19-2  0.733    0.141   
+19   Sejuani            approximate  75     54-20-1  0.727    0.120   
+20   Zac                approximate  75     52-19-4  0.720    0.133   
+21   Gangplank          approximate  75     54-21-0  0.720    0.101   
+22   Nocturne           approximate  75     54-21-0  0.720    0.101   
+23   Gragas             approximate  75     51-20-4  0.707    0.150   
+24   Lee Sin            approximate  75     52-21-2  0.707    0.137   
+25   Rengar             approximate  75     50-21-4  0.693    0.120   
+26   Hecarim            approximate  75     49-23-3  0.673    0.122   
+27   Zed                approximate  75     47-24-4  0.653    0.123   
+28   Ornn               approximate  75     48-27-0  0.640    0.128   
+29   Rumble             approximate  75     48-27-0  0.640    0.118   
+30   Ryze               approximate  75     46-27-2  0.627    0.114   
+Note: Rankings are theoretical standstill results, not ranked win rates.
+Note: A draw counts as half a win for the leaderboard.
+Note: All results record patch, data hash, rules, budget and coverage.

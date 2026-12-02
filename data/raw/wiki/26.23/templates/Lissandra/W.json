@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Lissandra/Ring of Frost",
+  "title": "Template:Data Lissandra/Ring of Frost",
+  "revid": 3936419,
+  "timestamp": "2025-07-24T17:33:52Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Ring of Frost|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Lissandra\n|skill        = W\n|icon         = Ring of Frost.png\n|blurb        = {{sbc|Active:}} {{ci|Lissandra}} freezes nearby enemies, dealing {{as|magic damage}} and briefly {{tip|root|rooting}} them.\n|description  = {{sbc|Active:}} '''Lissandra''' freezes nearby enemies, dealing {{as|magic damage}} and {{tip|root|rooting}} them for a duration.\n|leveling     = {{st|Magic Damage|{{ap|70 to 210}} {{as|(+ 70% AP)}}}}\n{{st|Root Duration|{{ap|1.25 to 1.65}} seconds}}\n|cooldown     = {{ap|10 to 8}} \n|cost         = 40\n|costtype     = Mana\n|effect radius= {{tip|cr|icononly=true}} 275\n|cast time    = none\n|targeting    = Auto\n|affects      = Enemies\n|damagetype   = magic\n|spelleffects = spellaoe\n|onhiteffects = \n|spellshield  = True\n|notes        = \n* No additional information.\n|yvideo       = 16INTN7WsQQ\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Lissandra%2FRing+of+Frost&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

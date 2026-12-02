@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Vayne/Night Hunter",
+  "title": "Template:Data Vayne/Night Hunter",
+  "revid": 3920984,
+  "timestamp": "2025-06-28T00:17:28Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Night Hunter|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Vayne\n|skill        = I\n|icon         = Night Hunter.png\n|blurb        = {{sbc|Innate:}} {{ci|Vayne}} gains {{sti|ms|{{as|'''bonus''' movement speed}}}} while facing a nearby enemy champion, significantly increased during ''{{ai|Final Hour|Vayne}}''.\n|blurb4       =\n|description  = {{sbc|Innate:}} '''Vayne''' gains {{sti|ms|{{as|30 '''bonus''' movement speed}}}} while facing a nearby {{tip|sight|visible}} enemy {{tip|champion}}, increased to {{as|90|ms}} while under the effects of ''{{ai|Final Hour|Vayne}}''.\n|effect radius= {{tip|cr|icononly = true}} {{tt|2000|Enemy champion check}}\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* The '''bonus''' movement speed persists for 2 seconds after '''Vayne''' loses {{tip|sight}} of an enemy champion.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Vayne%2FNight+Hunter&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

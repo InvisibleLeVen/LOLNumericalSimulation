@@ -1,0 +1,329 @@
+{
+  "patch": "26.23",
+  "champion_id": "Mordekaiser",
+  "display_name": "Mordekaiser",
+  "title": "The Iron Revenant",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 645.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 37.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 61.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 5.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.0,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Mordekaiser's basic attacks are empowered to deal 40% AP bonus magic damage on-hit. Innate: Mordekaiser generates a stack for each enemy champion or large monster damaged by his basic attacks or hit by his basic abilities, lasting for 4 seconds, refreshing on subsequent triggers, and stacking up to 3 times. At 3 stacks, he gains Darkness Rise. Darkness Rise: Mordekaiser gains {{sti|ms|{{pplevel|3 to 18|1;6;11;19;24;30|key=% bonus movement speed}}}} and deals{{ft|5|magic damage (+ 30% AP) (+ {{pplevel|key=%|1 to 5 of target's maximum health)}} magic damage every second|{{ap|5*0.125|magic damage}} (+ {{ap|30*0.125% AP)}} (+ {{pplevel|key=%|1*0.125 to 5*0.125 of target's maximum health)}} magic damage every 0.125 seconds}}to nearby enemies. Against monsters, the damage is capped at{{ft|{{pplevel|40 to 200}} per second.|{{pp|40*0.125 to 200*0.125}} per 0.125 seconds.}} Innate: {{cis|Mordekaiser}} basic attacks deal bonus magic damage. Innate: Mordekaiser generates a stack for each enemy champion or monster hit by his basic attacks and basic abilities, which lasts a few seconds. At max stacks, he gains Darkness Rise.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "MordekaiserQ",
+      "name": "Obliterate",
+      "description": "Active: Mordekaiser strikes his mace down in a line in the target direction, dealing magic damage to enemies within, {{ccs|increased|magic}} if only one enemy is hit. Active: {{ci|Mordekaiser}} smashes the area in the target direction, dealing magic damage to enemies within, {{ccs|increased|magic}} if it hits only one enemy.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        8000,
+        7000,
+        6000,
+        5000,
+        4000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.2
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "MordekaiserW",
+      "name": "Indestructible",
+      "description": "Passive: Mordekaiser stores 45% of the post-mitigation damage he deals and 7.5% of the pre-mitigation damage he takes,{{ft|reduced by {{ap|(1-0.25)*100}}% for non-champion sources,|reduced to {{ap|45*0.25}}% of damage dealt and {{ap|7.5*0.25}}% of damage taken for non-champion sources,}}as Potential Shield on his secondary resource bar, up to {{sti|health|30% of his maximum health}}. The Potential Shield decays by {{pp|8 to 25}} every second after not dealing or taking damage for 1 second. While Indestructible is not on cooldown, the Potential Shield will not decay below a minimum of 5% of his maximum health, and it will be set to that amount when it comes off cooldown if it was previously below it. Active: Mordekaiser consumes his Potential Shield to grant himself a shield for the same amount for 4 seconds. The shield decays exponentially over the duration. Indestructible can be recast after 0.5 seconds while the shield is active. Recast: Mordekaiser consumes the remaining shield, healing for a portion of the amount. Passive: {{ci|Mordekaiser}} stores a portion of the damage he deals and receives as Potential Shield, up to a portion of his maximum health. This begins to decay after a brief time without fighting.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            35.0,
+            37.5,
+            40.0,
+            42.5,
+            45.0
+          ],
+          "scaling": []
+        },
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            35.0,
+            37.5,
+            40.0,
+            42.5,
+            45.0
+          ],
+          "scaling": [],
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "MordekaiserE",
+      "name": "Death's Grasp",
+      "description": "Passive: Mordekaiser gains {{sti|mpen|magic penetration}}. Active: Mordekaiser summons a claw in the target direction that grants sight of the area. After 0.5 seconds, it deals magic damage to enemies within and pulls them over 250 units. Passive: {{ci|Mordekaiser}} gains {{sti|mpen|magic penetration}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14000,
+        12000,
+        10000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            80.0,
+            100.0,
+            120.0,
+            140.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.45
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "MordekaiserR",
+      "name": "Realm of Death",
+      "description": "Active: Mordekaiser aims his mace towards the target enemy champion, slowing them by 75% and revealing them over the cast time, and then 20px|link= banishing them with him to the Death Realm for 7 seconds. Mordekaiser also consumes the target's soul for 7 seconds, healing himself for 10% of their maximum health and reducing their current {{sti|ability power}}, {{sti|total attack speed}}, {{sti|maximum health}}, {{sti|armor|armor}}, {{sti|magic resistance}}, and size by 10% for the duration. Additionally, the target's {{sti|base attack damage}} is reduced by 10% of their current total AD for the same duration. Mordekaiser gains the reduced stats of the target for himself for the same duration, and if the target dies while inside the Death Realm, he keeps their partial stats until they respawn. Units between realms see each other as spirits, considering each other dead and negating any interactions between each other. Only Mordekaiser and the target will enter the realm; other champions cannot follow them. Everything that occurs inside the Death Realm is hidden to units outside of it, and vice versa. Most pets still inside the realm are killed at its end. Active: {{ci|Mordekaiser}} slows the target enemy champion, then banishes them with him to the Death Realm for a few seconds, cancelling all interactions with non-banished units.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        120000,
+        115000,
+        110000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Mordekaiser/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Mordekaiser/Obliterate",
+          "revid": 4078264,
+          "timestamp": "2026-10-06T20:47:39Z"
+        },
+        "W": {
+          "title": "Template:Data Mordekaiser/Indestructible",
+          "revid": 4016354,
+          "timestamp": "2026-05-10T19:48:19Z"
+        },
+        "E": {
+          "title": "Template:Data Mordekaiser/Death's Grasp",
+          "revid": 4070332,
+          "timestamp": "2026-09-29T18:36:13Z"
+        },
+        "R": {
+          "title": "Template:Data Mordekaiser/Realm of Death",
+          "revid": 4093177,
+          "timestamp": "2026-11-08T17:57:11Z"
+        },
+        "P": {
+          "title": "Template:Data Mordekaiser/Darkness Rise",
+          "revid": 4070051,
+          "timestamp": "2026-09-29T15:58:08Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

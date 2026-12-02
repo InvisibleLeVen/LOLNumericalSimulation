@@ -1,0 +1,352 @@
+{
+  "patch": "26.23",
+  "champion_id": "Urgot",
+  "display_name": "Urgot",
+  "title": "The Dreadnought",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 655.0,
+      "growth": 102.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 340.0,
+      "growth": 45.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 7.5,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.25,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 350,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.75,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Urgot's six legs each conceal a shotgun that covers an arc, together forming a full circle of cover around him. Each shotgun can fire once before incurring a unique {{sti|cooldown}}. Urgot's next basic attack on-hit within the arc of a shotgun will cause it to fire in a cone, dealing {{pp|key=%|40 to 100 for 6|1;6;9;11;13;15 AD}} (+ {{pp|changedisplay=true|key=%|2 to 6 for 5|1 to 13 of target's maximum health)}} physical damage to enemies hit, capped at {{pp|100 + (360-100)/17*(x-1) for 20}} against monsters. Innate: {{cis|Urgot}} six legs each conceal a shotgun that covers an arc, together forming a circle around him. Each shotgun can fire once before incurring a unique {{sti|cooldown}}. Urgot's next basic attack within the arc of a shotgun will cause it to fire in a cone, dealing physical damage to enemies hit based on their maximum health.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "UrgotQ",
+      "name": "Corrosive Charge",
+      "description": "Active: Urgot launches a canister at the target location. Upon landing, it explodes after 0.3 seconds to deal physical damage to enemies hit and slow them for 1.25 seconds. Active: {{ci|Urgot}} launches a canister at the target location that explodes after a brief delay, dealing physical damage and briefly slowing enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            25.0,
+            70.0,
+            115.0,
+            160.0,
+            205.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "UrgotW",
+      "name": "Purge",
+      "description": "Passive: Urgot's other abilities mark enemy champions hit for 5 seconds. Only one enemy can be marked at a time. Additionally, at maximum rank, Purge lasts indefinitely and becomes a toggled ability. Active: Urgot equips his machine gun for 4 seconds, granting ghosting to minions and non-epic monsters around him and autonomously firing at the nearest enemy at a fixed {{sti|attack speed|3.0 attack speed}}, prioritizing marked enemy champions and refreshing the mark with every attack. While firing, Urgot is able to move and gains 40% slow resist, but his movement speed is reduced by 125|ms. Attacks with Purge deal modified physical damage, with a minimum threshold of 50 against monsters and minions, and cannot critically strike. Each attack applies on-hit and on-attack effects, with on-hit and on-attack damage reduced to 50% effectiveness. Urgot cannot perform attacks while affected by disarming crowd control. Passive: {{cis|Urgot}} other abilities mark enemy champions hit for a few seconds, only one enemy can be marked at a time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        9000,
+        6000,
+        3000,
+        100
+      ],
+      "cost": [
+        40.0,
+        30.0,
+        20.0,
+        10.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.2
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "UrgotE",
+      "name": "Disdain",
+      "description": "Active: Urgot grants himself a shield for 4 seconds. After the cast time, Urgot dashes in the target direction, though not through terrain, dealing physical damage to enemies he passes through, knocking them aside and stunning them for 1 second. Urgot will stop upon hitting an enemy champion, stunning them for 1.5 seconds and, after 0.25 seconds, also flinging them to the location 100 units behind him, though not through terrain. Active: {{ci|Urgot}} shields himself for a few seconds and dashes in the target direction, dealing physical damage and briefly stunning enemies hit, knocking them aside.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 450,
+      "cooldown_ms": [
+        16000,
+        15500,
+        15000,
+        14500,
+        14000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            90.0,
+            120.0,
+            150.0,
+            180.0,
+            210.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "UrgotR",
+      "name": "Fear Beyond Death",
+      "description": "Active: Urgot fires a chem-drill in the target direction that impales the first enemy champion hit, dealing physical damage and leashing the target for 4 seconds, during which they are revealed and slowed by {{pp|type=target's missing health|key=%|0 to 75 for 11|key1=%|0 to 75|formula=1% per 1% missing health. This is capped at 75%|health}}. Fear Beyond Death can be recast if the leashed target is below {{sti|health|25% of their maximum health}}, and does so automatically if the chem-drill would kill the target, the ability is cast again while the target was above the threshold and is then brought within it, or the target is within the threshold at the end of the duration. Recast - Mercy: Urgot launches chains at the leashed target, then channels for 1.5 seconds once they latch on. During this time, he reels them toward him, suppressing them, revealing them, rendering them untargetable, and preventing them from taking damage from other sources. If the target is near Urgot when the chains connect, they are pushed up to 1000 units away based on their proximity to him. This channel cannot be interrupted by crowd control. Active: {{ci|Urgot}} fires a chem-drill in the target direction that impales the first enemy champion hit, dealing physical damage and leashing them for a few seconds. The target is also revealed and slowed based on their missing health.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        100000,
+        92500,
+        85000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            100.0,
+            162.5,
+            225.0,
+            287.5,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Urgot/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Urgot/Corrosive Charge",
+          "revid": 3952903,
+          "timestamp": "2025-09-10T13:16:17Z"
+        },
+        "W": {
+          "title": "Template:Data Urgot/Purge",
+          "revid": 4058781,
+          "timestamp": "2026-09-05T11:51:40Z"
+        },
+        "E": {
+          "title": "Template:Data Urgot/Disdain",
+          "revid": 4008211,
+          "timestamp": "2026-04-14T05:42:53Z"
+        },
+        "R": {
+          "title": "Template:Data Urgot/Fear Beyond Death",
+          "revid": 4098552,
+          "timestamp": "2026-11-30T23:23:14Z"
+        },
+        "P": {
+          "title": "Template:Data Urgot/Echoing Flames",
+          "revid": 4051193,
+          "timestamp": "2026-08-12T00:23:15Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

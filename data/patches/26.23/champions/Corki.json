@@ -1,0 +1,358 @@
+{
+  "patch": "26.23",
+  "champion_id": "Corki",
+  "display_name": "Corki",
+  "title": "The Daring Bombardier",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 610.0,
+      "growth": 100.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 350.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 27.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 33.0,
+      "growth": 1.1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 52.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.4,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.644,
+    "attack_speed_growth_pct": 2.8,
+    "attack_speed_ratio": 0.644
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Corki's basic attacks deal {{sti|bonus true damage}} equal to 20% AD. This damage is affected by critical strike modifiers. {{iis|Runaan's Hurricane}} {{nie|Wind's Fury}} bolts and all Spellblade effects are special cased to benefit from Hextech Munitions, causing them to deal bonus true damage equal to 20% of their pre-mitigation damage. Innate: {{cis|Corki}} basic attacks deal bonus true damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "CorkiQ",
+      "name": "Phosphorus Bomb",
+      "description": "Active: Corki launches a bomb at the target location that briefly grants sight of its surroundings as it travels and explodes upon impact, dealing magic damage to enemies hit. The bomb also grants sight of the impact area for 6 seconds and reveals enemy champions hit for the same duration. Active: {{ci|Corki}} fires a flash bomb at the target location, dealing magic damage to enemies hit and revealing enemy champions hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        8500,
+        8000,
+        7500,
+        7000
+      ],
+      "cost": [
+        60.0,
+        65.0,
+        70.0,
+        75.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            105.0,
+            150.0,
+            195.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.25
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "CorkiW",
+      "name": "Valkyrie",
+      "description": "Active: Corki dashes to the target location and drops bombs that leave up to 3 blazing patches along his path, depending on the distance traveled. Each patch lasts 2.5 seconds. Enemies within the patches are dealt magic damage every 0.5 seconds, lingering for 1 second. Corki can be cast during the dash. Active: {{ci|Corki}} flies a short distance to the target location, dropping bombs that create a trail of fire that deals magic damage continually to enemies within.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        20000,
+        18000,
+        16000,
+        14000,
+        12000
+      ],
+      "cost": [
+        80.0,
+        85.0,
+        90.0,
+        95.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            30.0,
+            45.0,
+            60.0,
+            75.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.4
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "CorkiE",
+      "name": "Gatling Gun",
+      "description": "Active: Corki sprays bullets in a cone toward his facing direction for 4 seconds, dealing physical damage every 0.25 seconds to all enemies hit and applying a stack to them at the same tick rate for 2 seconds, refreshing with subsequent hits and stacking up to 4 times. Each stack reduces the target's {{sti|lethality|armor}} and {{sti|magic penetration|magic resistance}}. Active: {{cis|Corki}} gatling gun rapidly fires in a frontal cone, continually dealing physical damage and applying stacks of Gatling Gun to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            5.0,
+            8.125,
+            11.25,
+            14.375,
+            17.5
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 2.4
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "CorkiR",
+      "name": "Missile Barrage",
+      "description": "Passive: Basic attacks on-hit against champions reduce Missile Barrage's remaining recharge time by {{pp|2 to 6 for 11|0 to 100|type=critical strike chance|color=critical chance|key1=%}} seconds. Active: Corki fires a missile in the target direction that explodes upon the first enemy hit, dealing physical damage to enemies within the area. Corki periodically stocks a Missile Barrage charge, up to a maximum of 4. He gains 2 charges upon learning the ability and maximum charges upon respawning. Active: {{ci|Corki}} fires a missile in the target direction that explodes upon the first enemy hit, dealing physical damage to enemies in an area.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 175,
+      "cooldown_ms": [
+        2000,
+        2000,
+        2000
+      ],
+      "cost": [
+        35.0,
+        35.0,
+        35.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            100.0,
+            145.0,
+            190.0,
+            235.0,
+            280.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 2,
+      "charge_recharge_ms": 20000
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "W",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Corki/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Corki/Phosphorus Bomb",
+          "revid": 4007588,
+          "timestamp": "2026-04-12T06:50:59Z"
+        },
+        "W": {
+          "title": "Template:Data Corki/Valkyrie",
+          "revid": 4007589,
+          "timestamp": "2026-04-12T06:52:18Z"
+        },
+        "E": {
+          "title": "Template:Data Corki/Gatling Gun",
+          "revid": 3948411,
+          "timestamp": "2025-08-19T14:25:04Z"
+        },
+        "R": {
+          "title": "Template:Data Corki/Missile Barrage",
+          "revid": 4092076,
+          "timestamp": "2026-11-03T21:28:12Z"
+        },
+        "P": {
+          "title": "Template:Data Corki/Hextech Munitions",
+          "revid": 4050625,
+          "timestamp": "2026-08-08T15:34:39Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

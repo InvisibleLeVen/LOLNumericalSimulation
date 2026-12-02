@@ -1,0 +1,351 @@
+{
+  "patch": "26.23",
+  "champion_id": "MonkeyKing",
+  "display_name": "Wukong",
+  "title": "The Monkey King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 610.0,
+      "growth": 99.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 330.0,
+      "growth": 65.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 31.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.69,
+    "attack_speed_growth_pct": 3.0,
+    "attack_speed_ratio": 0.657999992370605
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Wukong gains {{sti|armor|{{pplevel|4.5 to 10 bonus armor}}|armor}} and {{sti|health regeneration|regenerates}} an additional{{ft|0.35% of his {{sti|maximum health}} every 5 seconds.|{{ap|0.35/10% of his {{sti|maximum health}}}} every 0.5 seconds.}} Whenever Wukong or his Wukong|clone damage an enemy champion or monster with his basic attacks or abilities, he generates a stack of Strength of Stone for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. Stacks expire one by one every second when the duration ends. Strength of Stone: For each stack,{{ft|Stone Skin's effects are increased by 100%,|Wukong gains {{pplevel|4.5 to 10 additional bonus armor|armor}} and further regenerates an additional 0.35% of his maximum health every 5 seconds,}}up to a maximum of {{pplevel|4.5*6 to 10*6 bonus armor}} and total additional regeneration of{{ft|{{ap|0.35*6% maximum health}} every 5 seconds.|{{ap|0.35*6/10% maximum health}} every 0.5 seconds.}} Innate: {{ci|Wukong}} gains {{sti|bonus armor|armor}} based on level and {{sti|health regeneration}} equal to a portion of his maximum health. Whenever Wukong or his Wukong|clone damage an enemy champion or monster, he generates a stack of Strength of Stone, which stacks up to 5 times.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "MonkeyKingQ",
+      "name": "Crushing Blow",
+      "description": "Active: Wukong empowers his next basic attack within 5 seconds to have an uncancellable windup, gain {{sti|range|bonus range}}, deal bonus physical damage and then inflict {{sti|armor penetration|armor reduction}} for 3 seconds. Crushing Blow's {{sti|cooldown}} is reduced by 0.5 seconds whenever Wukong or his Wukong|clone damage an enemy. Crushing Blow resets Wukong's and his Wukong|clone's basic attack timer. Other abilities can be used during the attack's animation. Active: {{cis|Wukong}} next basic attack within a few seconds will gain {{sti|range|bonus range}}, deal bonus physical damage, and inflict {{sti|armor penetration|armor reduction}} for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 5000,
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            45.0,
+            70.0,
+            95.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "MonkeyKingW",
+      "name": "Warrior Trickster",
+      "description": "Active: Wukong enters invisibility for 1 second and dashes in the target direction, leaving behind a clone of himself at his casting position for 4 seconds. The clone is untargetable to allies and can basic attack autonomously, prioritizing the last enemy Wukong damaged. It can also gain the effects of Wukong and {{ais|Nimbus Strike|Wukong}} bonus attack speed, and casts Wukong whenever Wukong does. The clone deals reduced damage. Active: {{ci|Wukong}} enters brief invisibility and dashes to the target location, leaving behind a clone for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        22000,
+        21000,
+        20000,
+        19000,
+        18000
+      ],
+      "cost": [
+        60.0,
+        55.0,
+        50.0,
+        45.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            45.0,
+            50.0,
+            55.0,
+            60.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "MonkeyKingE",
+      "name": "Nimbus Strike",
+      "description": "Active: Wukong dashes to the target enemy's location and sends out untargetable clones to strike up to two additional enemies near the target's location, dealing magic damage. Upon arrival, Wukong gains {{sti|bonus attack speed}} for 5 seconds. Wukong can be cast during the dash. Active: {{ci|Wukong}} dashes to the target enemy and sends untargetable clones to briefly attack up to two surrounding enemies, dealing magic damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9250,
+        8500,
+        7750,
+        7000
+      ],
+      "cost": [
+        30.0,
+        35.0,
+        40.0,
+        45.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            120.0,
+            160.0,
+            200.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "MonkeyKingR",
+      "name": "Cyclone",
+      "description": "Active: Wukong spins his staff around for up to 2 seconds, becoming ghosted and gaining {{sti|ms|20% bonus movement speed|ms}}. The staff deals physical damage every 0.25 seconds to enemies hit, and can knock them up once for 0.6 seconds. Cyclone will not knock up enemies who were already hit by either Wukong or his Wukong|clone within the same cast. Cyclone can be recast after 0.5 seconds within the duration, and does so automatically afterwards or by casting another ability. Recast: Wukong ends Cyclone. After 1 second, he can cast Cyclone a second time within 8 seconds of the first cast. Active: {{ci|Wukong}} spins his staff around for a short time, becoming ghosted and gaining {{sti|ms|bonus movement speed}}. The staff continually deals physical damage to enemies hit based on their maximum health, and can briefly knock them up once.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        130000,
+        120000,
+        110000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "target_max_health",
+              "ratio": 0.01
+            },
+            {
+              "stat": "attack_damage",
+              "ratio": 2.75
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Wukong/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Wukong/Crushing Blow",
+          "revid": 4091419,
+          "timestamp": "2026-10-30T16:05:22Z"
+        },
+        "W": {
+          "title": "Template:Data Wukong/Warrior Trickster",
+          "revid": 4016976,
+          "timestamp": "2026-05-13T14:34:17Z"
+        },
+        "E": {
+          "title": "Template:Data Wukong/Nimbus Strike",
+          "revid": 4021858,
+          "timestamp": "2026-05-21T18:42:42Z"
+        },
+        "R": {
+          "title": "Template:Data Wukong/Cyclone",
+          "revid": 4021867,
+          "timestamp": "2026-05-21T18:57:24Z"
+        },
+        "P": {
+          "title": "Template:Data Wukong/Stone Skin",
+          "revid": 4088382,
+          "timestamp": "2026-10-20T23:53:16Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

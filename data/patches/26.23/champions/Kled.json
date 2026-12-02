@@ -1,0 +1,335 @@
+{
+  "patch": "26.23",
+  "champion_id": "Kled",
+  "display_name": "Kled",
+  "title": "The Cantankerous Cavalier",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 410.0,
+      "growth": 84.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 65.0,
+      "growth": 3.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 6.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 250,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Kled rides his semi-trusty mount, {{ui|Skaarl|nolink=true}}. While Mounted, all damage dealt to the duo is suffered by {{ui|Skaarl|nolink=true}}, who has {{pplevel|color=health|{{#expr:{{ccd|Kled & Skaarl|hp_base}}-{{ccd|Kled|hp_base}}}}+{{#expr:{{ccd|Kled & Skaarl|hp_lvl}}-{{ccd|Kled|hp_lvl}}}}*(x-1)*(0.7025+0.0175*(x-1))|formula={{#expr:{{ccd|Kled & Skaarl|hp_base}}-{{ccd|Kled|hp_base}}}}+{{#expr:({{ccd|Kled & Skaarl|hp_lvl}}-{{ccd|Kled|hp_lvl}})*17 round 1}}/17*(x-1)*(0.7025+0.0175*(x-1))}} base health; additional sources of health are applied to {{uis|Skaarl|nolink=true}} maximum health. Effects based on percentage health consider Kled and {{uis|Skaarl|nolink=true}} combined maximum health. Being reduced below {{sti|health|0 health}} causes {{ui|Skaarl|nolink=true}} to flee, forcing Kled to be Dismounted, with all damage in excess of {{uis|Skaarl|nolink=true}} health being ignored. Upon dismounting, Kled lunges in the direction of the allied Nexus, though not through terrain, while cleansing himself of all crowd control and becoming unable to act, untargetable, and immune to crowd control for 0.5 seconds. Kled|Dismounting resets the {{sti|cooldown}} and charges of Kled. While Kled is Dismounted, his base health and movement speed are reduced; however, he gains bonus movement speed while moving toward enemy champions. Additionally, he gains {{sti|attack range|bonus attack range}}, and his attacks deal {{pp|85 to 100 for 4|1;6;11;16|key=%}} damage to champions. Kled is replaced with Kled, while Kled and Kled become unusable. While Mounted, healing and {{sti|health regeneration}} will first replenish {{uis|Skaarl|nolink=true}} health and will only apply to Kled's health while {{ui|Skaarl|nolink=true}} is at full health. Innate: {{ci|Kled}} rides his semi-trusty steed, {{ui|Skaarl|nolink=true}}, whom takes damage for him while he is Mounted. When {{uis|Skaarl|nolink=true}} health depletes, Kled dismounts, cleansing from all crowd control. Kled remains Dismou",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "KledQ",
+      "name": "Bear Trap on a Rope",
+      "description": "Active: Kled throws a bear trap in the target direction that deals physical damage to enemies hit, increased to 150% against minions, small pets, and small and medium monsters. The bear trap collides with the first enemy champion, large pet, or large monster hit, revealing them for 2.5 seconds, and forming a tether between Kled and the target for 1.75 seconds. The tether's radius shrinks over its duration, and if it is not broken before then, Kled pulls the target 150 units toward him, deals physical damage and slows them for 2.5 seconds. Bear Trap on a Rope can be cast while Kled. Active: {{ci|Kled}} throws a bear trap in the target direction that deals physical damage to enemies hit and forms a tether against the first champion or large monster hit, revealing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        11000,
+        10000,
+        9000,
+        8000,
+        7000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            55.0,
+            80.0,
+            105.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "KledW",
+      "name": "Violent Tendencies",
+      "description": "Passive: Kled periodically gains Violent Tendencies, which starts expiring upon his next basic attack. While incurring its {{sti|cooldown}}, Violent Tendencies' {{sti|current cooldown}} is reduced by 0.5 seconds on-hit, increased to 1.5 against champions. Violent Tendencies: Kled gains {{sti|attack speed|150% bonus attack speed}} for 4 seconds, or until he has completed 4 attacks otherwise. The fourth attack is empowered to deal additional physical damage. The damage based on the target's health is capped at 200 against monsters. Against structures, the fourth attack deals modified additional physical damage. Passive: {{ci|Kled}} periodically gains Violent Tendencies, which starts expiring upon his next basic attack. While {{sti|cd|on-cooldown}}, Violent Tendencies' {{sti|current cooldown}} is reduced on-hit, greatly increased when hitting champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12000,
+        11000,
+        10000,
+        9000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "KledE",
+      "name": "Jousting",
+      "description": "Active: {{ui|Skaarl|nolink=true}} dashes in the target direction, though not through terrain, dealing physical damage to enemies she passes through and pulling minions, pets, and small and medium monsters hit towards her. Upon hitting an enemy champion or large monster, {{ui|Skaarl|nolink=true}} dashes a fixed 350 units through them, marking them for 3 seconds, during which they are revealed. After the dash ends, the duo gain {{sti|ms|50% bonus movement speed}} for 1 second. Jousting can be recast after 0.5 seconds of the first dash ending while the target is marked. Recast: {{ui|Skaarl|nolink=true}} consumes the mark to dash through the marked target, applying the same effects as the first cast though being able to dash through terrain. Active: {{ui|Skaarl|nolink=true}} dashes in the target direction, dealing physical damage to enemies she passes through and marking enemy champions hit. The mark reveals the target for a short time, during which Jousting can be recast.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        13000,
+        12000,
+        11000,
+        10000,
+        9000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            35.0,
+            60.0,
+            85.0,
+            110.0,
+            135.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "KledR",
+      "name": "Chaaaaaaaarge!!!",
+      "description": "Active: Kled & {{ui|Skaarl|nolink=true}} charge toward the target location, automatically navigating terrain along the way, during which they are ghosted, immune to crowd control and revealed to enemy champions in a icononly = true 1250 radius. If the charge does not complete within 15 seconds, it will end prematurely. The charge is interrupted instantly if Kled Kled|dismounts during it. While charging, the duo gain an initial shield, plus an additional amount for every 0.25 seconds of traveling, up to a cap at 2 seconds. The shield lasts for 2 seconds upon finishing the charge. Additionally, the duo trails a directional draft in their wake, lasting 9 seconds. Allied units other than lane minions following the draft gain Mr. Kled's Wild Ride. After 0.5 seconds of charging, the duo gain {{sti}} every 0.25 seconds|see notes}}, up to after movement speed soft caps over 3 seconds. Mr. Kled's Wild Ride: While in champion combat, gain {{sti|ms|40% bonus movement speed}}. After not being in champion combat for 3 seconds, if Kled is charging, gain {{sti|ms|bonus movement speed}} up to Kled's current movement speed; otherwise gain up to after movement speed soft caps. Active: Kled & {{ui|Skaarl|nolink=true}} become ghosted and unstoppably charge to a location, building up {{sti|ms|bonus movement speed}} and shield and leaving a draft in their wake that grants Mr. Kled's Wild Ride to allies that follow the draft.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        140000,
+        132500,
+        125000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            400.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 3.0
+            }
+          ],
+          "duration_ms": 15000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack",
+      "W is passive-only at this level",
+      "W passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Kled/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Kled/Bear Trap on a Rope",
+          "revid": 4072610,
+          "timestamp": "2026-10-01T19:39:07Z"
+        },
+        "W": {
+          "title": "Template:Data Kled/Violent Tendencies",
+          "revid": 4072987,
+          "timestamp": "2026-10-02T01:03:31Z"
+        },
+        "E": {
+          "title": "Template:Data Kled/Jousting",
+          "revid": 4070349,
+          "timestamp": "2026-09-29T19:29:29Z"
+        },
+        "R": {
+          "title": "Template:Data Kled/Chaaaaaaaarge!!!",
+          "revid": 4093278,
+          "timestamp": "2026-11-09T23:28:02Z"
+        },
+        "P": {
+          "title": "Template:Data Kled/Skaarl the Cowardly Lizard",
+          "revid": 4058479,
+          "timestamp": "2026-09-03T17:35:19Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

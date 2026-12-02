@@ -1,0 +1,319 @@
+{
+  "patch": "26.23",
+  "champion_id": "Teemo",
+  "display_name": "Teemo",
+  "title": "The Swift Scout",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 615.0,
+      "growth": 104.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 334.0,
+      "growth": 25.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 24.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 54.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 9.6,
+      "growth": 0.45,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 500,
+    "base_attack_speed": 0.69,
+    "attack_speed_growth_pct": 3.38,
+    "attack_speed_ratio": 0.689999997615814
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Teemo gains invisibility after 1.5 seconds without moving, taking non-over time damage, performing actions that break stealth, channeling, or being in stasis. Teemo will maintain stealth so long as he remains idle and is not displaced. While in brush, Teemo gains the stealth even while moving and can move without breaking stealth, but will lose the stealth in this case if he is knocked up. Innate - Element of Surprise: When Teemo breaks the stealth, he gains {{sti|{{pp|key=%|20 to 80 for 4|1;5;10;15 bonus attack speed}}}} for 5 seconds. Innate: {{ci|Teemo}} becomes invisible after a brief moment remaining idle without taking damage, and will maintain so long as he remains idle or not displaced. While Teemo is in brush, he will gain and maintain stealth even while moving.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TeemoQ",
+      "name": "Blinding Dart",
+      "description": "Active: Teemo shoots a dart at the target enemy that deals magic damage and blinds them for a duration. The duration of the blind is doubled against minions and monsters. Active: {{ci|Teemo}} shoots a dart at the target enemy that deals magic damage and blinds them for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        7000,
+        7000,
+        7000,
+        7000,
+        7000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            125.0,
+            170.0,
+            215.0,
+            260.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "blind",
+          "duration_ms": 2000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "TeemoW",
+      "name": "Move Quick",
+      "description": "Passive: Teemo gains {{sti|ms|bonus movement speed}} after 5 seconds without taking non-over time damage from enemy champions or turrets. Active: Teemo doubles the bonus movement speed for 3 seconds, preventing it from being removed for the duration. Casting Move Quick does not interrupt Teemo. Passive: {{ci|Teemo}} gains {{sti|ms|bonus movement speed}} after a few seconds without taking damage from enemy champions or turrets.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        14000,
+        14000,
+        14000,
+        14000,
+        14000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TeemoE",
+      "name": "Toxic Shot",
+      "description": "Passive: Teemo's basic attacks on-hit deal bonus magic damage and inflict poison. nolink=true: The target takes magic damage every second over 4 seconds. Subsequent inflictions refresh the duration. Toxic Shot deals {{ap|1.6*100}}% damage against monsters. Passive: {{cis|Teemo}} basic attacks deal bonus magic damage on-hit and inflict poison.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TeemoR",
+      "name": "Noxious Trap",
+      "description": "Active: Teemo tosses a poisonous mushroom to the target location that becomes stealthed after arming over 1 second, lasting for up to 5 minutes and granting sight of its surroundings. If the mushroom lands on one that has already been placed, it will bounce forward from the placed mushroom for its cast distance, up to a cap, which can happen repeatedly. Teemo periodically stocks a Noxious Trap charge, up to a maximum amount. The mushroom will explode upon enemy contact, inflicting poison to nearby enemies and slowing them for 4 seconds, as well as revealing them. Active: {{ci|Teemo}} tosses a poisonous mushroom to the target location that becomes stealthed and lasts for a while. It will bounce forward upon landing on another mushroom.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        250,
+        250,
+        250
+      ],
+      "cost": [
+        75.0,
+        65.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            65.625,
+            81.25,
+            96.875,
+            112.5
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 2,
+      "charge_recharge_ms": 35000
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "E is passive-only at this level",
+      "E cooldown missing/zero in Wiki template; fallback 5s",
+      "E passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Teemo/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Teemo/Blinding Dart",
+          "revid": 3948425,
+          "timestamp": "2025-08-19T15:37:23Z"
+        },
+        "W": {
+          "title": "Template:Data Teemo/Move Quick",
+          "revid": 4010102,
+          "timestamp": "2026-04-18T15:10:43Z"
+        },
+        "E": {
+          "title": "Template:Data Teemo/Toxic Shot",
+          "revid": 4062253,
+          "timestamp": "2026-09-13T11:43:42Z"
+        },
+        "R": {
+          "title": "Template:Data Teemo/Noxious Trap",
+          "revid": 4015245,
+          "timestamp": "2026-05-03T21:15:42Z"
+        },
+        "P": {
+          "title": "Template:Data Teemo/Guerrilla Warfare",
+          "revid": 4010103,
+          "timestamp": "2026-04-18T15:10:56Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

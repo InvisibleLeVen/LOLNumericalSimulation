@@ -1,0 +1,355 @@
+{
+  "patch": "26.23",
+  "champion_id": "LeeSin",
+  "display_name": "Lee Sin",
+  "title": "The Blind Monk",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 645.0,
+      "growth": 108.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 200.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66.0,
+      "growth": 3.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "energy",
+    "hp_regen_5s": {
+      "base": 7.5,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 50.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.651,
+    "attack_speed_growth_pct": 3.0,
+    "attack_speed_ratio": 0.651000022888183
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: After casting an ability, Lee Sin's next 2 basic attacks on-hit within 3 seconds gain {{sti|attack speed|40% bonus attack speed}} and restore {{sti|energy}}. The first attack restores {{pp|20 to 40 for 3|1 to 13 energy}} and the second attack restores{{ft|{{pp|10 to 20 for 3|1 to 13 energy}}.|half of the previous amount.}} Innate: After {{ci|Lee Sin}} casts an ability, his next 2 basic attacks within a short time gain {{sti|attack speed|bonus attack speed}} and restore {{sti|energy}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "LeeSinQ",
+      "name": "Sonic Wave",
+      "description": "Active: Lee Sin fires a sonic blast in the target direction that deals physical damage to the first enemy hit and marks them for 3 seconds, during which they are revealed. While the target is marked, Lee Sin can cast Lee Sin. Active: {{ci|Lee Sin}} fires a sonic blast in the target direction that deals physical damage to the first enemy hit and marks them for a short time, during which they are revealed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "LeeSinW",
+      "name": "Safeguard",
+      "description": "Active: Lee Sin dashes to the target allied unit's location. If the ally is a champion upon arrival, both they and Lee Sin gain a shield for 2 seconds. If the target is a minion or ward, Lee Sin also shields himself. Lee Sin can self-cast Safeguard to shield himself. After Safeguard is cast, Lee Sin can cast Lee Sin within the next 3 seconds. Lee Sin and Lee Sin can be cast during the dash. Active: {{ci|Lee Sin}} dashes to the target allied unit. If the ally is a champion, both they and Lee Sin gain a shield for a short time upon his arrival and Safeguard's cooldown is {{sti|cdr|halved}}. Lee Sin can self-cast Safeguard to shield himself.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            60.0,
+            105.0,
+            150.0,
+            195.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ],
+          "duration_ms": 2000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "LeeSinE",
+      "name": "Tempest",
+      "description": "Active: Lee Sin smashes the ground beneath him, dealing magic damage to nearby enemies, marking them for 4 seconds and, if they are not invisible when struck, revealing them for the same duration. If Tempest hits an enemy, Lee Sin can cast Lee Sin within the next 3 seconds after a 0.1-second delay. Active: {{ci|Lee Sin}} deals magic damage to nearby enemies, marking them for a few seconds and, if they are not invisible when struck, revealing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            35.0,
+            60.0,
+            85.0,
+            110.0,
+            135.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "LeeSinR",
+      "name": "Dragon's Rage",
+      "description": "Active: Lee Sin roots the target enemy champion over the cast time, then roundhouse kicks them to deal physical damage and knock them back up to 800 units over {{fd seconds|Estimated}}, rendering them airborne for 1 second. Enemies that collide with the displaced enemy while it is airborne take the same damage plus bonus physical damage and are knocked up for 1 second. If Dragon's Rage kills the primary target, it will still knock them back, causing the target's corpse to be displaced and collide with enemies it passes through. Active: {{ci|Lee Sin}} roots the target enemy champion and roundhouse kicks them, dealing physical damage and knocking them back.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        110000,
+        97500,
+        85000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            150.0,
+            250.0,
+            350.0,
+            450.0,
+            550.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 2.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Lee Sin/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Lee Sin/Sonic Wave",
+          "revid": 4070797,
+          "timestamp": "2026-09-30T14:44:14Z"
+        },
+        "W": {
+          "title": "Template:Data Lee Sin/Safeguard",
+          "revid": 4088339,
+          "timestamp": "2026-10-20T23:28:07Z"
+        },
+        "E": {
+          "title": "Template:Data Lee Sin/Tempest",
+          "revid": 4016969,
+          "timestamp": "2026-05-13T14:29:37Z"
+        },
+        "R": {
+          "title": "Template:Data Lee Sin/Dragon's Rage",
+          "revid": 4088340,
+          "timestamp": "2026-10-20T23:28:17Z"
+        },
+        "P": {
+          "title": "Template:Data Lee Sin/Flurry",
+          "revid": 4015078,
+          "timestamp": "2026-05-02T19:41:57Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

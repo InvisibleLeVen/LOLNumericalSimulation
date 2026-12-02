@@ -1,0 +1,323 @@
+{
+  "patch": "26.23",
+  "champion_id": "Zed",
+  "display_name": "Zed",
+  "title": "The Master of Shadows",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 654.0,
+      "growth": 99.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 200.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 32.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 29.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 3.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "energy",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 50.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.651,
+    "attack_speed_growth_pct": 3.3,
+    "attack_speed_ratio": 0.651000022888183
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Zed's basic attacks on-hit against targets below 50% maximum health are empowered to deal {{pp|key=%|5 to 10 for 3|1;7;17 of the target's maximum health}} as bonus magic damage. Against monsters, Contempt for the Weak deals 75% damage, and is capped at 175 against epic monsters. Contempt for the Weak cannot occur on the same champion more than once every few seconds. Innate: {{cis|Zed}} basic attacks against targets below half health will deal bonus magic damage equal to a portion of their maximum health. This effect cannot recur on the same champion for a period.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "ZedQ",
+      "name": "Razor Shuriken",
+      "description": "Active: Zed throws a shuriken in the target direction that deals physical damage to enemies hit, reduced to 60% against targets beyond the first. Active: {{ci|Zed}} throws a shuriken in the target direction that deals physical damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        75.0,
+        70.0,
+        65.0,
+        60.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            80.0,
+            120.0,
+            160.0,
+            200.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "ZedW",
+      "name": "Living Shadow",
+      "description": "Passive: Zed restores {{sti|energy}} whenever he and his 20px|border|link= Shadows or multiple Shadows hit an ability on the same target. This may only occur once per cast ability. Active: Zed creates a 20px|border|link= Shadow that dashes to the target location and remains there for 5.25 seconds, being able to mimic Zed and Zed regardless of range. Living Shadow can be recast while within range of the Shadow. Recast - Shadow Swap: Zed and the 20px|border|link= Shadow blink to swap places. Passive: Whenever {{ci|Zed}} and his 20px|border Shadows hit an ability on the same target, he restores {{sti|energy}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        20000,
+        19000,
+        18000,
+        17000,
+        16000
+      ],
+      "cost": [
+        40.0,
+        35.0,
+        30.0,
+        25.0,
+        20.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "ZedE",
+      "name": "Shadow Slash",
+      "description": "Active: Zed slashes to deal physical damage to nearby enemies. Enemies hit by a 20px|border|link= Shadow's slash are slowed for 1.5 seconds, with multiple slashes dealing no additional damage but the slow's effectiveness being increased by 50%. Zed|Living Shadow's {{sti|current cooldown}} is reduced by 3 seconds for each enemy champion hit by Zed's slash. Active: {{ci|Zed}} slashes to deal physical damage to nearby enemies hit. Enemies hit by a 20px|border Shadow's slash are also briefly slowed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        4500,
+        4000,
+        3500,
+        3000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            70.0,
+            92.5,
+            115.0,
+            137.5,
+            160.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "ZedR",
+      "name": "Death Mark",
+      "description": "Active: Zed becomes untargetable and, after a 0.6-second delay, he dashes to 125 units beyond the target enemy champion from his position at the end of the delay over 0.35 seconds. Afterwards, he becomes targetable again, renders the target Marked for Death for 3 seconds, and gains ghosting for the same duration. Zed also spawns a 20px|border|link= Shadow at his casting position for 9 seconds which is able to mimic Zed and Zed regardless of range. Death Mark can be recast after 0.5 seconds of his reappearance while the 20px|border|link= Shadow is active, though not in the last 1.25 seconds of its duration. Marked for Death: Zed stores a portion of all pre-mitigation physical damage and magic damage he and his 20px|border|link= Shadows deal to the target, detonating at the end of the duration to deal physical damage. Active: {{ci|Zed}} becomes untargetable while dashing to the target enemy champion, then renders them Marked for Death for a short time, during which he is ghosted. He leaves behind a 20px|border Shadow that will remain for a period and mimic Zed and Zed.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        120000,
+        115000,
+        110000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 25.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Zed/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Zed/Razor Shuriken",
+          "revid": 4006897,
+          "timestamp": "2026-04-08T04:44:29Z"
+        },
+        "W": {
+          "title": "Template:Data Zed/Living Shadow",
+          "revid": 4053262,
+          "timestamp": "2026-08-23T06:15:22Z"
+        },
+        "E": {
+          "title": "Template:Data Zed/Shadow Slash",
+          "revid": 4016889,
+          "timestamp": "2026-05-13T12:13:18Z"
+        },
+        "R": {
+          "title": "Template:Data Zed/Death Mark",
+          "revid": 4093201,
+          "timestamp": "2026-11-09T00:53:06Z"
+        },
+        "P": {
+          "title": "Template:Data Zed/Contempt for the Weak",
+          "revid": 4093307,
+          "timestamp": "2026-11-10T16:36:18Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

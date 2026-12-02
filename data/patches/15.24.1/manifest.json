@@ -1,0 +1,72 @@
+{
+  "patch": "15.24.1",
+  "client_patch": "15.24.1",
+  "schema_version": 1,
+  "engine_version": "0.1.0",
+  "generated_at": "2026-12-02T10:19:31+00:00",
+  "data_hash": "daa3dbd532f38f350e0b122109d104662b78c43599a100cc160c4b560360974d",
+  "sources": [
+    {
+      "kind": "raw_game_data",
+      "name": "Riot Data Dragon championFull",
+      "version": "15.24.1",
+      "url": "https://ddragon.leagueoflegends.com/cdn/15.24.1/data/en_US/championFull.json"
+    },
+    {
+      "kind": "roster",
+      "path": "data/roster/top_roster_source.json",
+      "sha256": "4b724aed41c576c3263b9d960ba2a0883565cb01457cf280b6a27f21d0b5fb60"
+    },
+    {
+      "kind": "curated_mechanics",
+      "paths": [
+        "data/curated/15.24.1/pilot_champions.json",
+        "data/curated/15.24.1/level1_auto.json",
+        "data/curated/15.24.1/level1_manual.json"
+      ],
+      "sha256": {
+        "data/curated/15.24.1/pilot_champions.json": "563cf3874855ec1c1db92d6e9ee355ac6a14d9c3a19a353d924aa4a60a31f122",
+        "data/curated/15.24.1/level1_auto.json": "18b92af4301ee3f20c581bba57c910770601ba28012ff485788df7ab6345e655",
+        "data/curated/15.24.1/level1_manual.json": "c8eff689fef1441b2c94cab38915668ebe6fcdbbe402bba65c1a56a5f3541849"
+      }
+    }
+  ],
+  "raw_files": [
+    {
+      "path": "data/raw/15.24.1/championFull.json",
+      "sha256": "8735f1eec3e98a6580c5daa9bf28fc0c3c5283691821ca5301e1b36b4231b8cc",
+      "bytes": 1543667,
+      "archived_at": "2026-12-02T09:13:23+00:00"
+    }
+  ],
+  "counts": {
+    "roster_champions": 76,
+    "champion_files": 76,
+    "coverage": {
+      "approximate": 63,
+      "partial": 13
+    }
+  },
+  "validation": {
+    "status": "pilot",
+    "verified_fields": [
+      "display metadata",
+      "base stats",
+      "growth",
+      "cooldowns",
+      "costs",
+      "ranks"
+    ],
+    "unverified_fields": [
+      "ability effects",
+      "passive effects",
+      "mechanic coverage notes"
+    ]
+  },
+  "notes": [
+    "Pinned snapshot; simulation never reads live endpoints.",
+    "Data Dragon 16.x currently reports zero attack-damage growth for all champions, so the pilot snapshot is pinned to 15.24.1.",
+    "Client patch 26.1 is not available in the public Data Dragon feed yet; add it later through this importer.",
+    "Effects are data-driven and hand-reviewed for seven pilot champions; other roster champions are stats_only."
+  ]
+}

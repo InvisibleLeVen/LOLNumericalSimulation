@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://topduel.local/schema/champion.schema.json",
+  "title": "topduel normalized champion definition",
+  "type": "object",
+  "required": [
+    "patch",
+    "champion_id",
+    "display_name",
+    "schema_version",
+    "stats",
+    "resource",
+    "attack",
+    "passive",
+    "abilities",
+    "mechanics",
+    "provenance"
+  ],
+  "properties": {
+    "patch": {"type": "string", "minLength": 1},
+    "champion_id": {"type": "string", "minLength": 1},
+    "display_name": {"type": "string"},
+    "title": {"type": "string"},
+    "schema_version": {"const": 1},
+    "stats": {
+      "type": "object",
+      "required": ["health", "mana", "armor", "magic_resist", "attack_damage"],
+      "properties": {
+        "health": {"$ref": "#/$defs/stat"},
+        "mana": {"$ref": "#/$defs/stat"},
+        "armor": {"$ref": "#/$defs/stat"},
+        "magic_resist": {"$ref": "#/$defs/stat"},
+        "attack_damage": {"$ref": "#/$defs/stat"}
+      }
+    },
+    "resource": {
+      "type": "object",
+      "required": ["type", "hp_regen_5s", "resource_regen_5s"],
+      "properties": {
+        "type": {"enum": ["mana", "energy", "fury", "none"]},
+        "hp_regen_5s": {"$ref": "#/$defs/stat"},
+        "resource_regen_5s": {"$ref": "#/$defs/stat"}
+      }
+    },
+    "attack": {
+      "type": "object",
+      "required": ["range", "base_attack_speed", "attack_speed_growth_pct"],
+      "properties": {
+        "range": {"type": "number", "minimum": 0},
+        "base_attack_speed": {"type": "number", "exclusiveMinimum": 0},
+        "attack_speed_growth_pct": {"type": "number", "minimum": 0}
+      }
+    },
+    "passive": {
+      "type": "object",
+      "required": ["name", "description", "effects"],
+      "properties": {
+        "name": {"type": "string"},
+        "description": {"type": "string"},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/passiveEffect"}}
+      }
+    },
+    "abilities": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"enum": ["Q", "W", "E", "R"]},
+      "additionalProperties": {"$ref": "#/$defs/ability"}
+    },
+    "mechanics": {
+      "type": "object",
+      "required": ["handler", "coverage", "notes"],
+      "properties": {
+        "handler": {"type": ["string", "null"]},
+        "coverage": {"enum": ["complete", "partial", "approximate", "stats_only", "not_implemented"]},
+        "notes": {"type": "array", "items": {"type": "string"}},
+        "unmodelled": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["field", "source", "verified"],
+        "properties": {
+          "field": {"type": "string"},
+          "source": {"type": "string"},
+          "verified": {"type": "boolean"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "stat": {
+      "type": "object",
+      "required": ["base", "growth", "growth_formula"],
+      "properties": {
+        "base": {"type": "number", "minimum": 0},
+        "growth": {"type": "number", "minimum": 0},
+        "growth_formula": {"const": "lol_nonlinear_v1"}
+      }
+    },
+    "ability": {
+      "type": "object",
+      "required": [
+        "ability_id",
+        "name",
+        "max_rank",
+        "unlock_levels",
+        "cast_time_ms",
+        "cooldown_ms",
+        "cost",
+        "effects",
+        "active"
+      ],
+      "properties": {
+        "key": {"enum": ["Q", "W", "E", "R"]},
+        "ability_id": {"type": "string"},
+        "name": {"type": "string"},
+        "description": {"type": "string"},
+        "max_rank": {"type": "integer", "minimum": 1, "maximum": 6},
+        "unlock_levels": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1, "maximum": 20}},
+        "cast_time_ms": {"type": "integer", "minimum": 0},
+        "cooldown_ms": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 0}},
+        "cost": {"type": "array", "minItems": 1, "items": {"type": "number", "minimum": 0}},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "ai": {
+          "type": "object",
+          "properties": {
+            "execute_below_enemy_hp_pct": {"type": "number", "minimum": 0, "maximum": 1},
+            "hold_self_below_hp_pct": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        },
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "active": {"type": "boolean"}
+      }
+    },
+    "passiveEffect": {
+      "allOf": [
+        {"$ref": "#/$defs/effect"},
+        {
+          "type": "object",
+          "required": ["trigger"],
+          "properties": {
+            "trigger": {"enum": ["on_hit", "on_battle_start", "on_ability_hit", "interval"]},
+            "rank_source": {"enum": ["Q", "W", "E", "R"]}
+          }
+        }
+      ]
+    },
+    "effect": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "enum": [
+            "damage",
+            "heal",
+            "shield",
+            "status",
+            "empower_attack",
+            "periodic_damage",
+            "delayed",
+            "stat_buff",
+            "resource",
+            "cooldown_reset"
+          ]
+        },
+        "target": {"enum": ["self", "enemy"]},
+        "damage_type": {"enum": ["physical", "magic", "true"]},
+        "amount": {"$ref": "#/$defs/rankedNumber"},
+        "duration_ms": {"$ref": "#/$defs/rankedNumber"},
+        "cost": {"$ref": "#/$defs/rankedNumber"},
+        "scaling": {"type": "array", "items": {"$ref": "#/$defs/scaling"}},
+        "status": {"type": "string"},
+        "params": {"type": "object"},
+        "max_stacks": {"type": "integer", "minimum": 1},
+        "stacking": {"enum": ["refresh", "add_refresh", "add", "independent"]},
+        "dot": {"$ref": "#/$defs/dot"},
+        "on_hit_status": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "on_hit_effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "interval_ms": {"type": "integer", "minimum": 1},
+        "ticks": {"type": "integer", "minimum": 1},
+        "delay_ms": {"type": "integer", "minimum": 1},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "mods": {"type": "array", "items": {"$ref": "#/$defs/statMod"}},
+        "ability": {"type": "string"},
+        "name": {"type": "string"}
+      }
+    },
+    "dot": {
+      "type": "object",
+      "required": ["damage_type", "amount", "tick_interval_ms", "ticks"],
+      "properties": {
+        "damage_type": {"enum": ["physical", "magic", "true"]},
+        "amount": {"$ref": "#/$defs/rankedNumber"},
+        "scaling": {"type": "array", "items": {"$ref": "#/$defs/scaling"}},
+        "tick_interval_ms": {"type": "integer", "minimum": 1},
+        "ticks": {"type": "integer", "minimum": 1}
+      }
+    },
+    "scaling": {
+      "type": "object",
+      "required": ["stat", "ratio"],
+      "properties": {
+        "stat": {"type": "string"},
+        "ratio": {"$ref": "#/$defs/rankedNumber"},
+        "status": {"type": "string"},
+        "mode": {"enum": ["add", "multiply", "percent_of_base"]}
+      }
+    },
+    "statMod": {
+      "type": "object",
+      "required": ["stat"],
+      "properties": {
+        "stat": {"type": "string"},
+        "flat": {"$ref": "#/$defs/rankedNumber"},
+        "percent": {"$ref": "#/$defs/rankedNumber"}
+      }
+    },
+    "rankedNumber": {
+      "oneOf": [
+        {"type": "number"},
+        {"type": "array", "minItems": 1, "items": {"type": "number"}}
+      ]
+    }
+  }
+}

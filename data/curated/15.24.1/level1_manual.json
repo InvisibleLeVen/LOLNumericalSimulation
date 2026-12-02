@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "patch": "15.24.1",
+  "notes": [
+    "Hand-reviewed level-1 overrides. Applied after the auto-generated draft.",
+    "These champions still need full level 2-20 mechanics; level1_complete stays false until the pass is finished."
+  ],
+  "champions": {
+    "Rengar": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values from Meraki/Wiki (rank 1).",
+        "Ferocity empowerment is not modelled; at level 1 the fight is too short to reach four stacks in most cases.",
+        "W grey-health healing is not modelled; it starts at zero and requires damage taken."
+      ],
+      "passive": {
+        "name": "Unseen Predator / Ferocity",
+        "description": "Ferocity empowerment not modelled at level 1.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 1,
+          "tags": [
+            "empower"
+          ],
+          "ai": {
+            "priority": 3
+          },
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 3000,
+              "charges": 2,
+              "damage_type": "physical",
+              "amount": 30,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.0
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 3000,
+              "params": {
+                "pct": 40
+              }
+            }
+          ],
+          "cooldown_ms": [
+            6000,
+            5500,
+            5000,
+            4500,
+            4000
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [
+            "magic",
+            "heal"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ],
+          "cooldown_ms": [
+            16000,
+            14500,
+            13000,
+            11500,
+            10000
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [
+            "physical",
+            "slow"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 55,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.8
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "slow",
+              "duration_ms": 1750,
+              "params": {
+                "pct": 30
+              }
+            }
+          ],
+          "cooldown_ms": [
+            10000,
+            10000,
+            10000,
+            10000,
+            10000
+          ]
+        }
+      }
+    },
+    "Vayne": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "handler": "vayne",
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values.",
+        "Silver Bolts (W) is modelled by a handler; it triggers on every third basic attack when W is learned.",
+        "Passive movement speed has no combat effect in the standstill model.",
+        "Condemn wall stun is not modelled because there is no terrain."
+      ],
+      "passive": {
+        "name": "Night Hunter",
+        "description": "Movement speed (no combat effect).",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [
+            "empower",
+            "dash"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 3000,
+              "charges": 1,
+              "damage_type": "physical",
+              "amount": 0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.75
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 0,
+          "tags": [
+            "passive"
+          ],
+          "ai": {},
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [
+            "physical",
+            "knockback"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 50,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Yasuo": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values.",
+        "Sweeping Blade uses a 5s per-target cooldown, so it cannot be spammed every 0.5s on one target.",
+        "Flow shield and Wind Wall projectile blocking are not modelled."
+      ],
+      "passive": {
+        "name": "Way of the Wanderer",
+        "description": "Flow shield not modelled.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [
+            "physical"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.05
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 0,
+          "tags": [
+            "defensive"
+          ],
+          "ai": {},
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 100,
+          "tags": [
+            "magic",
+            "dash"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.2
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ],
+          "per_target_cooldown_ms": 5000
+        }
+      }
+    },
+    "Sejuani": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values.",
+        "Permafrost (E) requires four Frost stacks on the target; attacks and Winter's Wrath apply them.",
+        "Icebreaker's frozen-mark damage is not modelled; Frost Armor is approximated as a start-of-battle resistance buff."
+      ],
+      "passive": {
+        "name": "Fury of the North",
+        "description": "Frost Armor approximated as bonus resistances at battle start; attacks apply Frost when E is learned.",
+        "effects": [
+          {
+            "trigger": "on_battle_start",
+            "type": "stat_buff",
+            "target": "self",
+            "duration_ms": 60000,
+            "mods": [
+              {
+                "stat": "armor",
+                "flat": 10
+              },
+              {
+                "stat": "magic_resist",
+                "flat": 10
+              }
+            ]
+          },
+          {
+            "trigger": "on_hit",
+            "rank_source": "E",
+            "type": "status",
+            "target": "enemy",
+            "status": "frost",
+            "duration_ms": 5000,
+            "max_stacks": 4,
+            "stacking": "add_refresh"
+          }
+        ]
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [
+            "magic",
+            "knockup",
+            "dash"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 90,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 500,
+              "params": {}
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [
+            "physical",
+            "frost"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.12
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "frost",
+              "duration_ms": 5000,
+              "max_stacks": 4,
+              "stacking": "add_refresh"
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [
+            "magic",
+            "stun"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 55,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000,
+              "params": {}
+            }
+          ],
+          "requires_target_status": "frost",
+          "requires_target_stacks": 4,
+          "consumes_target_stacks": true
+        }
+      }
+    },
+    "Rumble": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values.",
+        "Flamespitter is modelled as 12 ticks over 3 seconds at the rank-1 per-tick values.",
+        "Heat/Danger Zone/Overheat are not modelled.",
+        "Electro Harpoon has two charges with a 6s recharge and a 0.5s static cooldown."
+      ],
+      "passive": {
+        "name": "Junkyard Titan",
+        "description": "Heat/Overheat not modelled.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [
+            "magic",
+            "aoe",
+            "dot"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "periodic_damage",
+              "damage_type": "magic",
+              "amount": 5,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.0917
+                },
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.005
+                }
+              ],
+              "interval_ms": 250,
+              "ticks": 12
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [
+            "defensive",
+            "shield"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 25,
+              "duration_ms": 1500,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.04
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [
+            "magic"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 55,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "slow",
+              "duration_ms": 2000,
+              "params": {
+                "pct": 15
+              }
+            }
+          ],
+          "max_charges": 2,
+          "charge_recharge_ms": 6000
+        }
+      }
+    },
+    "Trundle": {
+      "coverage": "partial",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Hand-reviewed level-1 Q/W/E values.",
+        "Chomp grants Trundle 20 AD and reduces the target's AD by 10 for 5s after the empowered attack.",
+        "Pillar slow has no combat effect in the standstill model; passive heal on minion death is irrelevant."
+      ],
+      "passive": {
+        "name": "King's Tribute",
+        "description": "Heals on nearby enemy death (no minions).",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [
+            "empower"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 7000,
+              "charges": 1,
+              "damage_type": "physical",
+              "amount": 10,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.15
+                }
+              ],
+              "on_hit_effects": [
+                {
+                  "type": "stat_buff",
+                  "target": "self",
+                  "duration_ms": 5000,
+                  "mods": [
+                    {
+                      "stat": "attack_damage",
+                      "flat": 20
+                    }
+                  ]
+                },
+                {
+                  "type": "stat_buff",
+                  "target": "enemy",
+                  "duration_ms": 5000,
+                  "mods": [
+                    {
+                      "stat": "attack_damage",
+                      "flat": -10
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [
+            "buff"
+          ],
+          "ai": {},
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 8000,
+              "params": {
+                "pct": 30
+              }
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 0,
+          "tags": [
+            "utility"
+          ],
+          "ai": {},
+          "active": false,
+          "effects": []
+        }
+      }
+    }
+  }
+}

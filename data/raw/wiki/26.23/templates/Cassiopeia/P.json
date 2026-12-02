@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Cassiopeia/Serpentine Grace",
+  "title": "Template:Data Cassiopeia/Serpentine Grace",
+  "revid": 4060357,
+  "timestamp": "2026-09-09T19:54:03Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Serpentine Grace|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Cassiopeia\n|skill        = I\n|icon         = Serpentine Grace.png\n|blurb        = {{sbc|Innate:}} {{ci|Cassiopeia}} increases the effectiveness of all {{sti|ms|{{as|Movement Speed}}}} bonuses by a percentage.\n|description  = {{sbc|Innate:}} '''Cassiopeia''' increases the effectiveness of all {{as|movement speed}} bonuses by {{pplevel|5 to 36|key=%}}.\n|targeting    = Passive\n|affects      = Self\n|notes        = \n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Cassiopeia%2FSerpentine+Grace&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

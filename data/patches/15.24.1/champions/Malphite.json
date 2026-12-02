@@ -1,0 +1,369 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Malphite",
+  "display_name": "Malphite",
+  "title": "Shard of the Monolith",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 665,
+      "growth": 104,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280,
+      "growth": 60,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 40,
+      "growth": 4.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62,
+      "growth": 4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 7,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.3,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.736,
+    "attack_speed_growth_pct": 3.4
+  },
+  "passive": {
+    "name": "Granite Shield",
+    "description": "Starts with a shield equal to 10% maximum health (handler).",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SeismicShard",
+      "name": "Seismic Shard",
+      "description": "Malphite sends a shard of the earth through the ground at his foe, dealing damage upon impact and stealing Move Speed for 3 seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        70.0,
+        75.0,
+        80.0,
+        85.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            70,
+            120,
+            170,
+            220,
+            270
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "slow",
+          "duration_ms": 3000,
+          "params": {
+            "pct": [
+              -20,
+              -25,
+              -30,
+              -35,
+              -40
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "slow"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "Obduracy",
+      "name": "Thunderclap",
+      "description": "Malphite attacks with such force that it creates a sonic boom. For the next few seconds, his attacks create aftershocks in front of him.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        30.0,
+        35.0,
+        40.0,
+        45.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 6000,
+          "damage_type": "magic",
+          "amount": [
+            30,
+            45,
+            60,
+            75,
+            90
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.2
+            },
+            {
+              "stat": "armor",
+              "ratio": [
+                0.1,
+                0.15,
+                0.2,
+                0.25,
+                0.3
+              ]
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower",
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "Landslide",
+      "name": "Ground Slam",
+      "description": "Malphite slams the ground, sending out a shockwave that deals magic damage based on his Armor and reduces the Attack Speed of enemies for a short duration.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        7000,
+        7000,
+        7000,
+        7000,
+        7000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60,
+            100,
+            140,
+            180,
+            220
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            },
+            {
+              "stat": "armor",
+              "ratio": 0.3
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "attack_speed_pct",
+          "duration_ms": 3000,
+          "params": {
+            "pct": [
+              -30,
+              -35,
+              -40,
+              -45,
+              -50
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "attack_speed_slow"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "UFSlash",
+      "name": "Unstoppable Force",
+      "description": "Malphite launches himself to a location at high speed, damaging enemies and knocking them into the air.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        130000,
+        105000,
+        80000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            200,
+            300,
+            400
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.9
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "knockup"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": "malphite",
+    "coverage": "partial",
+    "level1_complete": true,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Granite Shield is applied once at battle start; its out-of-combat recharge is not modelled.",
+      "Thunderclap's passive armour amplification is not modelled.",
+      "Unstoppable Force is treated as a direct knock-up and damage event."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

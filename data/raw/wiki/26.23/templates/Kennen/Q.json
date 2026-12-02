@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Kennen/Thundering Shuriken",
+  "title": "Template:Data Kennen/Thundering Shuriken",
+  "revid": 3936401,
+  "timestamp": "2025-07-24T16:45:55Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Thundering Shuriken|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Kennen\n|skill        = Q\n|icon         = Thundering Shuriken.png\n|blurb        = {{sbc|Active:}} {{ci|Kennen}} throws a shuriken in the target direction that deals {{as|magic damage}} to the first enemy hit.\n|description  = {{sbc|Active:}} '''Kennen''' throws a shuriken in the target direction that deals {{as|magic damage}} to the first enemy hit.\n|leveling     = {{st|Magic Damage|{{ap|75 to 275}} {{as|(+ 75% AP)}}}}\n|cooldown     = {{ap|7 to 4}}\n|cast time    = {{fd|0.175}}\n|cost         = {{ap|60 to 40}}\n|costtype     = Energy\n|target range = 1050\n|width        = {{tip|er|icononly=true}} 100\n|speed        = 1700\n|targeting    = Direction\n|affects      = Enemies\n|damagetype   = Magic\n|spellshield  = True\n|spelleffects = Single target\n|projectile   = True\n|grounded     = \n|knockdown    = \n|notes        = \n{{Effect at cast time start}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Kennen%2FThundering+Shuriken&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

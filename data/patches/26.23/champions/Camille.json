@@ -1,0 +1,311 @@
+{
+  "patch": "26.23",
+  "champion_id": "Camille",
+  "display_name": "Camille",
+  "title": "The Steel Shadow",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 99.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 375.0,
+      "growth": 52.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68.0,
+      "growth": 3.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.15,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.644,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.643999993801116
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Periodically, Camille's next basic attack on-hit against an enemy champion grants her a shield equal to {{sti|{{pplevel|key=%|10 to 25 for 4|1 to 19 of her maximum health}}}}, lasting for 2 seconds and absorbing damage from either exclusively physical damage or magic damage, based on which type the target has previously dealt most of against champions as well as on Camille's current {{sti|armor}} and {{sti|magic resistance}}. Innate: Periodically, {{cis|Camille}} next basic attack against a champion will on-hit grant her a shield against their damage type (physical|pdamage or magical|mdamage) for a short time.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "CamilleQ",
+      "name": "Precision Protocol",
+      "description": "Active: Camille empowers her next basic attack within 4 seconds to have an uncancellable windup, gain {{sti|range|50 bonus range}}, deal bonus physical damage and grant her {{sti|movement speed|bonus movement speed}} for 1 second. This attack cannot critically strike. After 0.25 seconds of using the empowered attack, Precision Protocol can then be recast within the next 3.5 seconds at no additional cost. Recast: Camille mimics the first cast's effects. If Precision Protocol is recast after 1.5 seconds of the first attack, then the bonus damage is doubled, and {{pp|key=%|40 to 100 for 16|formula=36%+(4%*level). Capped at level 16}} of the attack's total damage will be dealt as {{sti|true damage}}. Active: {{cis|Camille}} next basic attack deals bonus physical damage and grants her {{sti|ms|bonus movement speed}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.2
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "CamilleW",
+      "name": "Tactical Sweep",
+      "description": "Active: Camille sweeps her leg in a cone in the target direction over 1.1 seconds, during which she is ghosted and unable to declare basic attacks. Afterwards, she deals physical damage to all enemies within. Enemies hit by the outer half of the cone take bonus physical damage|physical damage, capped at 300 against monsters, and are slowed by 80% decaying over 2 seconds. Camille is healed for 100% of this bonus damage post-mitigation against enemy champions in the outer half. Non-epic monsters take 50% damage from Tactical Sweep. Active: {{ci|Camille}} briefly becomes ghosted and sweeps her leg after a delay, dealing physical damage to enemies hit in a cone. Enemies in the outer half are slowed and take increased damage, while also healing her.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11500,
+        11000,
+        10500,
+        10000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            85.0,
+            110.0,
+            135.0,
+            160.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "CamilleE",
+      "name": "Hookshot",
+      "description": "Active: Camille fires a grapple in the target direction. If the grapple collides with terrain, Camille will dash to the collision point and upon arrival attach to the terrain for 1 second, during which she gains the ability to cast Camille. Camille will be knocked down by any immobilizing or polymorphing crowd control during the dash. Other abilities can be cast during the ability. Casting Camille will cause the grapple to disappear if it is in flight. Active: {{ci|Camille}} fires a grapple, dashing onto any terrain she hits and briefly perching onto it.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        16000,
+        15000,
+        14000,
+        13000,
+        12000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "stun",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "CamilleR",
+      "name": "The Hextech Ultimatum",
+      "description": "Active: Camille becomes untargetable and leaps with displacement immunity towards the target enemy champion over 0.5 seconds, revealing them for the duration and disrupting their ongoing channels. Upon landing on the target, she becomes targetable again and creates a hexagonal zone around her current location for a duration, knocking away all other nearby enemies on impact to the edge of the zone, though not through terrain. The target cannot escape the zone through any means. While within the zone, Camille's basic attacks against the target deal bonus magic damage. Active: {{ci|Camille}} dives onto an enemy champion, creating a zone around the target and knocking away all other enemies.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        140000,
+        127500,
+        115000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "stun",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Camille/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Camille/Precision Protocol",
+          "revid": 3972807,
+          "timestamp": "2025-12-07T12:15:40Z"
+        },
+        "W": {
+          "title": "Template:Data Camille/Tactical Sweep",
+          "revid": 4065255,
+          "timestamp": "2026-09-23T08:42:31Z"
+        },
+        "E": {
+          "title": "Template:Data Camille/Hookshot",
+          "revid": 4085723,
+          "timestamp": "2026-10-16T10:34:04Z"
+        },
+        "R": {
+          "title": "Template:Data Camille/The Hextech Ultimatum",
+          "revid": 4098910,
+          "timestamp": "2026-12-02T03:24:33Z"
+        },
+        "P": {
+          "title": "Template:Data Camille/Adaptive Defenses",
+          "revid": 4051341,
+          "timestamp": "2026-08-12T12:00:14Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

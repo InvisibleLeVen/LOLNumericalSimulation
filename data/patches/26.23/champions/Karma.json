@@ -1,0 +1,325 @@
+{
+  "patch": "26.23",
+  "champion_id": "Karma",
+  "display_name": "Karma",
+  "title": "The Enlightened One",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 630.0,
+      "growth": 109.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 374.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 28.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 49.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 13.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 525,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.3,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: {{ais|Mantra|Karma}} {{sti|current cooldown}} is reduced by 4 seconds for each enemy champion hit by Karma's damaging abilities. Innate: {{ais|Mantra|Karma}} current cooldown is {{sti|cdr|reduced}} by a few seconds for each enemy champion hit by {{cis|Karma}} damaging abilities.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "KarmaQ",
+      "name": "Inner Flame",
+      "description": "Active: Karma fires a bolt in the target direction that explodes on the first enemy hit, dealing magic damage to nearby enemies and slowing them by 40% for 1.5 seconds. Active: {{ci|Karma}} fires a bolt in the target direction that explodes on the first enemy hit, dealing magic damage to nearby enemies and briefly slowing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            110.0,
+            160.0,
+            210.0,
+            260.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "KarmaW",
+      "name": "Focused Resolve",
+      "description": "Active: Karma deals magic damage to the target enemy champion, monster or pet and forms a tether between her and them for 2 seconds, during which they are revealed. If the tether is not broken by the end of its duration, the target is dealt the same magic damage again and is rooted for a duration, during which they are revealed. Active: {{ci|Karma}} deals magic damage and tethers to the target enemy champion, monster or pet.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            65.0,
+            90.0,
+            115.0,
+            140.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.45
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "KarmaE",
+      "name": "Inspire",
+      "description": "Active: Karma grants a shield to herself or the target allied champion for 2.5 seconds as well as {{sti|ms|40% bonus movement speed}} for 2 seconds. Active: {{ci|Karma}} applies a shield on herself or the target allied champion for a short time, which briefly grants {{sti|ms|bonus movement speed}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        60.0,
+        65.0,
+        70.0,
+        75.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "target": "self",
+          "amount": [
+            80.0,
+            130.0,
+            180.0,
+            230.0,
+            280.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ],
+          "duration_ms": 2500
+        }
+      ],
+      "ai": {},
+      "tags": [],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "KarmaR",
+      "name": "Mantra",
+      "description": "Active: Karma empowers her next basic ability within 8 seconds for an additional effect. Karma begins the game with one rank in Mantra. Her empowered abilities scale based on Mantra's rank. Mantra can be used while affected by cast-inhibiting crowd control. Active: {{ci|Karma}} empowers her next ability within a period to apply an additional effect.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "R cooldown missing/zero in Wiki template; fallback 5s"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Karma/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Karma/Inner Flame",
+          "revid": 3875842,
+          "timestamp": "2025-03-19T09:48:06Z"
+        },
+        "W": {
+          "title": "Template:Data Karma/Focused Resolve",
+          "revid": 3968365,
+          "timestamp": "2025-11-19T20:45:33Z"
+        },
+        "E": {
+          "title": "Template:Data Karma/Inspire",
+          "revid": 4008449,
+          "timestamp": "2026-04-14T19:14:51Z"
+        },
+        "R": {
+          "title": "Template:Data Karma/Mantra",
+          "revid": 4005102,
+          "timestamp": "2026-04-03T21:44:38Z"
+        },
+        "P": {
+          "title": "Template:Data Karma/Gathering Fire",
+          "revid": 3985386,
+          "timestamp": "2026-01-20T00:26:28Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

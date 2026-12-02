@@ -1,0 +1,310 @@
+{
+  "patch": "26.23",
+  "champion_id": "Singed",
+  "display_name": "Singed",
+  "title": "The Mad Chemist",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 96.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 330.0,
+      "growth": 45.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 34.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 3.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.7,
+    "attack_speed_growth_pct": 1.9,
+    "attack_speed_ratio": 0.69
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever Singed moves near a champion, he gains a stack of Noxious Slipstream for 2 seconds, refreshing on subsequent passes and stacking up to 25 times. Noxious Slipstream: For each stack, Singed gains {{sti|ms|25% bonus movement speed}}, up to a maximum of 625%|ms. This effect cannot occur on the same target more than once every few seconds. Innate: Whenever {{ci|Singed}} moves near a champion, he gains {{sti|ms|bonus movement speed}} for a short time, which refreshes on subsequent passes and stacks up to a cap. This effect cannot occur on the same target more than once every few seconds.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SingedQ",
+      "name": "Poison Trail",
+      "description": "Toggle: Singed continually creates a toxic cloud in his wake that lingers for 3.25 seconds. The cloud inflicts poison to enemies within. Poison Trail is toggled off automatically if Singed becomes unable to pay its {{sti|mana}} cost. nolink=true: The target takes magic damage every 0.25 seconds over 2 seconds as well as upon being hit if not currently affected. Subsequent inflictions refresh the duration. Singed earns the kill credit of enemy minions that are poisoned and would die to the damage of allied minions within the time before the next damage instance. Toggle: {{ci|Singed}} continually creates a toxic cloud that shortly lingers in his wake, which continually inflicts poison to enemies within.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            5.0,
+            7.5,
+            10.0,
+            12.5,
+            15.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.425
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SingedW",
+      "name": "Mega Adhesive",
+      "description": "Active: Singed spills a potent adhesive that lands at the target location after 0.375 seconds, creating a field for 3 seconds that grounds enemies within and slows them. Active: {{ci|Singed}} creates a field of adhesive at the target location for a short time that grounds and slows enemies within.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        17000,
+        16000,
+        15000,
+        14000,
+        13000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SingedE",
+      "name": "Fling",
+      "description": "Active: Singed flings the target enemy 550 units over himself over {{rutngt|0.666}}, dealing magic damage. The damage based on the target's health ratio is capped at 300 against minions and monsters. If the target lands on {{ais|Mega Adhesive|Singed}} area of effect after the displacement, they are rooted for a duration. Active: {{ci|Singed}} flings the target enemy, dealing magic damage based on their maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        10000,
+        9500,
+        9000,
+        8500,
+        8000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            60.0,
+            70.0,
+            80.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "target_max_health",
+              "ratio": 0.06
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SingedR",
+      "name": "Insanity Potion",
+      "description": "Active: Singed empowers himself for 25 seconds with {{sti|ap|ability power}}, {{sti|armor|bonus armor}}, {{sti|mr|bonus magic resistance}}, {{sti|ms|bonus movement speed}}, {{sti|bonus health regeneration}}, and {{sti|bonus mana regeneration}}. During this time, Singed additionally applies Grievous Wounds for 1 second, which refreshes every 0.25 seconds while the poison persists. Active: {{ci|Singed}} empowers himself for some time with {{sti|ap|bonus ability power}}, {{sti|armor|bonus armor}}, {{sti|mr|bonus magic resist}}, {{sti|ms|bonus movement speed}}, {{sti|bonus health regen}}, and {{sti|bonus mana regen}}.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        100000,
+        100000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q cooldown missing/zero in Wiki template; fallback 5s"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Singed/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Singed/Poison Trail",
+          "revid": 4006737,
+          "timestamp": "2026-04-07T16:37:19Z"
+        },
+        "W": {
+          "title": "Template:Data Singed/Mega Adhesive",
+          "revid": 4001677,
+          "timestamp": "2026-03-22T11:27:51Z"
+        },
+        "E": {
+          "title": "Template:Data Singed/Fling",
+          "revid": 4026605,
+          "timestamp": "2026-06-10T02:27:22Z"
+        },
+        "R": {
+          "title": "Template:Data Singed/Insanity Potion",
+          "revid": 4005000,
+          "timestamp": "2026-04-03T16:01:54Z"
+        },
+        "P": {
+          "title": "Template:Data Singed/Noxious Slipstream",
+          "revid": 3985843,
+          "timestamp": "2026-01-21T20:18:22Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

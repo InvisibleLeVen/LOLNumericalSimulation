@@ -1,0 +1,317 @@
+{
+  "patch": "26.23",
+  "champion_id": "Illaoi",
+  "display_name": "Illaoi",
+  "title": "The Kraken Priestess",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 656.0,
+      "growth": 115.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 350.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 65.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.5,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.5,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Periodically, Illaoi spawns a Tentacle|buzzword2 on the nearest terrain, if no other Tentacle is around it. Tentacles fully spawn after a 2 second delay and are untargetable in the meantime. Tentacles|buzzword2 are commanded to attack by Illaoi's abilities, dealing {{pplevel|9 to 180 (+ 110% AD) (+ 40% AP) physical damage|physical damage}} to all enemies struck, increased by {{pp|0;10 to 30|0 to 5 for 6|key=%|formula=100% + 10% at rank 1, then 5% per rank|type = 20px|link= Tentacle Smash's rank}}. Each enemy individually reduces the slam damage by 50% for every slam they were hit by in the last 0.66 seconds, capped at 75% less damage. Each Tentacle|buzzword2 also heals Illaoi for 5% of her missing health if it hits at least one enemy champion. See Pets for more details about Tentacles|buzzword2. Innate: Periodically, a Tentacle|buzzword2 will spawn next to nearby terrain. It can be killed by enemy basic attacks and will become dormant if {{ci|Illaoi}} leaves it alone. A Tentacle|buzzword2 only attacks through Illaoi's abilities and does so by slamming the ground once, dealing physical damage to enemies hit. Whenever it hits at least one enemy champion, Illaoi is healed for a portion of her missing health.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "IllaoiQ",
+      "name": "Tentacle Smash",
+      "description": "Passive: Tentacle|buzzword2 damage is increased. Active: Illaoi slams down a Tentacle|buzzword2 in the target direction. Illaoi reveals herself during the cast if there is an enemy champion nearby. Passive: Illaoi|Tentacle|buzzword2 damage is increased.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 750,
+      "cooldown_ms": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": 10.0,
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "IllaoiW",
+      "name": "Harsh Lesson",
+      "description": "Active: Illaoi empowers her next basic attack within 6 seconds to have an uncancellable windup, gain {{sti|range|225 bonus range}} and cause her to leap to the target's location if they are beyond her normal basic attack range. The attack deals additional physical damage|physical damage, with a minimum threshold, and capped at 300 against non-champions, and commands all Tentacles|buzzword2 in range to attack the target. The minimum additional damage can also be applied against turrets. Harsh Lesson resets Illaoi's basic attack timer. Harsh Lesson can be activated during Illaoi's other abilities. If the leap is interrupted, the ability is cancelled and put on cooldown. Active: {{cis|Illaoi}} next basic attack gains {{sti|bonus attack range}} and causes her to leap to her target, dealing additional physical damage|physical damage and commanding nearby Tentacles|buzzword2 to attack the target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "IllaoiE",
+      "name": "Test of Spirit",
+      "description": "Active: Illaoi launches a tendril in the target direction that stops at the first enemy hit, pulling their Spirit|buzzword out in front of Illaoi over 0.75 seconds if they are a champion. The target is tethered to the Spirit|buzzword for 7 seconds, revealing them in addition to granting sight of the area around them while the tether remains. The Spirit|buzzword spawns with the target's current {{sti|health|health}}, {{sti|armor}} and {{sti|mr|magic resist}}, and echoes a portion of the pre-mitigation damage received to the tethered champion, with the last hits before it dies potentially echoing reduced damage. When the Spirit|buzzword is killed or the target leaves tether range, the tether is severed, marking the target as a Vessel|buzzword3 for 4 seconds and slowing them by 80% for 1.5 seconds once the tether returns back to them. Each Tentacle|buzzword2 autonomously attacks the closest Vessel|buzzword3 or Spirit|buzzword, prioritizing the latter, once every {{pp|4.5 to 3.5 for 3|1 to 13|formula=4-0.5 every 6 levels, with an up to 0.5-second delay. Cooldown starts upon starting the slam.}} seconds. Active: {{ci|Illaoi}} reaches with a tendril in the target direction that stops upon the first enemy hit. If the target is a champion, she rips their Spirit|buzzword out from them to stand before her.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        15000,
+        14000,
+        13000,
+        12000
+      ],
+      "cost": [
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            25.0,
+            30.0,
+            35.0,
+            40.0,
+            45.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "IllaoiR",
+      "name": "Leap of Faith",
+      "description": "Active: Illaoi gains displacement immunity and leaps into the air for the cast time. She then slams her idol into the ground, dealing physical damage to nearby enemies. For each enemy champion hit, a Tentacle|buzzword2 is summoned for 8 seconds (up to a maximum of 6 summons). For the duration, {{ais|Harsh Lesson|Illaoi}} {{sti|cooldown}} is halved, all Tentacles|buzzword2 awakened by Illaoi are untargetable, will not show their hitboxes, nor go dormant, and will take 0.5 seconds to make an attack; however they will then incur a lockout of 0.5 seconds before being able to start a new attack. This does not affect the Tentacle|buzzword2 attack from Illaoi. Active: {{ci|Illaoi}} becomes unstoppable before dealing physical damage to nearby enemies. For each enemy champion hit, a Tentacle|buzzword2 is summoned around her for a period.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        120000,
+        107500,
+        95000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            150.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W damage values could not be parsed (variables/multi-part); manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Illaoi/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Illaoi/Tentacle Smash",
+          "revid": 4098355,
+          "timestamp": "2026-11-29T22:12:47Z"
+        },
+        "W": {
+          "title": "Template:Data Illaoi/Harsh Lesson",
+          "revid": 4078463,
+          "timestamp": "2026-10-07T11:51:01Z"
+        },
+        "E": {
+          "title": "Template:Data Illaoi/Test of Spirit",
+          "revid": 4093075,
+          "timestamp": "2026-11-07T14:10:15Z"
+        },
+        "R": {
+          "title": "Template:Data Illaoi/Leap of Faith",
+          "revid": 4090698,
+          "timestamp": "2026-10-27T12:13:35Z"
+        },
+        "P": {
+          "title": "Template:Data Illaoi/Prophet of an Elder God",
+          "revid": 4070338,
+          "timestamp": "2026-09-29T18:54:26Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

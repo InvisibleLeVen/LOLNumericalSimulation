@@ -1,0 +1,379 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Darius",
+  "display_name": "Darius",
+  "title": "the Hand of Noxus",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 652,
+      "growth": 114,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 263,
+      "growth": 58,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 37,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 64,
+      "growth": 5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 10,
+      "growth": 0.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.6,
+      "growth": 0.35,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.0
+  },
+  "passive": {
+    "name": "Hemorrhage",
+    "description": "Attacks and damaging abilities apply a bleed stack (max 5), each dealing physical damage over 5s.",
+    "effects": [
+      {
+        "trigger": "on_hit",
+        "type": "status",
+        "target": "enemy",
+        "status": "bleed",
+        "duration_ms": 5000,
+        "max_stacks": 5,
+        "stacking": "add_refresh",
+        "dot": {
+          "damage_type": "physical",
+          "amount": 12,
+          "scaling": [
+            {
+              "stat": "level",
+              "ratio": 1.0
+            }
+          ],
+          "tick_interval_ms": 1000,
+          "ticks": 5
+        }
+      }
+    ]
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "DariusCleave",
+      "name": "Decimate",
+      "description": "Darius winds up and swings his axe in a wide circle. Enemies struck by the blade take more damage than those struck by the handle. Darius heals based on enemy champions and large monsters hit by the blade.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 400,
+      "cooldown_ms": [
+        9000,
+        8000,
+        7000,
+        6000,
+        5000
+      ],
+      "cost": [
+        25.0,
+        30.0,
+        35.0,
+        40.0,
+        45.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50,
+            80,
+            110,
+            140,
+            170
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": [
+                1.0,
+                1.1,
+                1.2,
+                1.3,
+                1.4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "bleed",
+          "duration_ms": 5000,
+          "max_stacks": 5,
+          "stacking": "add_refresh",
+          "dot": {
+            "damage_type": "physical",
+            "amount": 12,
+            "scaling": [
+              {
+                "stat": "level",
+                "ratio": 1.0
+              }
+            ],
+            "tick_interval_ms": 1000,
+            "ticks": 5
+          }
+        },
+        {
+          "type": "heal",
+          "amount": 0,
+          "scaling": [
+            {
+              "stat": "missing_health",
+              "ratio": 0.17
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "aoe",
+        "heal",
+        "bleed"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "DariusNoxianTacticsONH",
+      "name": "Crippling Strike",
+      "description": "Darius's next attack strikes an enemy's crucial artery. As they bleed out, their Move Speed is slowed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4500,
+          "damage_type": "physical",
+          "amount": 0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": [
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6
+              ]
+            }
+          ],
+          "on_hit_status": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "slow",
+              "duration_ms": 1000,
+              "params": {
+                "pct": 90
+              }
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower",
+        "slow",
+        "bleed"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "DariusAxeGrabCone",
+      "name": "Apprehend",
+      "description": "Darius hones his axe, passively causing his physical damage to ignore a percentage of his target's Armor. When activated, Darius sweeps up his enemies with his axe's hook and pulls them to him.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        26000,
+        23500,
+        21000,
+        18500,
+        16000
+      ],
+      "cost": [
+        70.0,
+        60.0,
+        50.0,
+        40.0,
+        30.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "utility"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "DariusExecute",
+      "name": "Noxian Guillotine",
+      "description": "Darius leaps to an enemy champion and strikes a lethal blow, dealing true damage. This damage is increased for each stack of Hemorrhage on the target. If Noxian Guillotine is a killing blow, its cooldown is refreshed for a brief duration.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        120000,
+        100000,
+        80000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "true",
+          "amount": [
+            125,
+            250,
+            375
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.75
+            },
+            {
+              "stat": "target_status_stacks",
+              "status": "bleed",
+              "ratio": 0.2,
+              "mode": "multiply"
+            }
+          ]
+        }
+      ],
+      "ai": {
+        "execute_below_enemy_hp_pct": 0.5
+      },
+      "tags": [
+        "execute",
+        "true_damage"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": "darius",
+    "coverage": "partial",
+    "level1_complete": true,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Noxian Might is approximated as a flat attack-damage buff while the target has five Hemorrhage stacks.",
+      "Apprehend's active pull is omitted (no movement); its passive armour penetration is applied by the handler.",
+      "Hemorrhage tick damage is level-scaled and stacks up to five."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

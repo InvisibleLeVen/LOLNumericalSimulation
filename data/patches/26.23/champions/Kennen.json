@@ -1,0 +1,352 @@
+{
+  "patch": "26.23",
+  "champion_id": "Kennen",
+  "display_name": "Kennen",
+  "title": "The Heart of the Tempest",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 580.0,
+      "growth": 98.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 200.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 29.0,
+      "growth": 4.95,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 48.0,
+      "growth": 3.75,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "energy",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.65,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 50.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.4,
+    "attack_speed_ratio": 0.689999997615814
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Kennen's abilities apply a stack of Mark of the Storm to enemies hit for 6 seconds, refreshing on subsequent applications and stacking up to 3 times. The third stack against a target consumes them all to stun them for 1.25 seconds and restore {{sti|25 energy}}. The stun duration is reduced to 0.5 seconds if this occurs on the same target again within 6 seconds. Kennen can apply only up to 3 stacks on a target. Innate: {{cis|Kennen}} abilities apply a stack of Mark of the Storm to enemies hit. The third stack consumes them all to briefly stun the target and restore {{sti|energy}}. The duration is dramatically reduced if this occurs on the same target again within a few seconds.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "KennenQ",
+      "name": "Thundering Shuriken",
+      "description": "Active: Kennen throws a shuriken in the target direction that deals magic damage to the first enemy hit. Active: {{ci|Kennen}} throws a shuriken in the target direction that deals magic damage to the first enemy hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 175,
+      "cooldown_ms": [
+        7000,
+        6250,
+        5500,
+        4750,
+        4000
+      ],
+      "cost": [
+        60.0,
+        55.0,
+        50.0,
+        45.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            125.0,
+            175.0,
+            225.0,
+            275.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "KennenW",
+      "name": "Electrical Surge",
+      "description": "Passive: Kennen's basic attacks on-attack generate a stack of Electrical Surge, stacking up to 4 times. At 4 stacks, his next basic attack on-attack consumes all stacks to both deal bonus magic damage and apply a stack of Kennen on-hit. This damage can critically strike for {{critical damage|140|40|critical damage}} damage. Kennen gains maximum stacks of Electrical Surge upon respawning. Active: Kennen sends out a surge of electricity that deals magic damage to all nearby enemies afflicted by Kennen or within Kennen. An enemy within icononly = true 775 units with Kennen or inside Kennen is required to cast this ability. The target does not have to be visible to be targeted by this ability. Passive: {{cis|Kennen}} basic attacks on-attack generate a stack of Electrical Surge, which stacks up to a cap. At max stacks, his next basic attack consumes them all to deal bonus magic damage and apply a stack of Kennen.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        13000,
+        11250,
+        9500,
+        7750,
+        6000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4500,
+          "damage_type": "magic",
+          "amount": [
+            35.0,
+            45.0,
+            55.0,
+            65.0,
+            75.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.8
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.35
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "KennenE",
+      "name": "Lightning Rush",
+      "description": "Active: Kennen turns into lightning for 2 seconds, becoming unable to declare basic attacks but gaining ghosting and {{sti|ms|100% bonus movement speed}}. He deals magic damage to enemies he passes through, reduced to 65% against non-champions, and restores {{sti|40 energy}} upon damaging at least one enemy. Lightning Rush can be recast after 0.5 seconds, and does so automatically after the duration. Recast: Kennen ends Lightning Rush to gain {{sti|bonus attack speed}} and be allowed to exceed the attack speed cap by the amount gained for 4 seconds. Critical strikes extend the bonus attack speed's duration by 1 second, up to the original duration. Active: {{ci|Kennen}} becomes lightning, a ghosted form that gains {{sti|ms|bonus movement speed}} for a short time. He deals magic damage to enemies he passes through and restores {{sti|energy}} if he damaged an enemy at all. Lightning Rush can be recast within the duration and automatically recasts afterwards.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        10000,
+        9000,
+        8000,
+        7000,
+        6000
+      ],
+      "cost": [
+        80.0,
+        80.0,
+        80.0,
+        80.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            80.0,
+            120.0,
+            160.0,
+            200.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "KennenR",
+      "name": "Slicing Maelstrom",
+      "description": "Active: Kennen summons a storm around himself for 3 seconds, gaining {{sti|armor|bonus armor}} and {{sti|mr|bonus magic resistance}} for the duration. The storm strikes lightning bolts down on nearby enemies every 0.5 seconds, each one dealing magic damage. Slicing Maelstrom gains 10% additional damage for each subsequent strike a target has received, up to a combined total of 150% of the initial strike's damage. Active: {{ci|Kennen}} summons a storm that strikes at nearby enemy champions, dealing magic damage. Enemies take increased damage from each subsequent strike.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        120000,
+        120000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.25
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Kennen/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Kennen/Thundering Shuriken",
+          "revid": 3936401,
+          "timestamp": "2025-07-24T16:45:55Z"
+        },
+        "W": {
+          "title": "Template:Data Kennen/Electrical Surge",
+          "revid": 4057481,
+          "timestamp": "2026-08-27T09:17:16Z"
+        },
+        "E": {
+          "title": "Template:Data Kennen/Lightning Rush",
+          "revid": 4078259,
+          "timestamp": "2026-10-06T20:44:36Z"
+        },
+        "R": {
+          "title": "Template:Data Kennen/Slicing Maelstrom",
+          "revid": 4051345,
+          "timestamp": "2026-08-12T12:04:48Z"
+        },
+        "P": {
+          "title": "Template:Data Kennen/Mark of the Storm",
+          "revid": 3932481,
+          "timestamp": "2025-07-19T00:51:10Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

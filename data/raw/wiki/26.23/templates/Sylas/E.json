@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Sylas/Abscond",
+  "title": "Template:Data Sylas/Abscond",
+  "revid": 4007757,
+  "timestamp": "2026-04-12T14:11:31Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Abscond|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Sylas\n|skill        = E\n|icon         = Abscond.png\n|blurb        = {{sbc|Active:}} {{ci|Sylas}} {{tip|dashes}} to the target location. He can then cast ''{{ai|Abduct|Sylas}}'' within a short time.\n|post-blurb = Sylas/Abduct\n|description  = {{sbc|Active:}} '''Sylas''' {{tip|dashes}} to the target location. Within {{fd|3.5}} seconds, he can cast ''{{ai|Abduct|Sylas}}'' after a {{tt|{{fd|0.2}}-second delay|Starts on-cast, not after completing the dash}} from casting ''Abscond''.\n|description2 = ''{{ai|Kingslayer|Sylas}} can be cast during the dash.''\n|target range = {{tt|400|Maximum dash distance}}<!--has a minimum dash range, needs to be measured-->\n|speed        = {{tt|1450|Dash speed}}\n|cost         = 65\n|costtype     = Mana\n|cast time = none\n|cooldown     = {{ap|13 to 9}}\n|cdstart      = on-cast\n|targeting    = Location\n|affects      = Self\n|occurrence   = \n|grounded     = True\n|knockdown    = True\n|parry        = \n|outofrange   = cast at max\n|notes        = \n* No additional details.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Sylas%2FAbscond&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

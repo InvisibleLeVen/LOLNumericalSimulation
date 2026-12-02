@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Elise/Neurotoxin",
+  "title": "Template:Data Elise/Neurotoxin",
+  "revid": 3982568,
+  "timestamp": "2026-01-09T09:07:09Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Neurotoxin|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Elise\n|skill        = Q\n|icon         = Neurotoxin.png\n|blurb        = {{sbc|Active:}} {{ci|Elise}} fires a toxin at the target enemy that deals {{as|magic damage}} based on the {{as|target's '''current''' health}}.\n|description  = {{sbc|Active:}} '''Elise''' fires a toxin at the target enemy that deals {{as|magic damage}}, with the damage based on the target's health ratio being capped against {{tip|monster|monsters}}.\n|leveling     = {{st|Magic Damage|{{ap|40 to 160}} {{as|(+ 4% {{as|(+ 3% per 100 AP)}} of target's '''current''' health)}}}}\n{{st|Capped Monster Damage|{{ap|65 to 145}} {{as|(+ 90% AP)}}}}\n|cooldown     = 6\n|cost         = {{ap|80 to 100}}\n|cast time    = {{fd|0.25}}\n|costtype     = Mana\n|target range = {{tip|er|icononly = true}} 575\n|speed        = 2200\n|targeting    = Unit\n|affects      = Enemies\n|damagetype   = magic\n|spelleffects = single\n|onhiteffects = \n|spellshield  = True\n|callforhelp  = True\n|projectile   = True\n|notes        = \n{{Unit-targeted cancel conditions}}\n* With the exceptions of '''Elise's''' ''Death Blossom'', ''Victorious'', ''Blood Moon'', and ''Super Galaxy'' skins; ''Neurotoxin's'' VFX size will scale uncapped based off the total damage it does. {{bug|2}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Elise%2FNeurotoxin&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

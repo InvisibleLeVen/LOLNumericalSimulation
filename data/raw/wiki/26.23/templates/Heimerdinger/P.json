@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Heimerdinger/Hextech Affinity",
+  "title": "Template:Data Heimerdinger/Hextech Affinity",
+  "revid": 3428651,
+  "timestamp": "2022-06-18T06:40:53Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Hextech Affinity|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Heimerdinger\n|skill        = I\n|icon         = Hextech Affinity.png\n|blurb        = {{sbc|Innate:}} {{ci|Heimerdinger}} gains {{sti|{{as|'''bonus''' movement speed}}}} while near allied {{tip|turret|towers}} and {{ai|H-28G Evolution Turret|Heimerdinger|icononly=true}}{{ai|H-28Q Apex Turret|Heimerdinger|turrets}} he deploys.\n|description  = {{sbc|Innate:}} '''Heimerdinger''' gains {{sti|ms|{{as|20% '''bonus''' movement speed}}}} while near an allied {{tip|turret}} or a ''{{ai|H-28G Evolution Turret|Heimerdinger}}'' or ''{{ai|H-28Q Apex Turret|Heimerdinger}}'' deployed by him.\n|effect radius= 300\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* No additional details.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Heimerdinger%2FHextech+Affinity&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Karma/Gathering Fire",
+  "title": "Template:Data Karma/Gathering Fire",
+  "revid": 3985386,
+  "timestamp": "2026-01-20T00:26:28Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Gathering Fire|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Karma\n|skill        = I\n|icon         = Gathering Fire.png\n|blurb        = {{sbc|Innate:}} ''{{ais|Mantra|Karma}}'' current cooldown is {{sti|cdr|reduced}} by a few seconds for each enemy champion hit by {{cis|Karma}} damaging {{tip|abilities}}.\n|description  = {{sbc|Innate:}} ''{{ais|Mantra|Karma}}'' {{sti|'''current''' cooldown}} is reduced by 4 seconds for each enemy champion hit by '''Karma's''' damaging {{tip|abilities}}.\n|targeting    = Passive\n|affects      = Self\n|notes        = \n* {{ai|Inner Flame|Karma}} / {{ai|Soulflare|Karma}} reduces {{ais|Mantra|Karma}} cooldown per champion hit by either damage instance (up to a maximum total reduction of {{ap|4*10}} seconds if 5 enemy champions are hit by both instances of damage).\n* {{ai|Focused Resolve|Karma}} / {{ai|Renewal|Karma}} reduces {{ais|Mantra|Karma}} cooldown when initially cast and again after the duration for the tether has expired (for a total reduction of {{ap|4*2}} seconds).\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Karma%2FGathering+Fire&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

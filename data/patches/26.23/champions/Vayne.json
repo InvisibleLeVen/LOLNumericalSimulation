@@ -1,0 +1,316 @@
+{
+  "patch": "26.23",
+  "champion_id": "Vayne",
+  "display_name": "Vayne",
+  "title": "The Night Hunter",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 580.0,
+      "growth": 98.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 232.0,
+      "growth": 35.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 23.0,
+      "growth": 4.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 33.0,
+      "growth": 1.1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 60.0,
+      "growth": 2.35,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.4,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.0,
+      "growth": 0.4,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.8,
+    "attack_speed_ratio": 0.658
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Vayne gains {{sti|ms|30 bonus movement speed}} while facing a nearby visible enemy champion, increased to 90|ms while under the effects of Vayne. Innate: {{ci|Vayne}} gains {{sti|ms|bonus movement speed}} while facing a nearby enemy champion, significantly increased during Vayne.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "VayneQ",
+      "name": "Tumble",
+      "description": "Active: Vayne dashes a fixed distance in the target direction, though not through terrain, and empowers her next basic attack within 3 seconds to have an uncancellable windup and deal bonus physical damage. Tumble resets Vayne's basic attack timer. Active: {{ci|Vayne}} dashes in the target direction. Her next basic attack within a few seconds will deal bonus physical damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        5000,
+        4000,
+        3000,
+        2000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 3000,
+          "damage_type": "physical",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.75
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "VayneW",
+      "name": "Silver Bolts",
+      "description": "Passive: Vayne's basic attacks on-hit and Vayne apply a stack of Silver Bolts for 3.5 seconds, refreshing on subsequent applications, expiring upon attacking a new enemy, and stacking up to 3 times. The third stack consumes them all to deal {{sti|bonus true damage}}, with a minimum threshold. Silver Bolts deals modified damage against monsters. Passive: {{cis|Vayne}} basic attacks on-hit and Vayne will apply a stack of Silver Bolts, which expires upon attacking a new enemy.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "true"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "VayneE",
+      "name": "Condemn",
+      "description": "Active: Vayne fires a heavy bolt at the target enemy that deals physical damage and knocks them back 475 units, though not through terrain. If the target collides with terrain, they take {{ccs|bonus physical damage|physical}} and become stunned for {{ap|1.5}} seconds. Active: {{ci|Vayne}} fires a heavy bolt at the target enemy that deals physical damage and knocks them back.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        20000,
+        18000,
+        16000,
+        14000,
+        12000
+      ],
+      "cost": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            50.0,
+            85.0,
+            120.0,
+            155.0,
+            190.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "VayneR",
+      "name": "Final Hour",
+      "description": "Active: Vayne equips her crossbow, gaining {{sti|bonus attack damage}} for a duration. While active, Final Hour empowers Vayne to have tripled bonus movement speed and Vayne to have a reduced {{sti|cooldown}}. Additionally, {{ais|Tumble|Vayne}} cast grants Vayne invisibility for 1 second. Attacking or casting abilities ends the stealth immediately. Scoring an enemy champion takedown within 3 seconds of damaging them will extend Final Hour's duration by 4 seconds, up to its original duration. Active: {{ci|Vayne}} equips her crossbow for a long duration, gaining {{sti|attack damage}}.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        100000,
+        92500,
+        85000
+      ],
+      "cost": [
+        80.0,
+        80.0,
+        80.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack",
+      "W is passive-only at this level",
+      "W cooldown missing/zero in Wiki template; fallback 5s",
+      "stun CC is conditional; not applied automatically",
+      "R damage values could not be parsed (variables/multi-part); manual review",
+      "W passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Vayne/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Vayne/Tumble",
+          "revid": 4078271,
+          "timestamp": "2026-10-06T20:51:31Z"
+        },
+        "W": {
+          "title": "Template:Data Vayne/Silver Bolts",
+          "revid": 4057477,
+          "timestamp": "2026-08-27T09:14:42Z"
+        },
+        "E": {
+          "title": "Template:Data Vayne/Condemn",
+          "revid": 4008541,
+          "timestamp": "2026-04-14T23:45:40Z"
+        },
+        "R": {
+          "title": "Template:Data Vayne/Final Hour",
+          "revid": 3807995,
+          "timestamp": "2024-11-05T22:07:10Z"
+        },
+        "P": {
+          "title": "Template:Data Vayne/Night Hunter",
+          "revid": 3920984,
+          "timestamp": "2025-06-28T00:17:28Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

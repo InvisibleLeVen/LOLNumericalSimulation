@@ -1,0 +1,351 @@
+{
+  "patch": "26.23",
+  "champion_id": "Ryze",
+  "display_name": "Ryze",
+  "title": "The Rune Mage",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 124.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 300.0,
+      "growth": 70.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 22.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 55.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 1.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.11,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Ryze increases his {{sti|mana|maximum mana}} by (10% per 100 AP). Innate: {{ci|Ryze}} gains {{sti|mana|maximum mana}} based on his {{sti|ap|ability power}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RyzeQ",
+      "name": "Overload",
+      "description": "Passive: Ryze's other basic ability casts reset Overload's {{sti|cooldown}} and charge a 20px|link= Rune stack for 4 seconds, refreshing on subsequent casts and stacking up to 2 times. Active: Ryze unleashes a runic blast in the target direction that deals magic damage to the first enemy hit and consumes all 20px|link= Rune stacks. If Ryze consumed 2 stacks, he gains {{sti|ms|bonus movement speed}} for 2 seconds. Passive: {{cis|Ryze}} other basic ability casts {{sti|ah|reset}} Overload's cooldown and generate a Ryze|Rune stack, stacking up to 2 times.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        40.0,
+        38.0,
+        36.0,
+        34.0,
+        32.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            95.0,
+            115.0,
+            135.0,
+            155.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.55
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RyzeW",
+      "name": "Rune Prison",
+      "description": "Active: Ryze seizes the target enemy, dealing magic damage and slowing them by 50% for 1.5 seconds. Ryze|Flux Bonus: The target is rooted instead of slowed. Active: {{ci|Ryze}} seizes the target enemy, dealing magic damage and briefly slowing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        11000,
+        10500,
+        10000,
+        9500,
+        9000
+      ],
+      "cost": [
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RyzeE",
+      "name": "Spell Flux",
+      "description": "Active: Ryze projects an orb upon the target enemy that deals magic damage. The target and surrounding enemies are also marked with Flux for 4 seconds. Ryze's basic abilities against Flux targets consume the mark to become empowered with an additional effect. Ryze|Flux Bonus: Spell Flux spreads farther. Active: {{ci|Ryze}} projects an orb upon the target enemy that deals magic damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        3500,
+        3250,
+        3000,
+        2750,
+        2500
+      ],
+      "cost": [
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.5
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RyzeR",
+      "name": "Realm Warp",
+      "description": "Passive: {{ais|Overload|Ryze}} Ryze|Flux empowered damage is increased. Active: Ryze channels for 2 seconds to open a portal beneath him, marking the target location as its destination and granting sight of the target area. Ryze is able to act while channeling, but the portal will cancel if he is interrupted. Upon completion, Ryze and all allied units within the portal will blink to the location and become rooted, disarmed, silenced and untargetable for Estimated seconds. Passive: {{ais|Overload|Ryze}} Ryze|Flux empowered damage is increased.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        180000,
+        170000,
+        160000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            55.0,
+            70.0,
+            85.0,
+            100.0
+          ],
+          "scaling": []
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "silence",
+          "duration_ms": 1500
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [
+      "Q",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Ryze/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Ryze/Overload",
+          "revid": 4088355,
+          "timestamp": "2026-10-20T23:34:52Z"
+        },
+        "W": {
+          "title": "Template:Data Ryze/Rune Prison",
+          "revid": 4088356,
+          "timestamp": "2026-10-20T23:34:58Z"
+        },
+        "E": {
+          "title": "Template:Data Ryze/Spell Flux",
+          "revid": 4064864,
+          "timestamp": "2026-09-22T19:12:17Z"
+        },
+        "R": {
+          "title": "Template:Data Ryze/Realm Warp",
+          "revid": 4088357,
+          "timestamp": "2026-10-20T23:35:06Z"
+        },
+        "P": {
+          "title": "Template:Data Ryze/Arcane Mastery",
+          "revid": 4059875,
+          "timestamp": "2026-09-08T14:46:22Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

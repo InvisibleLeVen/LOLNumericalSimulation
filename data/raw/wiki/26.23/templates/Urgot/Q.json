@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Urgot/Corrosive Charge",
+  "title": "Template:Data Urgot/Corrosive Charge",
+  "revid": 3952903,
+  "timestamp": "2025-09-10T13:16:17Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Corrosive Charge|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Urgot\n|skill        = Q\n|icon         = Corrosive Charge.png\n|blurb        = {{sbc|Active:}} {{ci|Urgot}} launches a canister at the target location that explodes after a brief delay, dealing {{as|physical damage}} and briefly {{tip|slow|slowing}} enemies hit.\n|description      = {{sbc|Active:}} '''Urgot''' launches a canister at the target location. Upon landing, it explodes after {{fd|0.3}} seconds to deal {{as|physical damage}} to enemies hit and {{tip|slow}} them for {{fd|1.25}} seconds.\n|leveling         = {{st|Physical Damage|{{ap|25 to 205}} {{as|(+ 70% AD)}}}}\n{{st|Slow|{{ap|45 to 65}}%}}\n|target range     = 800\n|cost             = 70\n|costtype         = Mana\n|cast time        = {{fd|0.25}}\n|effect radius    = {{tip|cr|icononly = true}} 210\n|cooldown         = {{ap|10 to 8}}\n|targeting        = Location\n|affects          = Enemies\n|damagetype       = Physical\n|spelleffects     = Area of Effect\n|spellshield      = True\n|parry            = \n|projectile       = True\n|grounded         = \n|knockdown        = \n|outofrange       = walk to location\n|notes            = \n* ''Corrosive Charge'' prevents {{ai|Purge|Urgot}} from firing for {{fd|0.05}} seconds after the cast time.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Urgot%2FCorrosive+Charge&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

@@ -1,0 +1,322 @@
+{
+  "patch": "26.23",
+  "champion_id": "TwistedFate",
+  "display_name": "Twisted Fate",
+  "title": "The Card Master",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 604.0,
+      "growth": 108.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 333.0,
+      "growth": 39.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 24.0,
+      "growth": 4.35,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 52.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 525,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.651000022888183
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Whenever Twisted Fate kills an enemy, he generates {{g|icononly=true}}{{pp|type=chance|1 to 6 for 6|key1=%|100*2/3/5 to 100*2/3/5;100/3|color=gold}}. He also has a chance equal to his critical strike chance to generate an additional {{g|{{pp|type=chance|1 to 6 for 6|key1=%|100/3;100*2/3/5 to 100*2/3/5|color=gold}}}}. Innate: Whenever {{ci|Twisted Fate}} kills an enemy, he generates a small amount of {{g|bonus gold}} based on chance.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TwistedFateQ",
+      "name": "Wild Cards",
+      "description": "Active: Twisted Fate throws a fan of three cards in a cone in the target direction that each deal magic damage to enemies hit. Enemies can be damaged only once per pass. Active: {{ci|Twisted Fate}} throws a fan of three cards in the target direction that each deal magic damage to enemies hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        6000,
+        5750,
+        5500,
+        5250,
+        5000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            105.0,
+            150.0,
+            195.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.85
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "TwistedFateW",
+      "name": "Pick a Card",
+      "description": "Active: Twisted Fate cycles through three cards for 6 seconds, hovering each for 0.5 seconds at a time. Pick a Card can be recast within the duration, which selects the current card hovered. {{Anchor|Blue Card}}Recast: Twisted Fate empowers his next basic attack within 6 seconds to have a 0.25-second cast time, deal modified magic damage, and apply an additional effect based on the card selected. This attack cannot critically strike but its damage is increased based on critical strike chance. Blue Card Bonus: Deals magic damage, increased by {{pp|key=%|key1=%|type=critical strike chance|0 to 57.5 for 11|0 to 100|formula=57.5% x critical strike chance, capped at 57.5% increase|critical chance}}, and restores {{sti|mana}}. Active: {{ci|Twisted Fate}} cycles through three cards over the next few seconds. Pick a Card can be recast within the duration, which selects the current card hovered.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 6000,
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TwistedFateE",
+      "name": "Stacked Deck",
+      "description": "Passive: Twisted Fate gains {{sti|as|bonus attack speed}}. His basic attacks on-hit generate a stack of Stacked Deck, stacking up to 3 times. At 3 stacks, his next basic attack is empowered to consume them all to deal bonus magic damage, reduced to 50% against structures. Twisted Fate gains maximum stacks of Stacked Deck upon respawning. Passive: {{ci|Twisted Fate}} gains {{sti|as|bonus attack speed}}. His basic attacks on-hit generate stacks of Stacked Deck, which stacks up to a cap.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TwistedFateR",
+      "name": "Destiny",
+      "description": "Active: Twisted Fate marks all enemy champions, revealing them for a duration. Destiny can be recast after 0.5 seconds within the duration. Recast - Gate: Twisted Fate channels for 1.5 seconds before blinking to the target location, destroying enemy projectiles targeting him in the process. Active: {{ci|Twisted Fate}} marks all enemy champions, revealing them for a few seconds. Destiny can be recast within the duration.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        170000,
+        155000,
+        140000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack",
+      "E modelled as an empowered next attack",
+      "E is passive-only at this level",
+      "E cooldown missing/zero in Wiki template; fallback 5s",
+      "E passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Twisted Fate/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Twisted Fate/Wild Cards",
+          "revid": 3950864,
+          "timestamp": "2025-08-31T01:31:17Z"
+        },
+        "W": {
+          "title": "Template:Data Twisted Fate/Pick a Card",
+          "revid": 4004668,
+          "timestamp": "2026-04-02T01:25:16Z"
+        },
+        "E": {
+          "title": "Template:Data Twisted Fate/Stacked Deck",
+          "revid": 3963571,
+          "timestamp": "2025-11-05T11:54:01Z"
+        },
+        "R": {
+          "title": "Template:Data Twisted Fate/Destiny",
+          "revid": 4093198,
+          "timestamp": "2026-11-08T22:23:06Z"
+        },
+        "P": {
+          "title": "Template:Data Twisted Fate/Loaded Dice",
+          "revid": 4005221,
+          "timestamp": "2026-04-04T06:08:39Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

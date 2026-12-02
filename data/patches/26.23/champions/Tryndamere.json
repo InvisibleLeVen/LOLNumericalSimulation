@@ -1,0 +1,325 @@
+{
+  "patch": "26.23",
+  "champion_id": "Tryndamere",
+  "display_name": "Tryndamere",
+  "title": "The Barbarian King",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 696.0,
+      "growth": 108.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 4.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.67,
+    "attack_speed_growth_pct": 3.4,
+    "attack_speed_ratio": 0.725
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Tryndamere generates 5 Fury on his basic attacks on-hit, and 10 Fury on critical strikes and each time he kills an enemy. After 8 seconds without dealing or taking damage, Tryndamere loses 5 Fury per second. Tryndamere gains {{sti|critical strike chance|{{pp|0 to 50|key=%|0 to 100 by 5|type=Fury|color=Fury|label=Crit chance critical strike chance}}}}. Innate: {{ci|Tryndamere}} generates Fury on his basic attacks, critical strikes, and enemy kills. His Fury begins to decay after a period without dealing or taking damage. Tryndamere gains {{sti|critical strike chance}} based on his Fury.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "TryndamereQ",
+      "name": "Bloodlust",
+      "description": "Passive: Tryndamere gains {{sti|bonus attack damage}} based on his missing health, up to a maximum amount at 90% missing health. Active: Tryndamere consumes all of his Fury to heal himself, increased for every point of Fury consumed. Passive: {{ci|Tryndamere}} gains {{sti|bonus attack damage}} based on his missing health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "TryndamereW",
+      "name": "Mocking Shout",
+      "description": "Active: Tryndamere reduces the {{sti|bonus attack damage}} of nearby enemy champions for 4 seconds. Tryndamere also applies a curse to all nearby enemy champions for 3.25 seconds. While accursed, they become slowed while facing away from Tryndamere. A nearby enemy champion is required to cast this ability. The target does not have to be visible to be targeted by this ability. Active: {{ci|Tryndamere}} reduces the {{sti|attack damage}} of nearby champions for a few seconds. Targets facing away from him are also slowed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        14000,
+        14000,
+        14000,
+        14000,
+        14000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            20.0,
+            35.0,
+            50.0,
+            65.0,
+            80.0
+          ],
+          "scaling": []
+        },
+        {
+          "type": "status",
+          "target": "self",
+          "status": "damage_reduction_pct",
+          "duration_ms": 4000,
+          "params": {
+            "pct": [
+              20.0,
+              35.0,
+              50.0,
+              65.0,
+              80.0
+            ]
+          }
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "TryndamereE",
+      "name": "Spinning Slash",
+      "description": "Active: Tryndamere dashes to the target location, dealing physical damage to enemies hit and generating 2 Fury per enemy hit, increased to 5 Fury against champions. Critical strikes on-hit reduce Spinning Slash's {{sti|current cooldown}} by 0.75 seconds, doubled to 1.5 seconds against champions. Tryndamere and Tryndamere can be cast during the dash. Active: {{ci|Tryndamere}} dashes to the target location, dealing physical damage and generating Fury per enemy hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            80.0,
+            120.0,
+            160.0,
+            200.0,
+            240.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.8
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "TryndamereR",
+      "name": "Undying Rage",
+      "description": "Active: Tryndamere becomes enraged, instantly gaining Fury and a minimum health threshold for 5 seconds. Undying Rage can be used while affected by cast-inhibiting crowd control. Active: {{ci|Tryndamere}} becomes enraged, gaining Fury and a minimum health threshold for a few seconds.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        120000,
+        110000,
+        100000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q damage values could not be parsed (variables/multi-part); manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Tryndamere/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Tryndamere/Bloodlust",
+          "revid": 4058457,
+          "timestamp": "2026-09-03T07:27:13Z"
+        },
+        "W": {
+          "title": "Template:Data Tryndamere/Mocking Shout",
+          "revid": 4052438,
+          "timestamp": "2026-08-19T02:02:48Z"
+        },
+        "E": {
+          "title": "Template:Data Tryndamere/Spinning Slash",
+          "revid": 4007759,
+          "timestamp": "2026-04-12T14:14:27Z"
+        },
+        "R": {
+          "title": "Template:Data Tryndamere/Undying Rage",
+          "revid": 4018945,
+          "timestamp": "2026-05-16T02:23:17Z"
+        },
+        "P": {
+          "title": "Template:Data Tryndamere/Battle Fury",
+          "revid": 4041166,
+          "timestamp": "2026-07-07T23:47:59Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "patch": "26.23",
+  "champion_id": "Smolder",
+  "display_name": "Smolder",
+  "title": "The Fiery Fledgling",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 575.0,
+      "growth": 100.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 300.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 24.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 33.0,
+      "growth": 1.1,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 58.0,
+      "growth": 2.3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 3.75,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.5,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 4.0,
+    "attack_speed_ratio": 0.638
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Smolder generates a stack of Dragon Practice|buzzword3 each time he hits an enemy champion with an ability, or whenever Smolder kills a minion or monster. His basic abilities deal bonus magic damage based on stacks. * Smolder: Deals bonus magic damage equal to {{critical damage|25 to 60|0 to 35|critScaling=true}} of Dragon Practice stacks|buzzword3. * Smolder: Explosions deal bonus magic damage equal to 55% of Dragon Practice stacks|buzzword3. * Smolder: Attacks each deal bonus magic damage equal to {{critical damage|8 to 14|0 to 6|critScaling=true}} of Dragon Practice stacks|buzzword3. Innate: {{ci|Smolder}} generates a stack of Dragon Practice from damaging champions with abilities, or when Smolder kills minions and monsters. His basic abilities deal bonus magic damage based on stacks.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "SmolderQ",
+      "name": "Super Scorcher Breath",
+      "description": "Active: Smolder spits a fireball at the target enemy that deals physical damage, increased by {{critical damage|0 to 75|critScaling=true}}; applies on-hit effects; applies {{sti|life steal}} at 50% effectiveness; and triggers on-attack effects. If Super Scorcher Breath kills at least one target, Smolder restores {{sti|15 mana}}. Super Scorcher Breath becomes empowered with new effects based on the number of Smolder stacks|buzzword3: Tier 1 - 25 stacks: The fireball explodes upon collision to deal the same physical damage to nearby enemies. The explosion benefits from {{sti|life steal}} at 50% effectiveness and applies on-hit effects. Active: {{ci|Smolder}} spits a fireball that deals physical damage to the target enemy.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        5500,
+        5000,
+        4500,
+        4000,
+        3500
+      ],
+      "cost": [
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            70.0,
+            80.0,
+            90.0,
+            100.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "SmolderW",
+      "name": "Achooo!",
+      "description": "Active: Smolder sneezes a fiery glob in the target direction that deals physical damage to enemies hit and slows them by 35% for 1.5 seconds, slowing down in missile speed after travelling 1200 units. Hitting an enemy champion creates an explosion that deals physical damage to nearby enemies, with subsequent explosions against the same target dealing 75% damage of the previous explosion's damage. Active: {{ci|Smolder}} sneezes forth a glob that deals physical damage to enemies hit and slows them. Hitting an enemy champion creates an explosion that deals physical damage to nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 350,
+      "cooldown_ms": [
+        14000,
+        13000,
+        12000,
+        11000,
+        10000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            70.0,
+            80.0,
+            90.0,
+            100.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 5000,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "SmolderE",
+      "name": "Flap, Flap, Flap",
+      "description": "Active: Smolder takes flight for 1.25 seconds, becoming ghosted and gaining {{sti|75% bonus movement speed}}, unobstructed vision, and the ability to ignore terrain collision. While in flight, he automatically fires up to 5 (+ 1 per 100 Smolder stacks)|buzzword3 bolts at the nearest and most wounded visible enemy, dealing physical damage with each hit and prioritizing enemy champions. Flap, Flap, Flap ends immediately if Smolder casts another ability or becomes immobilized. Active: {{ci|Smolder}} takes flight for a short time, becoming ghosted and gaining {{sti|bonus movement speed}} and the ability to ignore terrain collision. While in flight, he automatically fires bolts at a nearby enemy, dealing physical damage with each hit. The number of attacks increases based on {{sti|critical strike chance}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        24000,
+        22000,
+        20000,
+        18000,
+        16000
+      ],
+      "cost": [
+        65.0,
+        65.0,
+        65.0,
+        65.0,
+        65.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            10.0,
+            15.0,
+            20.0,
+            25.0,
+            30.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "SmolderR",
+      "name": "MMOOOMMMM!",
+      "description": "Active: Smolder shouts for his mother to attack from above, causing her to exhale a wave of fire starting from behind him and towards the target direction, granting sight of its surroundings as it travels. The wave heals Smolder and deals physical damage to enemies hit, with those in the center taking {{ccs|50% increased damage|physical}} and becoming slowed by 40% for 2 seconds. MMOOOMMMM! deals 50% damage against minions and monsters. Active: {{ci|Smolder}} shouts for his mother to attack from above, causing her to exhale a wave of fire along his path. The wave {{sti|heals|heal}} Smolder and deals physical damage to enemies hit, enemies within the center are dealt {{ccs|increased damage|physical}} and slowed.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 750,
+      "cooldown_ms": [
+        120000,
+        115000,
+        110000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            150.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            100.0,
+            137.5,
+            175.0,
+            212.5,
+            250.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.75
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Smolder/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Smolder/Super Scorcher Breath",
+          "revid": 4030432,
+          "timestamp": "2026-06-16T02:43:29Z"
+        },
+        "W": {
+          "title": "Template:Data Smolder/Achooo!",
+          "revid": 4092086,
+          "timestamp": "2026-11-03T21:31:39Z"
+        },
+        "E": {
+          "title": "Template:Data Smolder/Flap, Flap, Flap",
+          "revid": 4025347,
+          "timestamp": "2026-06-05T11:06:40Z"
+        },
+        "R": {
+          "title": "Template:Data Smolder/MMOOOMMMM!",
+          "revid": 4078267,
+          "timestamp": "2026-10-06T20:50:36Z"
+        },
+        "P": {
+          "title": "Template:Data Smolder/Dragon Practice",
+          "revid": 4078266,
+          "timestamp": "2026-10-06T20:50:06Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

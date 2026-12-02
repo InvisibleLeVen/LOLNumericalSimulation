@@ -1,0 +1,352 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Jax",
+  "display_name": "Jax",
+  "title": "Grandmaster at Arms",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650,
+      "growth": 103,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 339,
+      "growth": 52,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68,
+      "growth": 4.25,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.2,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 3.4
+  },
+  "passive": {
+    "name": "Relentless Assault",
+    "description": "Consecutive basic attacks grant attack speed (handler, max 8 stacks).",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "JaxQ",
+      "name": "Leap Strike",
+      "description": "Jax leaps toward a unit. If they are an enemy, he strikes them with his weapon.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        65.0,
+        65.0,
+        65.0,
+        65.0,
+        65.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            65,
+            105,
+            145,
+            185,
+            225
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "JaxW",
+      "name": "Empower",
+      "description": "Jax charges his weapon with energy, causing his next attack to deal additional damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        7000,
+        6000,
+        5000,
+        4000,
+        3000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 8000,
+          "damage_type": "magic",
+          "amount": [
+            40,
+            85,
+            130,
+            175,
+            220
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower",
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "JaxE",
+      "name": "Counter Strike",
+      "description": "Jax's combat prowess allows him to dodge all incoming attacks for a short duration and then quickly counterattack, stunning all surrounding enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        17000,
+        15000,
+        13000,
+        11000,
+        9000
+      ],
+      "cost": [
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "self",
+          "status": "dodge_autos",
+          "duration_ms": 2000
+        },
+        {
+          "type": "delayed",
+          "delay_ms": 2000,
+          "effects": [
+            {
+              "type": "damage",
+              "target": "enemy",
+              "damage_type": "magic",
+              "amount": [
+                55,
+                80,
+                105,
+                130,
+                155
+              ],
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "defensive",
+        "dodge",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "JaxR",
+      "name": "Grandmaster-at-Arms",
+      "description": "Every third consecutive attack deals additional Magic Damage. Additionally, Jax can activate this ability to deal damage around himself and strengthen his resolve, increasing his Armor and Magic Resist for a short duration.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        110000,
+        100000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "stat_buff",
+          "target": "self",
+          "duration_ms": 8000,
+          "mods": [
+            {
+              "stat": "armor",
+              "flat": [
+                30,
+                50,
+                70
+              ]
+            },
+            {
+              "stat": "magic_resist",
+              "flat": [
+                30,
+                50,
+                70
+              ]
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "defensive",
+        "resistances"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": "jax",
+    "coverage": "partial",
+    "level1_complete": true,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Relentless Assault is modelled as attack-speed stacks generated by handler code.",
+      "Counter Strike dodges auto attacks for 2s and then stuns; movement is not modelled.",
+      "Grandmaster-at-Arms' every-third-attack passive and active resistances are modelled."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

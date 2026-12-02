@@ -1,0 +1,4759 @@
+{
+  "schema_version": 1,
+  "patch": "15.24.1",
+  "notes": [
+    "FIRST-PASS AUTO-GENERATED OVERLAY. Not hand-verified.",
+    "Values use Meraki's latest structured snapshot (15.9.x) and must be diffed against 15.24.1 before publication.",
+    "Passives that require state machines are marked in per-champion notes and not guessed."
+  ],
+  "champions": {
+    "Aatrox": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Deathbringer Stance",
+        "description": "Innate: Periodically, Aatrox empowers his next basic attack to gain 50 bonus range and deal bonus magic damage equal to 4% : 12% (based on level) of the target's maximum health, capped at 100 against monsters. Aatrox heals for 80% of the post-mitigation bonus damage dealt, reduced to 25% against minions. Whenever Aatrox hits at least one enemy champion or large monster with a basic attack on-hit or an ability, the cooldown of Deathbringer Stance is reduced by 2 seconds, modified to 4 if he hits with the Sweetspot of The Darkin Blade.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 250
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Ambessa": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q",
+        "W",
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "W damage from Meraki attribute 'Physical Damage'",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Drakehound's Step",
+        "description": "Innate: During the lockout of Ambessa's abilities, inputting an attack or movement command causes her to dash to or towards the target or location, respectively, after the lockout ends. This dash cannot pass through terrain.Ambessa cannot dash while immobilized or grounded. Innate: Whenever Ambessa casts an ability, she generates a stack of Medarda Maxim after the ability's respective lockout for 4 seconds, refreshing with subsequent casts and stacking up to 3 times. Basic attacks consume one stack each to become empowered. Medarda Maxim: Ambessa's next basic attack on-attack is empowered to have an uncancellable windup, gain 75 bonus range and 50% bonus attack speed, and deal 5 : 30 (based on level) (+ 30% bonus AD) bonus physical damage and restore 40 / 55 / 70 (based on level) energy.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.01
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Camille": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Adaptive Defenses",
+        "description": "Innate: Periodically, Camille's next basic attack on-hit against an enemy champion grants her a shield equal to 20% of her maximum health, lasting for 2 seconds and absorbing damage from either exclusively physical damage or magic damage, based on which type the target has previously dealt most of against champions as well as on Camille's current armor and magic resistance.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 4000,
+              "damage_type": "physical",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Chogath": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Carnivore",
+        "description": "Innate: Whenever Cho'Gath kills an enemy, it heals for 18 : 52 (based on level) and restores 4.72 : 9.48 (based on level) mana.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.025
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "DrMundo": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic Damage per Tick'",
+        "W is treated as a gap closer (auto-detected)",
+        "E modelled as an empowered next attack",
+        "E damage from Meraki attribute 'Minimum Bonus Physical Damage'"
+      ],
+      "passive": {
+        "name": "Goes Where He Pleases",
+        "description": "Innate: Dr. Mundo regenerates an additional[ 0.4% : 2.3% (based on level) of his maximum health every 5 seconds. ][ 0.04% : 0.23% (based on level) of his maximum health every 0.5 seconds. ] Passive: Periodically, Dr. Mundo gains immunity to the immobilizing effects of the next hostile spell to affect him. Upon resisting one, Dr. Mundo pays a health cost equal to 4% of his current health and propels a canister that lands 525 units in the general direction of its source, remaining on the ground for 7 seconds. Dr. Mundo can move near the canister to consume it, healing himself for 4% of his maximum health and reducing the cooldown of Goes Where He Pleases by 15 seconds. Enemy champions can move near it to destroy it. Goes Where He Pleases' cooldown resets upon respawning.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_current_health",
+                  "ratio": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 5.0,
+              "scaling": []
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 4000,
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.07
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Fiora": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Duelist's Dance",
+        "description": "Innate: Fiora identifies the Vitals of nearby visible enemy champions, marked as an arc around them in North-, East-, South- or Westward direction. Vitals take 1.75 seconds to become targetable and linger for 13.25 seconds afterwards while Fiora remains near the target, otherwise the Vital will disappear. After a Vital ends, Fiora identifies a new one on her target. Dealing damage in the direction of a Vital will trigger it to deal bonus true damage equal to 3% (+ 4% per 100 bonus AD) of target's maximum health, heal Fiora for 35 : 100 (based on level), and grant her 20 / 30 / 40 / 50% (based on Grand Challenge's Rank) bonus movement speed that decays over 1.85 seconds.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 4000,
+              "params": {
+                "pct": 50.0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Gangplank": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Trial by Fire",
+        "description": "Innate: Periodically, Gangplank empowers his next basic attack to set the target on fire, dealing them[ 50 : 250 (based on level) (+ 100% bonus AD) (+ 2 per 1% critical strike chance) bonus true damage over 2.5 seconds. ][ 5 : 25 (based on level) (+ 10% bonus AD) (+ 0.2 per 1% critical strike chance) bonus true damage every 0.25 seconds over 2.5 seconds. ] Turrets are dealt 50% damage. If Gangplank successfully hits a target with Trial by Fire, he gains 15% : 30% (based on level) bonus movement speed for 2 seconds. Every time a Powder Keg explodes, the cooldown for Trial by Fire resets and Gangplank gains its bonus movement speed. Trial by Fire cannot be applied with Parrrley nor Powder Keg.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 45.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.9
+                },
+                {
+                  "stat": "missing_health",
+                  "ratio": 0.13
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Gnar": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Bonus Magic Damage'"
+      ],
+      "passive": {
+        "name": "Rage Gene",
+        "description": "Innate - Rage Gene: Mini Gnar generates 4 / 7 / 11 (based on level) Rage over 2 seconds upon dealing or receiving damage, up to 100. Against non-champions, basic attacks and Boomerang Throw instantly generate[ 0.5 / 0.875 / 1.375 (based on level) Rage. ][ 12.5% of the amount. ] Against champions, Boomerang Throw instantly generates[ 1 / 1.75 / 2.75 (based on level) Rage, ][ 25% of the amount, ]and basic attacks instantly generate[ 2 / 3.5 / 5.5 (based on level). ][ 50% of the amount. ] Boomerang Throw can only generate Rage once per cast, and grants Rage based on the first enemy hit. Gnar's Rage decays after being out of combat for 13 seconds. At maximum Rage, Gnar's abilities switch to Mega Gnar's abilities for 4 seconds and until transforming back to his Mini Gnar form. Casting any of them during this time also causes Gnar to transform into Mega Gnar instantly, else he will transform automatically after the 4 seconds have elapsed. Gnar's Mega form lasts for 15 seconds, with his Rage ",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.25
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 6000,
+              "params": {
+                "pct": 40.0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Gragas": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "slow not modelled in standstill",
+        "unmapped unit '%' in Damage Reduction",
+        "unmapped unit '% per 100 AP' in Damage Reduction",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Happy Hour",
+        "description": "Innate: Periodically, after casting an ability, Gragas heals himself for 5.5% of his maximum health.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        }
+      }
+    },
+    "Gwen": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive on-hit max-health damage auto-extracted; verify",
+        "Q damage from Meraki attribute 'Damage per Snip'",
+        "E modelled as an empowered next attack",
+        "E damage from Meraki attribute 'Bonus Magic Damage On-Hit'"
+      ],
+      "passive": {
+        "name": "A Thousand Cuts",
+        "description": "Innate: Gwen's basic attacks on-hit, the center of Snip Snip!, and Needlework deal bonus magic damage equal to 1% (+ 0.55% per 100 AP) of the target's maximum health. A Thousand Cuts is modified based on the target:\n Heals Gwen for 50% of post-mitigation damage dealt against champions, capped at 10 : 25 (based on level) (+ 6.5% AP) per instance.\nDeals an additional 8 : 30 (based on level) bonus magic damage against minions that are below 40% health.\nDeals a maximum of 5 (+ 10% AP) magic damage against monsters.",
+        "effects": [
+          {
+            "trigger": "on_hit",
+            "type": "damage",
+            "target": "enemy",
+            "damage_type": "magic",
+            "amount": 1.0,
+            "scaling": [
+              {
+                "stat": "target_max_health",
+                "ratio": 0.01
+              }
+            ]
+          }
+        ]
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.02
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 4500,
+              "damage_type": "magic",
+              "amount": 8.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.25
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 5000,
+              "params": {
+                "pct": 20.0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Illaoi": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Prophet of an Elder God",
+        "description": "Innate: Periodically, Illaoi spawns a Tentacle on the nearest terrain perpendicular to her location, if no other Tentacles are already nearby it. Tentacles fully spawn after a 2 second delay and are untargetable in the meantime. Tentacles are commanded to attack by Illaoi's abilities, dealing 9 : 162 (based on level) (+ 100% AD) (+ 40% AP) physical damage to all enemies struck, increased by 0% : 30% (based on Tentacle Smash's rank).Enemies struck by multiple slams within 0.5 seconds of another, take 50% damage for the second and 25% damage for all other additional slams. Each Tentacle also heals Illaoi for 5% of her missing health if it hits at least one enemy champion. See Pets for more details about Tentacles.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Irelia": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q",
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "W is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Ionian Fervor",
+        "description": "Innate: Irelia generates a stack of Ionian Fervor for each enemy champion hit by her abilities, or if she hits at least one non-champion, lasting for 6 seconds, refreshing on basic attacks and ability hits against enemy champions, large monsters, and structures, and stacking up to 4 times. Ionian Fervor: For each stack, Irelia gains 7.5% : 25% (based on level) bonus attack speed, up to a maximum of 30% : 100% (based on level). At maximum stacks, Irelia's basic attacks are empowered to deal 10 : 61 (based on level) (+ 20% bonus AD) bonus magic damage on-hit, reduced to[ 50% ][ 5 : 30.5 (based on level) (+ 10% bonus AD) ]against structures. Innate - Unsteady: Enemy champions and large monsters hit by Flawless Duet and Vanguard's Edge's initial barrage are marked as Unsteady for 5 seconds. The mark can be consumed by Bladesurge.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.7
+                }
+              ]
+            },
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.09
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Jayce": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "Q is treated as a gap closer (auto-detected)",
+        "W damage from Meraki attribute 'Magic Damage Per Tick'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "root not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Hextech Capacitor",
+        "description": "Innate: Whenever Jayce switches between either Hammer Stance or Cannon Stance, he gains ghosting and 40 bonus movement speed for 0.75 seconds.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.35
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 35.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.25
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.08
+                },
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "KSante": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W",
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "unmapped unit '% bonus armor' in Physical Damage",
+        "unmapped unit '% bonus magic resistance' in Physical Damage",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "W is treated as a gap closer (auto-detected)",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Dauntless Instinct",
+        "description": "Innate: K'Sante's abilities mark enemies hit for 4 seconds. His basic attacks against marked enemies are empowered to consume the mark on-hit, dealing 12 (+ 1% : 2% (based on level) of target's maximum health) bonus physical damage. The health-based portion deals a minimum of 15 : 100 (based on level) damage against minions and 20 : 105 (based on level) against monsters. All Out Bonus: K'Sante's basic attacks and ability damage, as well as Dauntless Instinct's mark consumption, are empowered to deal bonus physical damage equal to 1% (+ 1% per 100 bonus armor) (+ 1% per 100 bonus magic resistance) of the target's maximum health.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 70.0,
+              "scaling": []
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.15
+                }
+              ],
+              "duration_ms": 2000
+            }
+          ]
+        }
+      }
+    },
+    "Kayle": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "unmapped unit '% per 100 AP' in Bonus Magic Damage",
+        "E modelled as an empowered next attack",
+        "E damage from Meraki attribute 'Bonus Magic Damage'"
+      ],
+      "passive": {
+        "name": "Divine Ascent",
+        "description": "Innate: Kayle ascends through four forms that each grant additional bonuses. She ascends upon spending a skill point at levels 1, 6, 11, and 16. Level 1 - Zealous: Kayle's basic attacks on-attack generate a stack of Zeal for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. For each stack, she gains 6% (+ 1% per 100 AP) bonus attack speed, up to a maximum of 30% (+ 5% per 100 AP). At max stacks, she becomes Exalted, gaining 10% bonus movement speed. Level 6 - Arisen: Kayle becomes ranged and gains 350 bonus attack range for a total of 525. Level 11 - Aflame: Kayle gains 10% bonus size. While Kayle is Exalted, her basic attacks on-attack also launch a wave of fire forward that deals 20 : 41 (based on level) (+ 10% bonus AD) (+ 25% AP) magic damage to all enemies it passes through. The wave is affected by critical strike modifiers. Level 16 - Transcendent: Kayle gains an additional 100 bonus attack range for a total of 625, and permanently gains the full effects of Zea",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.6
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.25
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 6000,
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_missing_health",
+                  "ratio": 0.08
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Kennen": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Mark of the Storm",
+        "description": "Innate: Kennen's abilities apply a stack of Mark of the Storm to enemies hit for 6 seconds, refreshing on subsequent applications and stacking up to 3 times. The third stack against a target consumes them all to stun them for 1.25 seconds and restore 25 energy. The stun duration is reduced to 0.5 seconds if this occurs on the same target again within 6 seconds. Slicing Maelstrom can apply only up to 3 stacks on a target.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.75
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Kled": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Bonus Physical Damage'",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Skaarl the Cowardly Lizard",
+        "description": "Innate: Kled rides his semi-trusty mount, Skaarl. While Mounted, all damage dealt to the duo is suffered by Skaarl, who has 400 : 1550 (based on level) base health; additional sources of health are applied to Skaarl's maximum health. Effects based on percentage health consider Kled and Skaarl's combined maximum health. Being reduced below 0 health causes Skaarl to flee, forcing Kled to be Dismounted, with all damage in excess of Skaarl's health being ignored. Upon dismounting, Kled lunges in the direction of the allied Nexus, though not through terrain, cleanses himself of all crowd control and becomes unable to act, untargetable, and immune to crowd control for 0.5 seconds. Dismounting resets the cooldown and charges of Pocket Pistol. While Kled is Dismounted, his base health and base movement speed are reduced; however, he gains bonus movement speed while moving toward enemy champions. Additionally, his base attack range is increased and his attacks deal 80% damage to champions. Bear",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.65
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.045
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 35.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.65
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Mordekaiser": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Darkness Rise",
+        "description": "Innate: Mordekaiser's basic attacks are empowered to deal 40% AP bonus magic damage on-hit. Innate: Morderkaiser generates a stack for each enemy champion or large monster hit by his damaging basic attacks or basic abilities, lasting for 4 seconds, refreshing on subsequent hits, and stacking up to 3 times. At 3 stacks, he gains Darkness Rise. Darkness Rise: Mordekaiser gains 3 / 6 / 9% (based on level) bonus movement speed and deals[ 5 (+ 30% AP) (+ 1% : 5% (based on level) of target's maximum health) magic damage every second ][ 0.625 (+ 3.75% AP) (+ 0.13% : 0.63% (based on level) of target's maximum health) magic damage every 0.125 seconds ]to nearby enemies. Against monsters, the damage is capped at[ 40 : 200 (based on level) per second. ][ 5 : 25 (based on level) per 0.125 seconds. ]",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Nasus": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "unmapped unit '% of Siphoning Strike stacks' in Bonus Physical Damage",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Soul Eater",
+        "description": "Innate: Nasus gains 12 / 18 / 24% (based on level) life steal.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 10000,
+              "damage_type": "physical",
+              "amount": 35.0,
+              "scaling": []
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Ornn": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "unmapped unit '% bonus armor' in Physical Damage",
+        "unmapped unit '% bonus magic resistance' in Physical Damage",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Living Forge",
+        "description": "Innate - Living Forge: Ornn can purchase non-consumable items from anywhere on the field by forging them himself, and is also presented a Forge Menu to quickly forge his recommended items. Once Ornn selects an item to forge, he channels for 4 seconds, building the item and paying its gold cost upon completion. The channel is interrupted if Ornn takes damage from enemy champions or turrets. Living Forge is disabled for 4 seconds after starting the channel. Innate - Master Craftsman: Ornn uses his craftsmanship in forgery to upgrade most Legendary items that he and his teammates own into Masterwork items, increasing the gold value of all upgradeable stats by exactly 1000, shared equally among them. When Ornn reaches level 13, the first eligible Legendary item in his inventory is upgraded automatically. For each level after 13 and before 18 (levels 14:17, total of 4, once per ally per game), Ornn can upgrade the first eligible Legendary item in an allied champion's inventory into its Mast",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.1
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 80.0,
+              "scaling": []
+            }
+          ]
+        }
+      }
+    },
+    "Pantheon": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q",
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "slow not modelled in standstill",
+        "Q is treated as a gap closer (auto-detected)",
+        "unmapped unit '% per 100 AP' in Physical Damage",
+        "W damage from Meraki attribute 'Physical Damage'",
+        "W is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Mortal Will",
+        "description": "Innate: Pantheon generates a stack of Mortal Will whenever he lands a basic attack on-hit or casts an ability, stacking up to 5 times. At 5 stacks, Pantheon's next basic ability consumes the stacks to become empowered with an additional effect. Pantheon gains maximum stacks of Mortal Will upon starting the game, completing a Recall channel, and respawning.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.004
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Poppy": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Physical Damage'"
+      ],
+      "passive": {
+        "name": "Iron Ambassador",
+        "description": "Innate: Periodically, Poppy's next basic attack is empowered to throw her buckler, gaining 350 bonus range and dealing 20 : 180 (based on level) bonus magic damage. After it hits, the buckler then falls to a location near the target over 1 second, landing and remaining there for up to 4 seconds. Poppy can move over the buckler to retrieve it, gaining a shield for 11% : 20% (based on level) of her maximum health for 3 seconds. If the buckler kills the target, or if the target is already dead when the buckler hits it, the buckler will bounce back to Poppy instead of falling. Enemy champions can move over the buckler to destroy it.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.0
+                },
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.09
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 2000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Riven": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Runic Blade",
+        "description": "Innate: Riven's ability casts generate a stack of Charge for 6 seconds, refreshing on subsequent casts and stacking up to 3 times. Riven's basic attacks are empowered to each consume a stack to deal bonus physical damage equal to 30% : 60% (based on level) AD, reduced to[ 50% ][ 15% : 30% (based on level) AD ]against structures. The bonus damage is affected by critical strike modifiers and applies life steal at 100% effectiveness.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 65.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 750
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.1
+                }
+              ],
+              "duration_ms": 1500
+            }
+          ]
+        }
+      }
+    },
+    "Rumble": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Total Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Junkyard Titan",
+        "description": "Innate: Rumble's basic ability casts generate Heat, which decays by 10 Heat per second after not using any basic ability within 4 seconds or The Equalizer within 2 seconds. Rumble's mech enters the Danger Zone when at or above 50 Heat, and becomes Overheated while at 150 Heat. Danger Zone: Rumble's mech enters the Danger Zone, empowering his basic abilities. Overheated: Rumble's mech becomes Overheated, disabling his abilities as his Heat decays back down to 0 over 4 seconds. During this time, he gains 50% : 130% (based on level) bonus attack speed and empowers his basic attacks to deal 5 : 40 (based on level) (+ 25% AP) (+ 5% of the target's maximum health) bonus magic damage on-hit. The damage based on the target's health ratio is capped at 65 : 150 (based on level) against monsters.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.1
+                },
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 25.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.04
+                }
+              ],
+              "duration_ms": 1500
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Sett": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Pit Grit",
+        "description": "Innate - Heart of the Half-Beast: Sett regenerates[ an additional 0.075 / 0.25 / 0.5 / 1 (based on level) health every 0.5 seconds per 5% of his missing health. ][ up-to an additional 1.425 / 4.75 / 9.5 / 19 (based on level) health per 0.5 seconds, with the maximum reached at the threshold of 95% missing health. ] Innate - Heavy Hands: Sett's basic attacks alternate between his Left Punch and a Right Punch on-attack. Sett begins attacking with his Left Punch, and will reset back to it after 2 seconds of not performing a Right Punch. Sett's Right Punch is empowered to gain 50 bonus range (unless Knuckle Down is active), attack at 8 times the Left Punch's attack speed, and deal 5 : 90 (based on level) (+ 55% bonus AD) bonus physical damage.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 5000,
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.01
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Singed": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Noxious Slipstream",
+        "description": "Innate: Whenever Singed moves near a champion, he gains a stack of Noxious Slipstream for 2 seconds, refreshing on subsequent passes and stacking up to 25 times. Noxious Slipstream: For each stack, Singed gains 25% bonus movement speed, up to a maximum of 625%. This effect cannot occur on the same target more than once every few seconds.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.55
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Sion": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Minimum Physical Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Glory in Death",
+        "description": "Innate: Upon taking fatal damage, Sion enters stasis for 1.5 seconds to reanimate into a frenzy, restoring 100% of his maximum health but losing 2.3 : 24.4 (based on level) health every 0.264 seconds, increasing by[ 70% of the base value ][ 1.61 : 17.08 (based on level) ]per subsequent tick. Sion's health regeneration and any healing (except life steal) he receives during this time is 0% effective. Sion can only move and use his basic attacks and item actives, and empowers himself with the following effects:\n 1.75 attack speed minimum and maximum\n 100% life steal\nDeals bonus physical damage on-hit equal to 10% of the target's maximum health, capped at 75 against non-champions\n Ghosting\nOne cast of Death Surge, which replaces all of his abilities Sion's damage to structures is reduced to 40% under the effects of Glory in Death.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.4
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.4
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.08
+                }
+              ],
+              "duration_ms": 3000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 65.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.55
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "TahmKench": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "An Acquired Taste",
+        "description": "Innate: Tahm Kench's basic attacks on-hit and Tongue Lash are empowered to deal 6 : 48 (based on level) (+ 1.5% AP per 100 bonus health) (+ 4% of his bonus health) bonus magic damage and apply a stack of An Acquired Taste against enemy champions for 5 seconds, refreshing on subsequent hits and stacking up to 3 times. Stacks expire by one every 0.67 seconds when the duration ends. Tongue Lash and Devour gain additional effects against enemies with 3 stacks, consuming them all.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 81.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.015
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.04
+                }
+              ]
+            },
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "missing_health",
+                  "ratio": 0.05
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Trundle": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "slow not modelled in standstill",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "King's Tribute",
+        "description": "Innate: Whenever a nearby enemy dies, Trundle heals himself for 1.8% : 5.5% (based on level) of the target's maximum health.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 7000,
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.15
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 8000,
+              "params": {
+                "pct": 30.0
+              }
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Tryndamere": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W damage from Meraki attribute 'Attack Damage Reduction'",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Battle Fury",
+        "description": "Innate: Tryndamere generates 5 Fury on his basic attacks, and 10 Fury on critical strikes and each time he kills an enemy. After 8 seconds without dealing or taking damage, Tryndamere loses 5 Fury per second. Tryndamere gains 0% : 50% (based on Fury) critical strike chance.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": []
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.3
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Urgot": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Echoing Flames",
+        "description": "Innate: Urgot's six legs each conceal a shotgun that covers an arc, together forming a full circle of cover around him. Each shotgun can fire once before incurring a unique cooldown. Urgot's next basic attack on-hit within the arc of a shotgun will cause it to fire in a cone, dealing 40% : 100% (based on level) AD (+ 2% : 6% (based on level) of target's maximum health) physical damage to enemies hit, capped at 100 : 360 (based on level) against monsters.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 25.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.35
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.135
+                }
+              ],
+              "duration_ms": 4000
+            }
+          ]
+        }
+      }
+    },
+    "Vladimir": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Crimson Pact",
+        "description": "Innate: Vladimir gains (3.3% bonus health) as ability power and (160% AP) as bonus health. These two bonuses do not stack with each other.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            },
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.35
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Volibear": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W damage from Meraki attribute 'Physical Damage'"
+      ],
+      "passive": {
+        "name": "The Relentless Storm",
+        "description": "Innate: Whenever Volibear damages at least one enemy with a basic attack or ability, he generates a stack of The Relentless Storm for 6 seconds, refreshing on subsequent damage and stacking up to 5 times. At 5 stacks, Volibear gains Lightning Claws. The Relentless Storm: For each stack, Volibear gains 5% (+ 4% per 100 AP) bonus attack speed, up to 25% (+ 20% per 100 AP). Lightning Claws: Volibear's claws ignite with lightning, empowering his basic attacks on-hit to deal 11 : 60 (based on level) (+ 50% AP) bonus magic damage to the target and the nearest visible enemy within 450 units of the target, chaining up to 4 subsequent targets.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.0
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.06
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "MonkeyKing": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W",
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Stone Skin",
+        "description": "Innate: Wukong gains 6 : 10 (based on level) bonus armor and regenerates an additional[ 0.35% of his maximum health every 5 seconds. ][ 0.035% of his maximum health every 0.5 seconds. ]Whenever Wukong or his clone damage an enemy champion or monster, he generates a stack of Strength of Stone for 5 seconds, refreshing on subsequent hits and stacking up to 5 times. Stacks expire by one every second when the duration ends. Strength of Stone: For each stack,[ Stone Skin's effects are increased by 100%, ][ Wukong gains 6 : 10 (based on level) additional bonus armor and further regenerates an additional 0.35% of his maximum health every 5 seconds, ]up to a maximum of 36 : 60 (based on level) bonus armor and total additional regeneration of[ 2.1% maximum health every 5 seconds. ][ 0.21% maximum health every 0.5 seconds. ]",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 5000,
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.55
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "armor_shred_pct",
+              "duration_ms": 5000,
+              "params": {
+                "pct": 10.0
+              }
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Yone": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Total Mixed Damage'"
+      ],
+      "passive": {
+        "name": "Way of the Hunter",
+        "description": "Innate - Intent: Yone's total critical strike chance is doubled from all other sources. Additionally,[ every 1% critical strike chance in excess of 100% is converted into 0.5 bonus attack damage. ][ every 50% critical strike chance in excess of 100% is converted into 25 bonus attack damage. ] Innate - Steel and Spirit: Yone's basic attacks alternate between his Steel Sword and Azakana Sword on-attack. Yone begins attacking with Steel Sword, and basic attacks with Azakana Sword deal 50% AD physical damage and 50% AD magic damage.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.05
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.08
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Yorick": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "unmapped unit '% per 100 AP' in Magic Damage",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Shepherd of Souls",
+        "description": "Innate - Final Service: Whenever Yorick uses Last Rites to score the killing blow on any enemy or damage an enemy champion or large monster, he raises a grave at their location. Additionally, a grave is passively raised for every 8th : 2nd (based on level) enemy that dies otherwise near him. Up to 4 graves can exist at once, lasting until Yorick exits the general area or dies, with the furthest one always being replaced by the newest upon raising one over the limit. Yorick can use Awakening and Mourning Mist's mark to raise 1 Mist Walker from each grave after a 1-second delay, consuming the graves in the process. Innate - The Cursed Horde: Up to 4 Mist Walkers can be active at once near Yorick or near The Maiden, with the nearest one always being replaced by the newest upon raising one over the limit. See Pets for more details about Mist Walkers.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 5000,
+              "damage_type": "physical",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.5
+                }
+              ]
+            },
+            {
+              "type": "heal",
+              "target": "self",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "missing_health",
+                  "ratio": 0.06
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Akali": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Assassin's Mark",
+        "description": "Innate: When Akali damages an enemy champion with an ability, she creates a ring around them for 4 seconds, refreshing on subsequent damaging abilities against champions. For 2 seconds, she gains 30 / 40 / 50 / 60% (based on level) bonus movement speed while moving away from the center of the ring. Only one ring may be active at a time. When Akali exits the ring, for 2 seconds, she regains the bonus movement speed while facing nearby enemy champions and becomes empowered with Swinging Kama for 4 seconds, during which she cannot create another ring. Swinging Kama: Akali's next basic attack is empowered to have its range doubled and deal 35 : 182 (based on level) (+ 60% bonus AD) (+ 55% AP) bonus magic damage.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 45.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.65
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 21.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.33
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Aurora": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Spirit Abjuration",
+        "description": "Innate: Aurora's damaging basic attacks and abilities apply a stack of Spirit Abjuration to enemies for 4 seconds, refreshing on subsequent applications and stacking up to 3 times. The third stack against a target consumes them all to deal bonus magic damage equal to 2.5% (+ 2% per 100 AP) of the target's maximum health, capped at 100 : 180 (based on level) against monsters. Upon consuming the stacks from a champion, Aurora additionally exorcises them, freeing a Spirit from the target that follows her for the same duration. For each active Spirit, Aurora is healed for 3 : 20 (based on level) (+ 2% AP) every second. Subsequent exorcisms free further Spirits and refresh all active Spirits. Aurora may have up to 4 Spirits at a time, for a maximum heal per tick of 12 : 80 (based on level) (+ 8% AP).",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 45.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Cassiopeia": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Total Magic Damage'"
+      ],
+      "passive": {
+        "name": "Serpentine Grace",
+        "description": "Innate: Cassiopeia gains 4 : 72 (based on level) bonus movement speed, but she cannot purchase Boots items. Cassiopeia gains an additional 1 : 18 (based on level) bonus movement speed if her team obtains the Blessing of Noxus, for a total bonus of 5 : 90 (based on level).",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.65
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Corki": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Physical Damage Per Tick'"
+      ],
+      "passive": {
+        "name": "Hextech Munitions",
+        "description": "Innate: Corki's basic attacks deal bonus true damage equal to 20% AD. This damage is affected by critical strike modifiers.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.2
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.15
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Diana": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "W damage from Meraki attribute 'Magic Damage per Orb'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Moonsilver Blade",
+        "description": "Innate: Diana gains 15% : 35% (based on level) bonus attack speed. After casting an ability, this bonus is tripled to 45% : 105% (based on level) for 5 seconds. Innate - Moonsilver Blade: Diana's basic attacks generate a stack of Moonsilver Blade for 5 seconds, refreshing on subsequent attacks and stacking up to 2 times. At 2 stacks, Diana empowers her next basic attack to consume the stacks on-hit to additionally cleave nearby enemies, dealing them 20 : 220 (based on level) (+ 50% AP) magic damage. Moonsilver Blade deals 225% damage against monsters.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.18
+                }
+              ]
+            },
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 45.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "bonus_health",
+                  "ratio": 0.09
+                }
+              ],
+              "duration_ms": 3000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Elise": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Spider Queen",
+        "description": "Innate - Human Form: Elise gains one dormant Spiderling whenever she hits an enemy with an ability, storing once per cast and up to 2 / 3 / 4 / 5 (based on Human Form's Rank) at a time. She stores the maximum number of Spiderlings when the game starts and upon respawning. Innate - Spider Form: Elise's basic attacks deal 12 / 22 / 32 / 42 (based on Spider Form's Rank) (+ 20% AP) bonus magic damage and heal her for 6 / 8 / 10 / 12 (based on Spider Form's Rank) (+ 8% AP) on-hit. See Pets for more details about Spiderlings.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "target_current_health",
+                  "ratio": 0.04
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        }
+      }
+    },
+    "Fizz": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "W modelled as an empowered next attack",
+        "W damage from Meraki attribute 'Bonus Magic Damage'"
+      ],
+      "passive": {
+        "name": "Nimble Fighter",
+        "description": "Innate: Fizz is permanently ghosted and reduces every instance of incoming damage by 4 (+ 1% AP), up to a maximum of 50% reduction.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.55
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 4000,
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.45
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Hecarim": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Magic Damage Per Tick'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Warpath",
+        "description": "Innate: Hecarim gains bonus attack damage equal to 12% : 24% (based on level) of his bonus movement speed.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.9
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Heimerdinger": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "W damage from Meraki attribute 'Initial Rocket Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Hextech Affinity",
+        "description": "Innate: Heimerdinger gains 20% bonus movement speed while near an allied turret or a H-28G Evolution Turret or H-28Q Apex Turret deployed by him.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.55
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Karma": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Gathering Fire",
+        "description": "Innate: Mantra's current cooldown is reduced by 4 seconds for each enemy champion hit by Karma's damaging abilities.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.45
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ],
+              "duration_ms": 2500
+            }
+          ]
+        }
+      }
+    },
+    "LeeSin": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Flurry",
+        "description": "Innate: After casting an ability, Lee Sin's next 2 basic attacks within 3 seconds gain 40% bonus attack speed and restore energy. The first attack restores 20 / 30 / 40 (based on level) energy and the second attack restores[ 10 / 15 / 20 (based on level) energy. ][ half of the previous amount. ]",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.15
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "shield",
+              "target": "self",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ],
+              "duration_ms": 2000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 35.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Lillia": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Dream-Laden Bough",
+        "description": "Innate: Lillia's abilities apply Dream Dust to enemies hit, which deals[ 5% (+ 1.25% per 100 AP) of the target's maximum health total magic damage over 3 seconds, capped at 65 ][ 0.83% (+ 0.2083% per 100 AP) of the target's maximum health magic damage every 0.5 seconds over 3 seconds, capped at 10.83 per tick ]against monsters. Lillia heals herself for[ 39 (+ 15% AP) against large monsters and 6 : 90 (based on level) (+ 30% AP) against champions ][ 6.5 (+ 2.5% AP) against large monsters and 1 : 15 (based on level) (+ 5% AP) against champions every 0.5 seconds ]over the duration of Dream Dust, reduced to 15% effectiveness for each target afflicted beyond the first. She may only heal against 1 monster at a time.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 35.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.35
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.35
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Lissandra": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "root not modelled in standstill",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Iceborn Subjugation",
+        "description": "Innate: Whenever a nearby enemy champion dies, Lissandra spawns a Frozen Thrall from their corpse.Frozen Thralls are ice spirits that have 33.48 : 325 (based on seconds alive) movement speed and slow nearby enemies by 25%. They will chase nearby visible enemies for 4 seconds, prioritizing champions, after which they shatter to deal 120 : 520 (based on level) (+ 50% AP) magic damage to nearby enemies.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.75
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Lucian": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Lightslinger",
+        "description": "Innate: After casting an ability, Lucian's next basic attack within 3.5 seconds fires an additional shot on-attack after 0.25 seconds, which deals 50 / 55 / 60% (based on level) AD physical damage, increased to 100% AD against minions. He will shoot the same target, else another target in range. The second shot applies on-hit effects, triggers on-attack effects, and is affected by critical strike modifiers. Innate - Vigilance: Whenever Lucian is healed or shielded by an ally, or an enemy champion within 1000 units is immobilized, his next two shots within 6 seconds are empowered to deal 15 (+ 20% AD) bonus magic damage on-hit. He can store up to 4 empowered shots at a time.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 85.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.9
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Neeko": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "root not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Inherent Glamour",
+        "description": "Innate: Neeko has a collection of disguises to take on the appearance of allied champions. She can choose a new champion to switch her disguise or select herself to deactivate her disguise, placing Inherent Glamour on a 0.5-second cooldown. Taking damage from a champion or turret puts Inherent Glamour on a 2-second cooldown. Standing by the nearest visible allied or neutral non-champion non-structure unit while not disguised will gather its Sho'Ma over 2 seconds, adding its disguise to the collection. Activating this disguise places Inherent Glamour on a 1-second cooldown. Neeko can collect only one Sho'Ma, but can discard or consume it. She can store Sho'Ma from the following units, so long as they are targetable:\n\nNon-epic monsters\n Minions\n Traps\n Wards\n Pets\nJungle plants While disguised, Neeko can use basic attacks while keeping her form. Her disguise breaks if she:\n\nuses a damaging ability, summoner spell, or item active\nis immobilized\ntakes damage lethal to the disguised form\nis",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.65
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Nocturne": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical damage'",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'Total Magic Damage'"
+      ],
+      "passive": {
+        "name": "Umbra Blades",
+        "description": "Innate: Periodically, Nocturne empowers his next basic attack to slash in a circle, dealing 120% AD physical damage to the target and nearby enemies and healing himself for 13 : 30 (based on level) (+ 30% AP) per enemy hit. Against minions, Umbra Blade's damage to secondary targets and healing are reduced by 50% and it applies on-hit effects to all targets(note) at 100% effectiveness. Umbra Blades can critically strike against the primary target, modifying the physical damage dealt to[ (192.5% + 44%) AD. ][ 110% AD × total critical damage. ] Basic attacks reduce Umbra Blades' cooldown by 1 second, increased to 3 against enemy champions and monsters.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 65.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Olaf": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'True Damage'"
+      ],
+      "passive": {
+        "name": "Berserker Rage",
+        "description": "Innate: Olaf gains bonus attack speed and life steal based on his missing health, up to 50% : 100% (based on level) bonus attack speed and 8% : 25% (based on level) life steal at 70% missing health.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "self",
+              "status": "attack_speed_pct",
+              "duration_ms": 5000,
+              "params": {
+                "pct": 40.0
+              }
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "true",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Quinn": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "E damage from Meraki attribute 'Physical damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Harrier",
+        "description": "Innate: Quinn's Blinding Assault against the primary target, Vault, and Skystrike mark enemies hit with Vulnerable for 4 seconds, during which they are revealed. Valor will periodically mark a nearby visible enemy if no Vulnerable targets exist for 1 second. Quinn's basic attacks against Vulnerable targets are empowered to consume the mark to deal 10 : 95 (based on level) (+ 16% : 50% (based on level) AD) bonus physical damage. While Behind Enemy Lines is active, Harrier is disabled and all Vulnerable marks are removed.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.8
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.2
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Rengar": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "E damage from Meraki attribute 'Physical Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Unseen Predator",
+        "description": "Innate: Rengar generates 1 Ferocity upon casting a basic ability or using Savagery's first attack. At 4 Ferocity, his next basic ability consumes them all to become empowered with an additional effect and grant him an additional cast along with 30 / 40 / 50% (based on level) bonus movement speed for 1.5 seconds. All Ferocity is lost after 10 seconds of being out of combat.Reaching 4 Ferocity with Savagery or Bola Strike locks the empowered version of the ability from being cast for 0.1 seconds. Similarly, consuming all Ferocity with an empowered ability locks the unempowered version of the ability from being cast for 0.1 seconds if it is not already on cooldown, increased to 0.25 seconds for Battle Roar. Innate: While in brush, Rengar gains Unseen Predator, which lingers for 0.35 seconds upon exiting brush. Unseen Predator is lost immediately if Rengar exits the brush using Flash or Hexflash. Unseen Predator: Rengar's basic attacks have massively increased range and cause him to leap t",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 3000,
+              "damage_type": "physical",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Ryze": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "unmapped unit '% bonus mana' in Magic Damage",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "unmapped unit '% bonus mana' in Magic Damage",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "unmapped unit '% bonus mana' in Magic Damage",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Arcane Mastery",
+        "description": "Innate: Ryze increases his maximum mana by (10% per 100 AP).",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.55
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Sejuani": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "W damage from Meraki attribute 'Physical Damage'",
+        "E damage from Meraki attribute 'Magic Damage'"
+      ],
+      "passive": {
+        "name": "Fury of the North",
+        "description": "Innate - Icebreaker: Enemies stunned by Sejuani are marked Frozen for the disable's duration. Sejuani's next basic attack or ability against a Frozen enemy will consume the mark to deal bonus magic damage equal to 10% of their maximum health, capped at 250 against epic monsters. Innate - Frost Armor: Sejuani gains Frost Armor, which lingers for 3 seconds after taking damage from enemy champions, turrets, or large monsters. She restores it after 12 : 6 (based on level) seconds without taking damage from them. Frost Armor: Sejuani gains slow immunity, cripple immunity, 10 (+ 75% bonus armor) bonus armor, and 10 (+ 75% bonus magic resistance) bonus magic resistance.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 90.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 5.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.2
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.04
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 55.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            },
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        }
+      }
+    },
+    "Smolder": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W damage from Meraki attribute 'Glob Physical Damage'",
+        "slow not modelled in standstill",
+        "E damage from Meraki attribute 'Physical Damage per Hit'"
+      ],
+      "passive": {
+        "name": "Dragon Practice",
+        "description": "Innate: Smolder generates a stack of Dragon Practice each time he hits an enemy champion with an ability, or whenever Super Scorcher Breath kills a minion or monster. His basic abilities deal bonus magic damage based on stacks.\n Super Scorcher Breath: Deals bonus magic damage equal to 30% : 52.5% (+ 0% : 12%) (based on critical strike chance) of Dragon Practice stacks.\n Achooo!: Explosions deal bonus magic damage equal to 55% of Dragon Practice stacks.\n Flap, Flap, Flap: Attacks each deal bonus magic damage equal to 10% of Dragon Practice stacks.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 65.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.3
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 10.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.3
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Sylas": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Petricite Burst",
+        "description": "Innate: Whenever Sylas casts an ability, he generates a stack of Unshackled for 4 seconds, refreshing on subsequent casts and stacking up to 3 times. Unshackled: Sylas' next basic attack gains 125% bonus attack speed and is empowered to consume a stack to whirl his chains around him, which has an uncancellable windup and deals 130% AD (+ 30% AP) magic damage to the primary target and 40% AD (+ 20% AP) magic damage to nearby enemies. Damage to secondary targets executes minions that would be left below 25 health. Petricite Burst can critically strike for (175% + 40%) damage only against the primary target.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 75.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Swain": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill"
+      ],
+      "passive": {
+        "name": "Ravenous Flock",
+        "description": "Innate: Enemy champions that die will leave behind a Soul Fragment for 16 seconds, which can be collected by Swain after 1 second. Swain's ravens collect nearby Soul Fragments, as well as with Vision of Empire and Nevermove.\nSoul Fragment: For each stack, Swain gains 15 bonus health permanently. Upon collection, he will heal for 3% : 6% (based on level) of his maximum health.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.45
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "TwistedFate": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "E has no active effect at rank 1"
+      ],
+      "passive": {
+        "name": "Loaded Dice",
+        "description": "Innate: Whenever Twisted Fate kills an enemy, he generates 1 : 6 (based on probability). He also has a chance equal to his critical strike chance to generate an additional 1 : 6 (based on probability). As you'd expect, Twisted Fate plays with loaded dice. His initial dice roll is weighted to have an increased chance of granting 6, while his critical dice roll is weighted against him and has an increased chance of granting 1.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 60.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.5
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 0,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Udyr": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "unmapped unit '% per 100 bonus AD' in Bonus Physical Damage",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'"
+      ],
+      "passive": {
+        "name": "Bridge Between",
+        "description": "Innate - Awakened Spirit: Udyr has no ultimate ability and instead has 4 basic abilities that each incur a 1.5-second global cooldown when cast. Each ability grants a Stance that empowers his next two basic attacks, and switching Stances will replace the empowered attacks from the previous Stance. Periodically, after Udyr enters a Stance, he can cast it again at no cost after 0.25 seconds and within the following 5 seconds to Awaken it, empowering the Stance with an additional effect and placing the effect on cooldown.If Udyr does not consume the Awaken cast within the duration and has not switched Stances, his current Stance's respective ability incurs a 0.25-second cooldown. Awakened Spirit is placed on full cooldown at the start of the game. Innate - Monk Training: After casting an ability, Udyr empowers his next two basic attacks within 4 seconds to gain 30% bonus attack speed and refund 5% of Awakened Spirit's total cooldown, though not if the remaining cooldown is less than 1 sec",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.03
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 750
+            }
+          ]
+        }
+      }
+    },
+    "Vayne": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "ranged",
+      "gap_closer_abilities": [],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W damage from Meraki attribute 'Bonus True Damage'",
+        "E damage from Meraki attribute 'Physical Damage'"
+      ],
+      "passive": {
+        "name": "Night Hunter",
+        "description": "Innate: Vayne gains 30 bonus movement speed while facing a nearby visible enemy champion, increased to 90 while under the effects of Final Hour.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 3000,
+              "damage_type": "physical",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.75
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "true",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Viego": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Minimum Physical Damage'",
+        "slow not modelled in standstill",
+        "W is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Sovereign's Domination",
+        "description": "Innate: Whenever Viego scores an enemy champion takedown while alive and within 3 seconds of damaging them, a Mist Wraith spawns from that champion's corpse for 8 seconds. Viego can basic attack a Mist Wraith to consume it: causing him to blink to its location after winding up for 1 second, during which he is untargetable (except to turrets) and unable to act. He then gains Possession and heals himself for 2% (+ 2.5% per 100 bonus AD) (+ 2% per 100 AP) (+ 5% per 100% bonus attack speed) of the target's maximum health. Possession: For 10 seconds, Viego assumes the enemy champion's form and gains their basic attacks, basic abilities, items, and base stats (based on Viego's level). He also gains a free cast of Heartbreaker, which is initially placed on a 1.5-second cooldown, and 10% bonus movement speed while facing enemy champions within 2500 units. Viego cannot use item actives, consumable items, nor the shop during Possession. Casting Heartbreaker or attacking a Mist Wraith ends Posses",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 15.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.7
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1000
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Warwick": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive on-hit flat damage auto-extracted; verify",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "unmapped unit '%' in Damage Reduction"
+      ],
+      "passive": {
+        "name": "Eternal Hunger",
+        "description": "Innate: Warwick deals 12 : 46 (based on level) (+ 15% bonus AD) (+ 10% AP) bonus magic damage on-hit.\nWhile below 50% maximum health, Warwick also heals for 100% of the post-mitigation damage dealt by Eternal Hunger, increased to 250% while below 25% maximum health.",
+        "effects": [
+          {
+            "trigger": "on_hit",
+            "type": "damage",
+            "target": "enemy",
+            "damage_type": "magic",
+            "amount": 12.0
+          }
+        ]
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 0.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.06
+                },
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.2
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "XinZhao": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W",
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q modelled as an empowered next attack",
+        "Q damage from Meraki attribute 'Bonus Physical Damage'",
+        "W damage from Meraki attribute 'Slash Physical Damage'",
+        "slow not modelled in standstill",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Determination",
+        "description": "Innate: Xin Zhao's basic attacks on-hit and Wind Becomes Lightning strikes generate a stack of Determination, stacking up to 3 times. The third stack consumes them all to deal 15 / 30 / 45 / 60% (based on level) AD bonus physical damage on-attack and heal Xin Zhao for 3 / 3.5 / 4% (based on level) of his maximum health (+ 65% AP) on-hit.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "empower_attack",
+              "duration_ms": 5000,
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.4
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 30.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 0.3
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 50.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Yasuo": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "Q",
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "Q is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Way of the Wanderer",
+        "description": "Innate - Intent: Yasuo's total critical strike chance is doubled from all other sources. Additionally,[ every 1% critical strike chance in excess of 100% is converted into 0.5 bonus attack damage. ][ every 50% critical strike chance in excess of 100% is converted into 25 bonus attack damage. ] Innate - Resolve: Yasuo generates Flow for every 59 / 52.5 / 46 (based on level) units he travels by any means. At[ 100 stacks ][ 5900 / 5250 / 4600 (based on level) units traveled ]and upon taking damage from an enemy champion or monster, Yasuo consumes all Flow to grant himself a shield for 125 : 600 (based on level) that lasts up to 1 second.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 20.0,
+              "scaling": [
+                {
+                  "stat": "attack_damage",
+                  "ratio": 1.05
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.2
+                },
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Zac": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "E"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Magic Damage'",
+        "slow not modelled in standstill",
+        "W damage from Meraki attribute 'Magic Damage'",
+        "E is treated as a gap closer (auto-detected)"
+      ],
+      "passive": {
+        "name": "Cell Division",
+        "description": "Innate - The Secret Weapon: Zac gains increased percentage size equal to 1.5% of his bonus health, capped at 35% increased size at 2333.33 bonus health. Zac's size also reduces based on his missing health, down to 70% total size while at 0% health. Innate - Goo: Whenever Zac damages at least one enemy with an ability, he sheds a number of chunks of himself to a nearby location, landing towards nearby visible enemy champions and lasting for 6 seconds.\n Stretching Strikes: 1 chunk for each strike hit (excluding the collision) on different targets, up to 2\n Unstable Matter: 1 chunk if it hits at least one target\n Elastic Slingshot: 1 chunk for each enemy champion hit\n Let's Bounce!: 1 chunk for each bounce that hits an enemy champion, up to 4 Both Zac and enemy champions can interact with a chunk by being within 50 units of it: an enemy will destroy it, while Zac will consume it to heal for 4% : 8% (based on level) of his maximum health. Innate - Cell Division: Periodically, upon taking f",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "ability_power",
+                  "ratio": 0.3
+                },
+                {
+                  "stat": "max_health",
+                  "ratio": 0.03
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "magic",
+              "amount": 40.0,
+              "scaling": [
+                {
+                  "stat": "target_max_health",
+                  "ratio": 0.04
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        }
+      }
+    },
+    "Zed": {
+      "coverage": "approximate",
+      "level1_complete": false,
+      "combat_range_type": "melee",
+      "gap_closer_abilities": [
+        "W"
+      ],
+      "notes": [
+        "Auto-generated first-pass level-1 data from Meraki/Wiki; requires hand review.",
+        "passive needs manual review",
+        "Q damage from Meraki attribute 'Physical Damage'",
+        "W is treated as a gap closer (auto-detected)",
+        "E damage from Meraki attribute 'Physical Damage'"
+      ],
+      "passive": {
+        "name": "Contempt for the Weak",
+        "description": "Innate: Zed's basic attacks against targets below 50% maximum health are empowered to deal 6 / 8 / 10% (based on level) of the target's maximum health as bonus magic damage. Against monsters, Contempt for the Weak deals 200% damage, capped at 300. Contempt for the Weak cannot occur on the same champion more than once every few seconds.",
+        "effects": []
+      },
+      "abilities": {
+        "Q": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 80.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": false,
+          "effects": []
+        },
+        "E": {
+          "cast_time_ms": 250,
+          "tags": [],
+          "active": true,
+          "effects": [
+            {
+              "type": "damage",
+              "damage_type": "physical",
+              "amount": 70.0,
+              "scaling": [
+                {
+                  "stat": "bonus_attack_damage",
+                  "ratio": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

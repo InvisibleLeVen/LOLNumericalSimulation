@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Tryndamere/Undying Rage",
+  "title": "Template:Data Tryndamere/Undying Rage",
+  "revid": 4018945,
+  "timestamp": "2026-05-16T02:23:17Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Undying Rage|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Tryndamere\n|skill        = R\n|icon         = Undying Rage.png\n|blurb        = {{sbc|Active:}} {{ci|Tryndamere}} becomes enraged, gaining {{tip|fury|{{as|Fury}}}} and a {{tip|minimum health threshold}} for a few seconds.\n|blurb4      = {{sbc|{{tip|minimum health threshold|nolink=true}}:}} The target's health cannot be reduced below the threshold.\n|description  = {{sbc|Active:}} '''Tryndamere''' becomes enraged, instantly gaining {{tip|fury|{{as|Fury}}}} and a {{tip|minimum health threshold}} for 5 seconds.\n|leveling     = {{st|Fury Gained|{{as|{{ap|50|75|100}}|Fury}}}}\n{{st|Minimum Health Threshold|{{ap|30|50|70}}}}\n|description2 = ''Undying Rage can be used while affected by {{tip|cast-inhibiting crowd control}}.''\n|cooldown     = {{ap|120 to 80}}\n|targeting    = Auto\n|affects      = Self\n|cast time = none\n|damagetype   = \n|spelleffects = \n|onhiteffects = \n|spellshields = \n|notes        = \n* ''Undying Rage'' will prevent {{cais|Searing Brilliance|Mel|Overwhelm}} stacks from being consumed.\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Tryndamere%2FUndying+Rage&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

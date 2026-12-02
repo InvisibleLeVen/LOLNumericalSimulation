@@ -1,0 +1,8 @@
+{
+  "requested_title": "Template:Data Gragas/Explosive Cask",
+  "title": "Template:Data Gragas/Explosive Cask",
+  "revid": 3906845,
+  "timestamp": "2025-06-06T06:14:37Z",
+  "content": "{{{{{1<noinclude>|Ability data</noinclude>}}}|Explosive Cask|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}\n|champion     = Gragas\n|skill        = R\n|icon         = Explosive Cask.png\n|blurb        = {{sbc|Active:}} {{ci|Gragas}} hurls a cask to the target location that explodes upon impact, dealing {{as|magic damage}} to nearby enemies and {{tip|airborne|knocking them back}}.\n|description  = {{sbc|Active:}} '''Gragas''' hurls a cask that travels to the target location over {{fd|0.5}} seconds, exploding on impact to deal {{as|magic damage}} to all enemies within the area and {{tip|airborne|knock them back}} 900 units, though not through terrain, from the epicenter of the explosion, as well as granting {{tip|sight}} of the area for 1 second.\n|leveling     = {{st|Magic Damage|{{ap|200 to 400}} {{as|(+ 80% AP)}}}}\n|cooldown     = {{ap|100 to 70}}\n|cost         = 100\n|costtype     = Mana\n|cast time = {{fd|0.25}}\n|target range = 1000\n|effect radius= 400\n|targeting    = Location\n|affects      = Enemies\n|damagetype   = Magic\n|spellshield  = True\n|spelleffects = Area of effect\n|projectile   = true\n|grounded     = \n|knockdown    =\n|parry        = \n|outofrange   = walk to location\n|notes        =\n{{Effect at cast time end}}\n}}",
+  "url": "https://wiki.leagueoflegends.com/en-us/api.php?action=query&prop=revisions&titles=Template%3AData+Gragas%2FExplosive+Cask&rvprop=content%7Cids%7Ctimestamp&format=json&formatversion=2"
+}

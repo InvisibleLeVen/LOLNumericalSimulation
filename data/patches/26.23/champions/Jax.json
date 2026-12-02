@@ -1,0 +1,378 @@
+{
+  "patch": "26.23",
+  "champion_id": "Jax",
+  "display_name": "Jax",
+  "title": "Grandmaster at Arms",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 650.0,
+      "growth": 103.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 339.0,
+      "growth": 52.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 36.0,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 68.0,
+      "growth": 4.25,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.5,
+      "growth": 0.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 8.2,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 3.4,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Jax's basic attacks generate a stack of Relentless Assault on-attack for 2.5 seconds, refreshing on subsequent attacks and stacking up to 8 times. Stacks expire one by one every 0.25 seconds when the duration ends. Relentless Assault: For each stack, Jax gains {{sti|{{pplevel|key=%|5 to 14 for 7|1 to 19 bonus attack speed}}}}, up to a maximum of {{pplevel|key=%|40 to 112 for 7|1 to 19|attack speed}}. Grandmaster at Angling: While out-of-combat with champions and idle in the river for 10 seconds, Jax will occasionally catch a fish, granting him {{g|1}} and 1 ability power for 5 seconds. He catches a fish at an average rate of one every 15 seconds. He also has a 5% chance to catch a link=|20 px rare fish that grants {{g|10}} and 10 ability power for 5 seconds. Innate: {{cis|Jax}} basic attacks generate stacks, up to a cap. Stacks expire one at a time.",
+    "effects": [
+      {
+        "trigger": "on_hit",
+        "type": "status",
+        "target": "self",
+        "status": "attack_speed_pct",
+        "duration_ms": 2500,
+        "max_stacks": 8,
+        "stacking": "add_refresh",
+        "params": {
+          "pct": 5.0
+        }
+      }
+    ]
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "JaxQ",
+      "name": "Leap Strike",
+      "description": "Active: Jax dashes to the target unit's location. If the target is an enemy and they are in range upon arrival, Jax deals physical damage to them. Jax can cast any of his abilities during the dash. Active: {{ci|Jax}} dashes to the target unit. If they are an enemy, he deals physical damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            65.0,
+            105.0,
+            145.0,
+            185.0,
+            225.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "JaxW",
+      "name": "Empower",
+      "description": "Active: Jax empowers his next basic attack or Jax against an enemy within 10 seconds to deal additional magic damage|magic damage, reduced to 50% against structures. If Empower is used on a basic attack, it will gain {{sti|range|50 bonus range}} and have an uncancellable windup. Empower resets Jax's basic attack timer. Active: {{ci|Jax}} empowers his next basic attack or Jax against an enemy to deal additional magic damage|magic damage.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        7000,
+        6000,
+        5000,
+        4000,
+        3000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 10000,
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            85.0,
+            120.0,
+            155.0,
+            190.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "JaxE",
+      "name": "Counter Strike",
+      "description": "Active: Jax enters Evasion for 2 seconds: a defensive stance that causes him to dodge all incoming non-turret basic attacks and take 25% reduced damage from all area of effect abilities sourced from champions. Counter Strike can be recast after 1 second, and does so automatically after the duration. Recast: Jax deals magic damage to nearby enemies, with the total damage increased by 20% for each attack dodged, up to a 100% increase, and stuns them for 1 second. Active: {{ci|Jax}} enters Evasion for a short time: a defensive stance that causes him to dodge all incoming non-turret basic attacks and take reduced damage from all area of effect abilities from champions.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        17000,
+        15000,
+        13000,
+        11000,
+        9000
+      ],
+      "cost": [
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            70.0,
+            100.0,
+            130.0,
+            160.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.7
+            },
+            {
+              "stat": "target_max_health",
+              "ratio": 0.04
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "JaxR",
+      "name": "Grandmaster-at-Arms",
+      "description": "Passive: Jax's basic attacks generate a stack of Grandmaster-at-Arms on-hit for 2.5 seconds, refreshing on subsequent hits and stacking up to 2 times. At 2 stacks, his next basic attack on-hit is empowered to have an uncancellable windup and consume all stacks to deal additional magic damage|magic damage, reduced to 50% against structures. While Grandmaster-at-Arms is active, the empowered attack triggers at 1 stack instead. Active: Jax swings his lantern around, dealing magic damage to nearby enemies. If this hits a champion, he gains {{sti|bonus armor}}, increased for each champion hit beyond the first, and {{sti|bonus magic resistance}} equal to 60% of that amount as well as 10% increased size for 8 seconds. Jax can move during Grandmaster-at-Arms' cast time. Passive: {{cis|Jax}} basic attacks generate stacks. At max stacks, he consumes them to deal additional magic damage|magic damage.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        110000,
+        105000,
+        100000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 2500,
+          "damage_type": "magic",
+          "amount": [
+            75.0,
+            102.5,
+            130.0,
+            157.5,
+            185.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ],
+          "charges": 1
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W modelled as an empowered next attack",
+      "R modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Jax/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Jax/Leap Strike",
+          "revid": 4026413,
+          "timestamp": "2026-06-09T21:52:26Z"
+        },
+        "W": {
+          "title": "Template:Data Jax/Empower",
+          "revid": 3973571,
+          "timestamp": "2025-12-11T05:34:58Z"
+        },
+        "E": {
+          "title": "Template:Data Jax/Counter Strike",
+          "revid": 4026415,
+          "timestamp": "2026-06-09T21:52:38Z"
+        },
+        "R": {
+          "title": "Template:Data Jax/Grandmaster-at-Arms",
+          "revid": 3973573,
+          "timestamp": "2025-12-11T05:37:32Z"
+        },
+        "P": {
+          "title": "Template:Data Jax/Relentless Assault",
+          "revid": 4038387,
+          "timestamp": "2026-06-30T09:20:04Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

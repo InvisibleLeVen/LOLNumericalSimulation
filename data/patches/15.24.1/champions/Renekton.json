@@ -1,0 +1,364 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Renekton",
+  "display_name": "Renekton",
+  "title": "the Butcher of the Sands",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 660,
+      "growth": 111,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 100,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35,
+      "growth": 5.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 28,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 69,
+      "growth": 4.15,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "fury",
+    "hp_regen_5s": {
+      "base": 8,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.665,
+    "attack_speed_growth_pct": 2.75
+  },
+  "passive": {
+    "name": "Reign of Anger",
+    "description": "Generates Fury; at 50 Fury the next basic ability is empowered (handler).",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "RenektonCleave",
+      "name": "Cull the Meek",
+      "description": "Renekton swings his blade, dealing moderate physical damage to all targets around him, and heals for a small portion of the damage dealt. If he has more than 50 Fury, his damage and heal are increased.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        7000,
+        7000,
+        7000,
+        7000,
+        7000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60,
+            90,
+            120,
+            150,
+            180
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "heal",
+          "amount": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scaling": [
+            {
+              "stat": "missing_health",
+              "ratio": 0.03
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "heal"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "RenektonPreExecute",
+      "name": "Ruthless Predator",
+      "description": "Renekton slashes his target twice, dealing moderate physical damage and stuns them for 0.75 seconds. If Renekton has more than 50 Fury, he slashes his target three times, destroying damage shields on the target, dealing high physical damage, and stunning them for 1.5 seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14000,
+        12000,
+        10000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4500,
+          "damage_type": "physical",
+          "amount": [
+            10,
+            30,
+            50,
+            70,
+            90
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 1.5
+            }
+          ],
+          "on_hit_status": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "stun",
+              "duration_ms": 1500
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower",
+        "stun",
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "RenektonSliceAndDice",
+      "name": "Slice and Dice",
+      "description": "Renekton dashes, dealing damage to units along the way. Empowered, Renekton deals bonus damage and reduces the Armor of units hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 350,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40,
+            70,
+            100,
+            130,
+            160
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "RenektonReignOfTheTyrant",
+      "name": "Dominus",
+      "description": "Renekton transforms into the Tyrant form, gaining bonus Health and dealing damage to enemies around him. While in this form, Renekton gains Fury periodically.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 300,
+      "cooldown_ms": [
+        120000,
+        100000,
+        80000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "stat_buff",
+          "target": "self",
+          "duration_ms": 15000,
+          "mods": [
+            {
+              "stat": "max_health",
+              "flat": [
+                250,
+                400,
+                550
+              ]
+            }
+          ]
+        },
+        {
+          "type": "periodic_damage",
+          "target": "enemy",
+          "damage_type": "magic",
+          "amount": [
+            30,
+            60,
+            90
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.1
+            }
+          ],
+          "interval_ms": 1000,
+          "ticks": 15
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "buff",
+        "aoe",
+        "dot"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": "renekton",
+    "coverage": "partial",
+    "level1_complete": true,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E"
+    ],
+    "notes": [
+      "Reign of Anger uses simplified fury generation: +5 per attack or ability, +20 on Dominus, 50 to empower the next basic ability.",
+      "Empowered Cull the Meek heals extra; empowered Ruthless Predator and Slice and Dice apply armour shred.",
+      "Slice and Dice's dash is treated as a direct hit; no movement."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

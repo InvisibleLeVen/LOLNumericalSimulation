@@ -1,0 +1,311 @@
+{
+  "patch": "26.23",
+  "champion_id": "Elise",
+  "display_name": "Elise",
+  "title": "The Spider Queen",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 109.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 324.0,
+      "growth": 50.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 30.0,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 30.0,
+      "growth": 1.3,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 55.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 5.5,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 6.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 550,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 1.75,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate - Human Form: Elise gains one dormant Spiderling whenever she hits an enemy with an ability, storing once per cast and up to {{pp|type = 20px|link= Human Form's Rank|2 to 5 for 4}} at a time. She stores the maximum number of Spiderlings when the game starts and upon respawning. Innate - Spider Form: Elise's basic attacks deal {{pp|type = 20px|link= Spider Form's Rank|14 to 44 for 4|color=magic damage}} (+ 15% AP) bonus magic damage and heal her for {{pp|type=20px|link= Spider Form's Rank|6 to 12 for 4|color=heal}} (+ 8% AP) on-hit. See Pets for more details about Spiderlings. Innate: The rank of Elise affects the power of Spider Queen. Human Form|20px|link=Elise#Human Form|border Human Form: Whenever Elise's abilities hit an enemy, she gains a dormant Spiderling, up to a cap.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "EliseQ",
+      "name": "Neurotoxin",
+      "description": "Active: Elise fires a toxin at the target enemy that deals magic damage, with the damage based on the target's health ratio being capped against monsters. Active: {{ci|Elise}} fires a toxin at the target enemy that deals magic damage based on the target's current health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "cost": [
+        80.0,
+        85.0,
+        90.0,
+        95.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            40.0,
+            70.0,
+            100.0,
+            130.0,
+            160.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "EliseW",
+      "name": "Volatile Spiderling",
+      "description": "Active: Elise summons an untargetable venom-gorged spider that lasts for 3 seconds. The spider searches for nearby targets and crawls to them after a delay of 0.75 seconds and otherwise crawls to the target location before doing so without incurring a delay, navigating its path upon encountering terrain. The spider gains {{sti|ms|bonus movement speed}} based on its proximity to the detected target. When the spider comes into contact with an enemy, or upon expiring otherwise, it instantly explodes to deal magic damage to nearby enemies. The spider prioritizes the nearest enemy if it detects one before reaching the target location, and champions always if it detects one after doing so. Active: {{ci|Elise}} sends a Volatile Spiderling to the target location that chases down nearby enemies and explodes upon coming into contact with one or when it expires, dealing magic damage to nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 125,
+      "cooldown_ms": [
+        12000,
+        12000,
+        12000,
+        12000,
+        12000
+      ],
+      "cost": [
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            60.0,
+            100.0,
+            140.0,
+            180.0,
+            220.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.75
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "EliseE",
+      "name": "Cocoon",
+      "description": "Active: Elise fires a web in the target direction, stunning the first enemy hit for a few seconds, during which they are also revealed. Active: {{ci|Elise}} fires a web in the target direction that stuns the first enemy hit.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        12000,
+        11500,
+        11000,
+        10500,
+        10000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "EliseR",
+      "name": "Spider Form",
+      "description": "Passive: {{ais|Spider Queen|Elise}} bonuses are increased. Toggle: Elise switches between her 20px|link=|border Human Form and 20px|link=|border Spider Form. 20px|link=|border Spider Form: Elise transforms into a spider, gaining {{sti|ms|25 base movement speed}}, melee basic attacks with {{sti|125 range}}, and access to her arachnid abilities. Additionally, she summons all stored Elise|Spiderlings and heals them to full health. Passive: {{ais|Spider Queen|Elise}} effects are increased.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        3000,
+        3000,
+        3000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "ranged",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "R is passive-only at this level",
+      "R passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Elise/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Elise/Neurotoxin",
+          "revid": 3982568,
+          "timestamp": "2026-01-09T09:07:09Z"
+        },
+        "W": {
+          "title": "Template:Data Elise/Volatile Spiderling",
+          "revid": 3906822,
+          "timestamp": "2025-06-06T05:33:18Z"
+        },
+        "E": {
+          "title": "Template:Data Elise/Cocoon",
+          "revid": 3906643,
+          "timestamp": "2025-06-06T04:36:51Z"
+        },
+        "R": {
+          "title": "Template:Data Elise/Spider Form / Human Form",
+          "revid": 3979322,
+          "timestamp": "2025-12-26T13:55:00Z"
+        },
+        "P": {
+          "title": "Template:Data Elise/Spider Queen",
+          "revid": 4064845,
+          "timestamp": "2026-09-22T19:05:37Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

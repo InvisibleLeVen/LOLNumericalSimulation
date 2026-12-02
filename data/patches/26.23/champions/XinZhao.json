@@ -1,0 +1,375 @@
+{
+  "patch": "26.23",
+  "champion_id": "XinZhao",
+  "display_name": "Xin Zhao",
+  "title": "The Seneschal of Demacia",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 106.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 274.0,
+      "growth": 55.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 4.4,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 63.0,
+      "growth": 3.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 8.0,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.25,
+      "growth": 0.45,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.645,
+    "attack_speed_growth_pct": 3.5,
+    "attack_speed_ratio": 0.644999980926513
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Xin Zhao's basic attacks on-hit and {{ais|Wind Becomes Lightning|Xin Zhao}} first slash hit and thrust on at least one enemy hit each generate a stack of Determination, stacking up to 3 times. The third stack consumes them all to deal {{pp|15 to 60 for 4|key=%|1 to 16|formula=15% + 15% every 5 levels AD}} (+ {{pp|5 to 20 for 4|1;6;11;16|key=% AP)}} bonus physical damage and heal Xin Zhao for {{pp|2 to 5|key=%|1;6;11 of his maximum health}} (+ {{pp|40;50;70|1;6;11|key=% AP)}}. Innate - Challenge: Xin Zhao and, if Xin Zhao has been learned, Xin Zhao's basic attacks and Xin Zhao, apply a Challenged|buzzword mark to certain enemies hit for 3 seconds. Only one enemy can be marked as Challenged|buzzword at a time; applying the mark to a new target removes it from the previous one. Xin Zhao and Xin Zhao have interactions against Challenged|buzzword targets. Innate: {{cis|Xin Zhao}} basic attacks on-hit and Xin Zhao strikes generate a stack of Determination, stacking up to 3 times. Upon generating the final stack, Xin Zhao consumes them to heal himself and deal bonus physical damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "XinZhaoQ",
+      "name": "Three Talon Strike",
+      "description": "Active: Xin Zhao empowers his next three basic attacks on-attack within 5 seconds to each have an uncancellable windup, deal bonus physical damage and reduce his other abilities' {{sti|current cooldowns}} by 1 second. Each attack refreshes the duration. The third attack knocks up the target for 0.75 seconds. Three Talon Strike's bonus damage is affected by critical strike modifiers. Active: {{ci|Xin Zhao}} empowers his next few attacks within a duration to deal bonus physical damage and {{sti|ah|reduce}} his other ability cooldowns.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        7000,
+        6500,
+        6000,
+        5500,
+        5000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 5000,
+          "damage_type": "physical",
+          "amount": [
+            15.0,
+            30.0,
+            45.0,
+            60.0,
+            75.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.45
+            }
+          ],
+          "charges": 3
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 750
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "XinZhaoW",
+      "name": "Wind Becomes Lightning",
+      "description": "Active: Xin Zhao unleashes 4 slashes in an arc over the first 0.15 seconds of the cast time, each dealing physical damage to enemies within. After the remaining cast time, he then thrusts his spear in a line in the target direction, dealing physical damage to enemies hit, increased by {{pp|key=%|key1=%|type=critical strike chance|0 to 33.3 for 11|0 to 100|formula=0.33 * critical strike chance|critical chance}}, and slowing them by 50% for 1.5 (+ 0.5 per 100 AP) seconds. Wind Becomes Lightning deals {{pp|50 to 100 for 16|key=%}} damage to minions. The farthest champion or large monster hit within the thrust's area is also marked as Xin Zhao|border=false and is revealed for 3 seconds. Wind Becomes Lightning's damage heals Xin Zhao for 33.{{recurring|3}}% of his {{sti|life steal}}. The durations of Xin Zhao and {{ais|Audacious Charge|Xin Zhao}} bonus attack speed are delayed relative to Wind Becomes Lightning's cast time. Xin Zhao reveals himself during the cast if there is an enemy champion nearby. Active: {{ci|Xin Zhao}} slashes in an arc, then thrusts his spear in a line in the target direction. Each strike deals physical damage to enemies hit and heals Xin Zhao based on his {{sti|life steal}}.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        12000,
+        11000,
+        10000,
+        9000,
+        8000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            7.5,
+            10.0,
+            12.5,
+            15.0,
+            17.5
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "XinZhaoE",
+      "name": "Audacious Charge",
+      "description": "Active: Xin Zhao dashes to the target enemy's location, dealing magic damage to them and nearby enemies and slowing all targets hit by 30% for 0.5 seconds. Audacious Charge's range is increased against Xin Zhao|border=false targets. Xin Zhao then gains {{sti|bonus attack speed}} for 5 seconds. Xin Zhao and Xin Zhao can be cast during the dash. Active: {{ci|Xin Zhao}} dashes to the target enemy, dealing magic damage to nearby enemies and briefly slowing them. He then gains {{sti|bonus attack speed}} for a few seconds.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        11000,
+        11000,
+        11000,
+        11000,
+        11000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            50.0,
+            75.0,
+            100.0,
+            125.0,
+            150.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.2
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "XinZhaoR",
+      "name": "Crescent Guard",
+      "description": "Passive: Xin Zhao's basic attacks and Xin Zhao apply the Xin Zhao|border=false mark to enemy champions hit, with the latter applying the mark to the farthest champion hit in the area of effect or the primary target if they are a champion. Active: Xin Zhao sweeps his spear around him, dealing physical damage to nearby enemies, capped at 600 against minions and monsters, and knocking back all targets hit that are not Xin Zhao|border=false up-to 700 units over 0.75 seconds, as well as stunning them for the same duration. For the next 4 seconds, Xin Zhao is invulnerable against enemy champions far away from him. Passive - Challenge: The last enemy champion hit by {{cis|Xin Zhao}} basic attacks or Xin Zhao is marked 24px|link=Challenged|buzzword for a short time.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 350,
+      "cooldown_ms": [
+        120000,
+        115000,
+        110000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            75.0,
+            125.0,
+            175.0,
+            225.0,
+            275.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.0
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.1
+            },
+            {
+              "stat": "target_current_health",
+              "ratio": 0.15
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W",
+      "E"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "Q modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Xin Zhao/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Xin Zhao/Three Talon Strike",
+          "revid": 4088383,
+          "timestamp": "2026-10-20T23:53:52Z"
+        },
+        "W": {
+          "title": "Template:Data Xin Zhao/Wind Becomes Lightning",
+          "revid": 4026481,
+          "timestamp": "2026-06-09T22:02:50Z"
+        },
+        "E": {
+          "title": "Template:Data Xin Zhao/Audacious Charge",
+          "revid": 4088384,
+          "timestamp": "2026-10-20T23:54:00Z"
+        },
+        "R": {
+          "title": "Template:Data Xin Zhao/Crescent Guard",
+          "revid": 4008632,
+          "timestamp": "2026-04-15T00:31:09Z"
+        },
+        "P": {
+          "title": "Template:Data Xin Zhao/Determination",
+          "revid": 4051470,
+          "timestamp": "2026-08-12T18:22:02Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

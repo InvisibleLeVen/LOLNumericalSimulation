@@ -1,0 +1,340 @@
+{
+  "patch": "26.23",
+  "champion_id": "Akali",
+  "display_name": "Akali",
+  "title": "The Rogue Assassin",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 600.0,
+      "growth": 119.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 200.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 23.0,
+      "growth": 4.7,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 37.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 62.0,
+      "growth": 3.3,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "energy",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.9,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 50.0,
+      "growth": 0.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.2,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: When Akali damages an enemy champion with an ability, she creates a ring around them for 4 seconds, refreshing on subsequent damaging abilities against champions. For 2 seconds, she gains {{pp|key=%|30 to 60 for 4|1 to 16 {{sti|bonus movement speed}}}} while moving away from the center of the ring. Only one ring may be active at a time. When Akali exits the ring, for 2 seconds, she regains the bonus movement speed while facing nearby enemy champions and becomes empowered with Swinging Kama for 4 seconds, during which she cannot create another ring. Swinging Kama: Akali's next basic attack is empowered to have an uncancellable windup, gain {{sti|range|doubled range}} and deal {{pplevel|35 to 53 for 7; then + 9*x for 6; then + 15*x|formula=+3 per level until lvl 7; then +9 until lvl 13, then +15|color=magic damage}} (+ 60% bonus AD) (+ 55% AP) bonus magic damage. Innate: {{cis|Akali}} damaging abilities against a champion create a ring around them for a few seconds, and she gains {{sti|move speed}} while moving away from the ring. Once Akali exits the ring, she regains the {{sti|move speed}} towards enemy champions and empowers her next basic attack with {{sti|range|bonus range}} and magic damage.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "AkaliQ",
+      "name": "Five Point Strike",
+      "description": "Active: Akali unleashes kunai in a cone in the target direction, dealing magic damage to enemies hit. Targets beyond a certain range are also slowed by 50% for 0.5 seconds. Active: {{ci|Akali}} throws out a cone of kunai that deals magic damage to enemies hit. Targets hit at maximum range are briefly slowed.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "cost": [
+        110.0,
+        100.0,
+        90.0,
+        80.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            45.0,
+            70.0,
+            95.0,
+            120.0,
+            145.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.65
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "AkaliW",
+      "name": "Twilight Shroud",
+      "description": "Active: Akali restores {{sti|100 energy}} over 0.4 seconds and gains {{sti|ms|bonus movement speed}} that decays over 2 seconds. She also detonates a smoke bomb a fixed distance away in the target direction, creating a circular shroud that expands over the next 5 seconds into a ring. The shroud does not permeate terrain, and will expand toward nearby enemy champions. While the shroud is active, Akali's maximum energy is increased by 100|energy. Entering the shroud renders Akali invisible, unless she is dashing. Declaring a basic attack or casting an ability will break the invisibility and prevent Akali from entering it again for {{pp|changedisplay=true|round=3|1;0.9;0.825;0.725;0.625|1;7;10;13;16}} seconds, refreshing on subsequent attacks and casts. Active: {{ci|Akali}} restores {{sti|energy}} and gains a brief burst of {{sti|ms|move speed}}. She also drops a smoke shroud that makes her invisible, attacking or using abilities will briefly reveal her.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        20000,
+        19000,
+        18000,
+        17000,
+        16000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "AkaliE",
+      "name": "Shuriken Flip",
+      "description": "Active: Akali flips backward after 0.15 seconds into the cast time, and after the cast time throws a shuriken in the target direction that deals magic damage to the first enemy hit. The shuriken marks and reveals the enemy or the last Akali smoke section hit for 3 seconds, during which Shuriken Flip can be recast to consume the mark. Recast: Akali dashes towards the marked target or smoke section. Against enemies she deals magic damage upon arrival. Active: {{ci|Akali}} dashes backward and throws a shuriken forward that deals magic damage and marks the first enemy or Akali|smoke cloud hit for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        16000,
+        14500,
+        13000,
+        11500,
+        10000
+      ],
+      "cost": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            21.0,
+            42.0,
+            63.0,
+            84.0,
+            105.0
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.3
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.33
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "AkaliR",
+      "name": "Perfect Execution",
+      "description": "Active: Akali dashes 750 units in the direction of the target enemy champion, dealing magic damage to enemies she passes through. If this hits an enemy, she flips over them to continue the dash up to the normal range but for at least another 150 units. Perfect Execution can be recast after a 2.5-second static cooldown within 10 seconds of the first activation. Recast: Akali dashes 800 units in the target direction, dealing magic damage to enemies she passes through, increased by {{pp|key=%|key1=%|type=target's missing health|0 to 200 for 11|0 to 70|formula=2.86% per 1% of target's missing health, capped at 70% missing health|health}}. Active: {{ci|Akali}} dashes in the direction of the target enemy champion, dealing physical damage to enemies she passes through.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        120000,
+        105000,
+        90000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            110.0,
+            165.0,
+            220.0,
+            275.0,
+            330.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 0.3
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Akali/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Akali/Five Point Strike",
+          "revid": 4074596,
+          "timestamp": "2026-10-03T20:58:17Z"
+        },
+        "W": {
+          "title": "Template:Data Akali/Twilight Shroud",
+          "revid": 4007406,
+          "timestamp": "2026-04-11T16:41:19Z"
+        },
+        "E": {
+          "title": "Template:Data Akali/Shuriken Flip",
+          "revid": 4074602,
+          "timestamp": "2026-10-03T21:14:41Z"
+        },
+        "R": {
+          "title": "Template:Data Akali/Perfect Execution",
+          "revid": 4074605,
+          "timestamp": "2026-10-03T21:16:12Z"
+        },
+        "P": {
+          "title": "Template:Data Akali/Assassin's Mark",
+          "revid": 4074464,
+          "timestamp": "2026-10-03T20:00:57Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

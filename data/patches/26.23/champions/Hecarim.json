@@ -1,0 +1,366 @@
+{
+  "patch": "26.23",
+  "champion_id": "Hecarim",
+  "display_name": "Hecarim",
+  "title": "The Shadow of War",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 625.0,
+      "growth": 106.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280.0,
+      "growth": 40.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 32.0,
+      "growth": 5.45,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 66.0,
+      "growth": 3.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 7.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.67,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.6700000166893
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Hecarim gains {{sti|bonus attack damage}} equal to {{pp|key=%|12 to 24 for 7|1;3 to 18|formula=12%+2% every 3 levels starting from level 3 and capped at level 18 of his {{sti|bonus movement speed}}}}. Innate: {{ci|Hecarim}} gains {{sti|bonus attack damage}} equal to a portion of his {{sti|bonus movement speed}}.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "HecarimQ",
+      "name": "Rampage",
+      "description": "Active: Hecarim cleaves his glaive around himself, dealing physical damage to nearby enemies, reduced to 60% against minions. If this damages an enemy, Hecarim gains a stack of Rampage for 8 seconds, refreshing on subsequent damage and stacking up to 3 times. Each stack increases Rampage's damage by 3% (+ 3% per 100 bonus AD) and reduces its {{sti|cd|base cooldown}} by 0.75 seconds, up to a 9% (+ 9% per 100 bonus AD) damage increase and a 2.25-second reduction of the base cooldown at maximum stacks. Stacks expire one by one every 1 second when the duration ends. Active: {{ci|Hecarim}} cleaves his glaive to deal physical damage to nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "cost": [
+        28.0,
+        26.0,
+        24.0,
+        22.0,
+        20.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            60.0,
+            90.0,
+            120.0,
+            150.0,
+            180.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.9
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "HecarimW",
+      "name": "Spirit of Dread",
+      "description": "Active: Hecarim surrounds himself with the Spirit of Dread for 4 seconds, dealing magic damage every second to nearby enemies. While active, Hecarim gains {{sti|bonus armor}} and {{sti|bonus magic resistance}} and is healed for 25% of the post-mitigation damage dealt to enemies within the area from all sources, halved to {{ap|25/2}}% for damage dealt by allies. The healing is capped against minions and monsters. Active: {{ci|Hecarim}} continually deals magic damage to nearby enemies for a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        14000,
+        14000,
+        14000,
+        14000,
+        14000
+      ],
+      "cost": [
+        50.0,
+        55.0,
+        60.0,
+        65.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            20.0,
+            30.0,
+            40.0,
+            50.0,
+            60.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 0.2
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "HecarimE",
+      "name": "Devastating Charge",
+      "description": "Active: Hecarim becomes ghosted and gains {{sti|ms|{{pp|type=time active|key=%|25 to 65 for 13|0 to 3|formula=3.3% total bonus movement speed every 0.25 seconds. This is capped at 3 seconds. bonus total movement speed|ms}}}} for 4 seconds. During this time, Hecarim's next basic attack is replaced by a Devastating Charge, empowering it to gain {{pp|type=distance traveled|50 to 250 for 9|0 to 1200}} {{sti|range|bonus range}} and cause him to dash in the target's direction, revealing them for 1 second. If the target remains nearby during the dash, the ghosting and bonus movement speed ends prematurely and Hecarim knocks them back {{pp|type=distance traveled|150 to 350 for 9|0 to 1200}} units, though not through terrain, stuns them for 0.25 seconds, and deals them modified physical damage, increased by {{pp|type=distance traveled|key=%|0 to 100 for 9|0 to 1200}}. Devastating Charge can critically strike for {{critical damage|{{ccd|Hecarim|crit_base|100|base=100}}|critical damage}} AD bonus physical damage. Active: {{ci|Hecarim}} becomes ghosted and builds up {{sti|bonus movement speed}} over a short time.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        20000,
+        19000,
+        18000,
+        17000,
+        16000
+      ],
+      "cost": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4000,
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            45.0,
+            60.0,
+            75.0,
+            90.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.5
+            }
+          ],
+          "charges": 1
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 250
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "HecarimR",
+      "name": "Onslaught of Shadows",
+      "description": "Active: Hecarim dashes with displacement immunity to the target location and summons 5 spectral riders in an arrow formation that charge alongside him in the target direction, dealing magic damage to all enemies in their path and revealing them for 2.5 seconds. Upon arrival, he fears nearby enemies for {{pp|type=distance traveled|0.75 to 1.5 for 11|0 to 1000}} seconds and slows them by {{pp|type=distance from Hecarim|0;0 to 99|0;150 to 300 by 25|formula=Minimum of 0% slow at &le;150 centered range from Hecarim, maximum of 99% at 300 centered range from Hecarim (linearly interpolated).|key=%}}. The wave of spectral riders travels independently of Hecarim and will always charge at the same distance. Active: {{ci|Hecarim}} summons spectral riders and charges in the target direction, dealing magic damage to enemies they pass through.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        140000,
+        140000,
+        140000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            150.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0
+          ],
+          "scaling": [
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "E",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "E modelled as an empowered next attack"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Hecarim/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Hecarim/Rampage",
+          "revid": 3989863,
+          "timestamp": "2026-02-03T23:19:46Z"
+        },
+        "W": {
+          "title": "Template:Data Hecarim/Spirit of Dread",
+          "revid": 4061151,
+          "timestamp": "2026-09-11T06:52:35Z"
+        },
+        "E": {
+          "title": "Template:Data Hecarim/Devastating Charge",
+          "revid": 3959924,
+          "timestamp": "2025-10-18T11:52:09Z"
+        },
+        "R": {
+          "title": "Template:Data Hecarim/Onslaught of Shadows",
+          "revid": 4007604,
+          "timestamp": "2026-04-12T07:13:41Z"
+        },
+        "P": {
+          "title": "Template:Data Hecarim/Warpath",
+          "revid": 3985372,
+          "timestamp": "2026-01-19T22:34:25Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

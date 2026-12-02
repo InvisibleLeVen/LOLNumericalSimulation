@@ -1,0 +1,369 @@
+{
+  "patch": "26.23",
+  "champion_id": "Warwick",
+  "display_name": "Warwick",
+  "title": "The Uncaged Wrath of Zaun",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 620.0,
+      "growth": 99.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 280.0,
+      "growth": 35.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 33.0,
+      "growth": 4.4,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 65.0,
+      "growth": 2.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 4.0,
+      "growth": 0.75,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.45,
+      "growth": 0.6,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.638,
+    "attack_speed_growth_pct": 2.0,
+    "attack_speed_ratio": 0.638000011444091
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Warwick deals {{pp|6 + (55-6)/17*(x-1) for 20 (+ 15% bonus AD) (+ 10% AP)|magic damage}} bonus magic damage on-hit. While below 50% maximum health, Warwick also heals for 100% of the post-mitigation damage dealt by Eternal Hunger, increased to 250% while below 25% maximum health. Innate: {{ci|Warwick}} deals bonus magic damage on-hit. While below 50% maximum health, Warwick also {{sti|heals}} for 100% of the damage dealt by Eternal Hunger, increased to 250% while below 25% maximum health.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "WarwickQ",
+      "name": "Jaws of the Beast",
+      "description": "Active: Warwick lunges at the target enemy over {{rutngt|0.2475}} and bites them, dealing magic damage, healing himself for a percentage of the post-mitigation damage dealt, applying on-hit effects and {{sti|life steal}}, and triggering on-attack effects. The damage based on the target's health ratio is capped against monsters. While Jaws of the Beast is active, Warwick is displacement immune and clamps his jaw on the target, following all of their movement. The ability can be held for additional effects. Hold: Warwick performs the bite, and then begins to charge for 0.5 seconds, extended if the target is under effects of a dash or displacement. During the charge, he leaps behind the target. Active: {{ci|Warwick}} lunges at his target and bites them, dealing magic damage that is increased based on the target's maximum health and {{sti|healing}} himself for a portion of the damage dealt. When held, he also charges briefly, leaping behind his target.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        7500,
+        7000,
+        6500,
+        6000
+      ],
+      "cost": [
+        80.0,
+        85.0,
+        90.0,
+        95.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": 0.0,
+          "scaling": [
+            {
+              "stat": "target_max_health",
+              "ratio": 0.06
+            },
+            {
+              "stat": "attack_damage",
+              "ratio": 1.2
+            },
+            {
+              "stat": "ability_power",
+              "ratio": 1.0
+            }
+          ]
+        },
+        {
+          "type": "heal",
+          "target": "self",
+          "amount": [
+            25.0,
+            37.5,
+            50.0,
+            62.5,
+            75.0
+          ],
+          "scaling": []
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "WarwickW",
+      "name": "Blood Hunt",
+      "description": "Passive: Warwick gains {{sti|bonus attack speed}} for 1.25 seconds upon damaging a target to or while they are below {{sti|health|50% of their maximum health}} with a basic attack or ability damage, refreshing with subsequent damaging basic attacks or ability damage to enemies below the threshold. If Warwick does not have the bonus attack speed already, he also gains it upon initiating an attack windup against an enemy below the threshold. Passive: Warwick senses all enemy champions on the map who are damaged below {{sti|health|50% of their maximum health}} by him or an allied source, marking them with Blood Hunt until they {{sti|health regeneration|regenerate}} or heal above this threshold again. He sees trails leading toward them and gains {{sti|ms|bonus movement speed}} while following a trail. This bonus is lost for 0.5 seconds upon entering champion combat, but will build up again over 3.5 seconds. The attack speed|attack speed and movement speed bonuses granted by both passives are doubled against enemies who are below {{sti|health|25% of their maximum health}}. Passive: {{ci|Warwick}} gains {{sti|attack speed}} against targets below 50% of their maximum health. Against champions, he also gains out of combat {{sti|movement speed|movement speed}}. These bonuses are massively increased if the target is below 20% of their maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 500,
+      "cooldown_ms": [
+        80000,
+        70000,
+        60000,
+        50000,
+        40000
+      ],
+      "cost": [
+        55.0,
+        55.0,
+        55.0,
+        55.0,
+        55.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "WarwickE",
+      "name": "Primal Howl",
+      "description": "Active: Warwick gains damage reduction for up to 2.75 seconds. Primal Howl can be recast after 1 second, and does so automatically after the duration. Recast: Warwick howls, ending Primal Howl's effects and fearing nearby enemies for 1 second, slowing them by 90%. Active: {{ci|Warwick}} gains damage reduction for a short time. Primal Howl can be recast within the duration, and does so automatically afterwards.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        15000,
+        14000,
+        13000,
+        12000,
+        11000
+      ],
+      "cost": [
+        40.0,
+        40.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            35.0,
+            40.0,
+            45.0,
+            50.0,
+            55.0
+          ],
+          "scaling": []
+        },
+        {
+          "type": "status",
+          "target": "self",
+          "status": "damage_reduction_pct",
+          "duration_ms": 1000,
+          "params": {
+            "pct": [
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              55.0
+            ]
+          }
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "WarwickR",
+      "name": "Infinite Duress",
+      "description": "Active: Warwick leaps in the target direction with crowd control immunity, stopping upon hitting an enemy champion. He then knocks them down and channels for up to 1.5 seconds to suppress, reveal, and deal magic damage every 0.25 seconds, revealing himself in the process. This damage applies {{sti|life steal}}. Warwick heals for 100% of all post-mitigation damage he deals to the target during Infinite Duress. Active: {{ci|Warwick}} leaps a huge distance toward the target direction, stopping on the first champion he collides with, suppressing them while he channels for a brief time. He mauls them over the duration, dealing magic damage and {{sti|healing}} for 100% of the damage dealt. Infinite Duress applies on-hit effects and {{sti|life steal}}, as well as triggers on-attack effects, 3 times.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 100,
+      "cooldown_ms": [
+        110000,
+        100000,
+        90000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "magic",
+          "amount": [
+            175.0,
+            262.5,
+            350.0,
+            437.5,
+            525.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 1.67
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "target": "enemy",
+          "status": "stun",
+          "duration_ms": 1000
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "Q",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W is passive-only at this level",
+      "W passive-only effect is stack/interval gated; left for manual review"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Warwick/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Warwick/Jaws of the Beast",
+          "revid": 4007380,
+          "timestamp": "2026-04-11T15:56:25Z"
+        },
+        "W": {
+          "title": "Template:Data Warwick/Blood Hunt",
+          "revid": 4052302,
+          "timestamp": "2026-08-17T06:25:27Z"
+        },
+        "E": {
+          "title": "Template:Data Warwick/Primal Howl",
+          "revid": 4047663,
+          "timestamp": "2026-07-30T08:58:13Z"
+        },
+        "R": {
+          "title": "Template:Data Warwick/Infinite Duress",
+          "revid": 4052859,
+          "timestamp": "2026-08-20T21:49:21Z"
+        },
+        "P": {
+          "title": "Template:Data Warwick/Eternal Hunger",
+          "revid": 4051829,
+          "timestamp": "2026-08-14T05:43:32Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}

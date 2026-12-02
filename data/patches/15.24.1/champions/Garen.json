@@ -1,0 +1,343 @@
+{
+  "patch": "15.24.1",
+  "champion_id": "Garen",
+  "display_name": "Garen",
+  "title": "The Might of Demacia",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 690,
+      "growth": 98,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 0,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 38,
+      "growth": 4.2,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32,
+      "growth": 1.55,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 69,
+      "growth": 4.5,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "none",
+    "hp_regen_5s": {
+      "base": 8,
+      "growth": 0.5,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 0,
+      "growth": 0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 175,
+    "base_attack_speed": 0.625,
+    "attack_speed_growth_pct": 3.65
+  },
+  "passive": {
+    "name": "Perseverance",
+    "description": "Out-of-combat regeneration (not modelled in a constant standstill fight).",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "GarenQ",
+      "name": "Decisive Strike",
+      "description": "Garen gains a burst of Move Speed, breaking free of all slows affecting him. His next attack strikes a vital area of his foe, dealing bonus damage and silencing them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        8000,
+        8000,
+        8000,
+        8000,
+        8000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "empower_attack",
+          "duration_ms": 4500,
+          "damage_type": "physical",
+          "amount": [
+            30,
+            60,
+            90,
+            120,
+            150
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.5
+            }
+          ],
+          "on_hit_status": [
+            {
+              "type": "status",
+              "target": "enemy",
+              "status": "silence",
+              "duration_ms": 1500
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "empower",
+        "silence"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "GarenW",
+      "name": "Courage",
+      "description": "Garen passively increases his Armor and Magic Resist by killing enemies. He may also activate this ability to give him a shield and tenacity for a brief moment followed by a lesser amount of damage reduction for a longer duration.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        22000,
+        19500,
+        17000,
+        14500,
+        12000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "shield",
+          "amount": [
+            65,
+            90,
+            115,
+            140,
+            165
+          ],
+          "duration_ms": [
+            2000,
+            2750,
+            3500,
+            4250,
+            5000
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_health",
+              "ratio": 0.2
+            }
+          ]
+        }
+      ],
+      "ai": {
+        "hold_self_below_hp_pct": 0.75
+      },
+      "tags": [
+        "defensive",
+        "shield"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "GarenE",
+      "name": "Judgment",
+      "description": "Garen rapidly spins his sword around his body, dealing physical damage to nearby enemies.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 100,
+      "cooldown_ms": [
+        9000,
+        8250,
+        7500,
+        6750,
+        6000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "periodic_damage",
+          "damage_type": "physical",
+          "amount": [
+            14,
+            18,
+            22,
+            26,
+            30
+          ],
+          "scaling": [
+            {
+              "stat": "attack_damage",
+              "ratio": 0.35
+            }
+          ],
+          "interval_ms": 375,
+          "ticks": 8
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "aoe",
+        "dot"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "GarenR",
+      "name": "Demacian Justice",
+      "description": "Garen calls upon the might of Demacia to attempt to execute an enemy champion.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 350,
+      "cooldown_ms": [
+        120000,
+        100000,
+        80000
+      ],
+      "cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "true",
+          "amount": [
+            150,
+            300,
+            450
+          ],
+          "scaling": [
+            {
+              "stat": "target_missing_health",
+              "ratio": [
+                0.25,
+                0.3,
+                0.35
+              ]
+            }
+          ]
+        }
+      ],
+      "ai": {
+        "execute_below_enemy_hp_pct": 0.45
+      },
+      "tags": [
+        "execute",
+        "true_damage"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "partial",
+    "level1_complete": true,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [],
+    "notes": [
+      "Perseverance out-of-combat regeneration is not modelled; constant auto attacks keep Garen in combat.",
+      "Courage tenacity and Judgment critical-strike interactions are not modelled.",
+      "Demacian Justice is modelled as true damage plus missing-health scaling."
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "display, stats, resource, attack, cooldown, cost, ranks",
+      "source": "Data Dragon 15.24.1 championFull.json",
+      "verified": true,
+      "notes": "Imported from pinned Data Dragon championFull.json and cross-checked against the file version."
+    },
+    {
+      "field": "ability effects, passives, mechanic coverage",
+      "source": "League of Legends Wiki / in-client tooltips, patch 15.24.1",
+      "verified": false,
+      "notes": "Pilot hand-curated approximation; see mechanics.notes. Effects are unverified data, not executable code."
+    }
+  ]
+}

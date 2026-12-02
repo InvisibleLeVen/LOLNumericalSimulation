@@ -1,0 +1,341 @@
+{
+  "patch": "26.23",
+  "champion_id": "Poppy",
+  "display_name": "Poppy",
+  "title": "Keeper of the Hammer",
+  "schema_version": 1,
+  "stats": {
+    "health": {
+      "base": 610.0,
+      "growth": 110.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "mana": {
+      "base": 300.0,
+      "growth": 45.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "armor": {
+      "base": 35.0,
+      "growth": 5.0,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "magic_resist": {
+      "base": 32.0,
+      "growth": 2.05,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "attack_damage": {
+      "base": 56.0,
+      "growth": 4.0,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "resource": {
+    "type": "mana",
+    "hp_regen_5s": {
+      "base": 9.0,
+      "growth": 0.8,
+      "growth_formula": "lol_nonlinear_v1"
+    },
+    "resource_regen_5s": {
+      "base": 7.0,
+      "growth": 0.7,
+      "growth_formula": "lol_nonlinear_v1"
+    }
+  },
+  "attack": {
+    "range": 125,
+    "base_attack_speed": 0.658,
+    "attack_speed_growth_pct": 2.5,
+    "attack_speed_ratio": 0.625
+  },
+  "passive": {
+    "name": "Passive",
+    "description": "Innate: Periodically, Poppy's next basic attack on-attack is empowered to throw her buckler, gaining {{sti|350 bonus range}} and dealing {{pp|20 + (180-20)/17*(x-1) for 20|color=magic damage}} bonus magic damage. After it hits, the buckler then falls to a location near the target over 1 second, landing and remaining there for up to 4 seconds. Poppy can move over the buckler to retrieve it, gaining a shield for {{sti|health|{{pp|key=%|11 + (20-11)/17*(x-1) for 20 of her maximum health}}}} for 3 seconds. If the buckler kills the target, or if the target is already dead when the buckler hits it, the buckler will bounce back to Poppy instead of falling. Enemy champions can move over the buckler to destroy it. Innate: Periodically, {{ci|Poppy}} throws her buckler as her next basic attack, which has {{sti|bonus range}} and deals bonus magic damage. The buckler then falls nearby and remains for a few seconds, which she and enemy champions can step over to either retrieve or destroy it. If this attack kills the target, the buckler bounces back to Poppy instead of falling.",
+    "effects": []
+  },
+  "abilities": {
+    "Q": {
+      "key": "Q",
+      "ability_id": "PoppyQ",
+      "name": "Hammer Shock",
+      "description": "Active: Poppy smashes the area in the target direction, dealing physical damage to enemies hit. Against minions and monsters, the damage based on their health ratio is capped. The impact creates a field for 1 second that slows enemies within, which then ruptures to deal the same physical damage. Active: {{ci|Poppy}} smashes the area in the target direction, dealing physical damage to enemies hit based on their maximum health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 332,
+      "cooldown_ms": [
+        8000,
+        7000,
+        6000,
+        5000,
+        4000
+      ],
+      "cost": [
+        35.0,
+        40.0,
+        45.0,
+        50.0,
+        55.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            30.0,
+            55.0,
+            80.0,
+            105.0,
+            130.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.75
+            },
+            {
+              "stat": "target_max_health",
+              "ratio": 0.07
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "W": {
+      "key": "W",
+      "ability_id": "PoppyW",
+      "name": "Steadfast Presence",
+      "description": "Passive - Stubborn to a Fault: Poppy increases her {{sti|armor|total armor}} and {{sti|mr|total magic resistance}} by 16%, doubled to 32% while she is below 40% maximum health. Active: Poppy gains {{sti|ms|40% bonus movement speed}} and creates an aura around herself for 2 seconds, causing all enemies who attempt to dash into or within it to be dealt magic damage and knocked up for 0.5 seconds. If a target was successfully interrupted, they become grounded and slowed by 25% for 2 seconds. Steadfast Presence can only block a single dash per enemy per cast. Passive: {{ci|Poppy}} increases her {{sti|armor|total armor}} and {{sti|mr|total magic resist}}. This effect is doubled while she is at low health.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        20000,
+        18000,
+        16000,
+        14000,
+        12000
+      ],
+      "cost": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "effects": [],
+      "ai": {},
+      "tags": [
+        "magic",
+        "stun",
+        "dash"
+      ],
+      "active": false,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "E": {
+      "key": "E",
+      "ability_id": "PoppyE",
+      "name": "Heroic Charge",
+      "description": "Active: Poppy dashes to the target enemy's location. If they are in range upon arrival, she deals physical damage and carries them along with her for up to 400 units. If the target hits terrain, she stops to deal the same physical damage again and stuns them for a duration. Active: {{ci|Poppy}} dashes to the target enemy, dealing physical damage and carrying them forward. If the target hits terrain, Poppy deals the same physical damage again and briefly stuns them.",
+      "max_rank": 5,
+      "unlock_levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "cast_time_ms": 1,
+      "cooldown_ms": [
+        14000,
+        13000,
+        12000,
+        11000,
+        10000
+      ],
+      "cost": [
+        70.0,
+        70.0,
+        70.0,
+        70.0,
+        70.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.6
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    },
+    "R": {
+      "key": "R",
+      "ability_id": "PoppyR",
+      "name": "Keeper's Verdict",
+      "description": "Active: Poppy charges while being slowed by 15% for up to 4 seconds to increase Keeper's Verdict's {{sti|range}} and knock back distance over 0.5 seconds after the first 0.5 seconds of the channel. Keeper's Verdict can be recast within the duration. Recast: Poppy releases the charge to launch her hammer upwards, dealing physical damage to enemies nearby and in an area in front of her and knocking them up for 1 second. If Keeper's Verdict was charged for at least 0.5 seconds, it deals 100% increased damage and enemies hit are knocked back up-to 3400 units toward the enemy team's fountain, during which they are revealed and rendered untargetable. Additionally, if no enemies are hit in front of Poppy, she sends a shockwave that travels in the target direction until it collides with an enemy champion, which causes a hammer to erupt. Targets hit by the shockwave or the eruption receive the charged effects. Active: {{ci|Poppy}} charges up to a few seconds, increasing the {{sti|range}} and knockback distance of her hammer. After a brief period, it becomes empowered with a new effect.",
+      "max_rank": 3,
+      "unlock_levels": [
+        6,
+        11,
+        16
+      ],
+      "cast_time_ms": 250,
+      "cooldown_ms": [
+        140000,
+        130000,
+        120000
+      ],
+      "cost": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "effects": [
+        {
+          "type": "damage",
+          "damage_type": "physical",
+          "amount": [
+            100.0,
+            125.0,
+            150.0,
+            175.0,
+            200.0
+          ],
+          "scaling": [
+            {
+              "stat": "bonus_attack_damage",
+              "ratio": 0.45
+            }
+          ]
+        }
+      ],
+      "ai": {},
+      "tags": [
+        "physical",
+        "stun",
+        "dash"
+      ],
+      "active": true,
+      "per_target_cooldown_ms": 0,
+      "requires_target_status": null,
+      "requires_target_stacks": 0,
+      "consumes_target_stacks": false,
+      "max_charges": 1,
+      "charge_recharge_ms": 0
+    }
+  },
+  "mechanics": {
+    "handler": null,
+    "coverage": "approximate",
+    "level1_complete": false,
+    "combat_range_type": "melee",
+    "gap_closer_abilities": [
+      "W",
+      "R"
+    ],
+    "notes": [
+      "Wiki-first 26.23 snapshot; ability numbers parsed from revision-pinned Wiki templates.",
+      "Mechanical classification is heuristic; passive and multi-part abilities require review.",
+      "W is conditional on an enemy dashing; effects not applied automatically",
+      "stun CC is conditional; not applied automatically"
+    ],
+    "unmodelled": []
+  },
+  "provenance": [
+    {
+      "field": "stats, resource, range type",
+      "source": "Wiki Module:ChampionData/data",
+      "revision": 4098040,
+      "timestamp": "2026-11-28T06:58:22Z",
+      "verified": false,
+      "notes": "Parsed from the Wiki champion data module."
+    },
+    {
+      "field": "abilities, cooldowns, cast times, damage types",
+      "source": "Wiki Template:Data Poppy/*",
+      "revisions": {
+        "Q": {
+          "title": "Template:Data Poppy/Hammer Shock",
+          "revid": 4064860,
+          "timestamp": "2026-09-22T19:10:26Z"
+        },
+        "W": {
+          "title": "Template:Data Poppy/Steadfast Presence",
+          "revid": 4051176,
+          "timestamp": "2026-08-11T20:34:04Z"
+        },
+        "E": {
+          "title": "Template:Data Poppy/Heroic Charge",
+          "revid": 3946254,
+          "timestamp": "2025-08-13T15:52:54Z"
+        },
+        "R": {
+          "title": "Template:Data Poppy/Keeper's Verdict",
+          "revid": 4007992,
+          "timestamp": "2026-04-13T02:45:16Z"
+        },
+        "P": {
+          "title": "Template:Data Poppy/Iron Ambassador",
+          "revid": 3994225,
+          "timestamp": "2026-02-26T23:08:02Z"
+        }
+      },
+      "verified": false,
+      "notes": "Parsed from MediaWiki template wikitext; complex mechanics flagged for review."
+    }
+  ]
+}
